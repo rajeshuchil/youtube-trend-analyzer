@@ -4,7 +4,7 @@
   "refreshed": true,
   "page": 1,
   "limit": 50,
-  "count": 47,
+  "count": 46,
   "data": [
     {
       "platform": "Youtube",
@@ -12,15 +12,15 @@
       "title": "Daddy Cool (KING Version) | Shah Rukh Khan, Kareena | Sachin-Jigar, Arijit, Boney M, Shilpa, Kumaar",
       "url": "https://www.youtube.com/watch?v=2pIRdpQhvpU",
       "metrics": {
-        "views": 35857079,
-        "likes": 250470,
-        "comments": 14797
+        "views": 36721988,
+        "likes": 255996,
+        "comments": 15015
       },
       "category": "10",
       "regionCode": "GB",
-      "timestamp": "2026-11-29T20:32:52.212Z",
-      "fetchedAt": "2026-11-29T20:32:52.212Z",
-      "views": 35857079
+      "timestamp": "2026-11-30T08:25:41.365Z",
+      "fetchedAt": "2026-11-30T08:25:41.365Z",
+      "views": 36721988
     },
     {
       "platform": "Youtube",
@@ -28,63 +28,31 @@
       "title": "50,000 Player Minecraft War: Nether VS Overworld",
       "url": "https://www.youtube.com/watch?v=-YEo4K3UcRk",
       "metrics": {
-        "views": 6682346,
-        "likes": 208027,
-        "comments": 69975
+        "views": 7834079,
+        "likes": 220745,
+        "comments": 73124
       },
       "category": "20",
       "regionCode": "GB",
-      "timestamp": "2026-11-29T20:32:52.212Z",
-      "fetchedAt": "2026-11-29T20:32:52.212Z",
-      "views": 6682346
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "7hj4g173FhM",
-      "title": "Hollow Knight: Silksong - Sea of Sorrow - Launch Trailer",
-      "url": "https://www.youtube.com/watch?v=7hj4g173FhM",
-      "metrics": {
-        "views": 3209905,
-        "likes": 185484,
-        "comments": 9332
-      },
-      "category": "20",
-      "regionCode": "GB",
-      "timestamp": "2026-11-29T20:32:52.212Z",
-      "fetchedAt": "2026-11-29T20:32:52.212Z",
-      "views": 3209905
+      "timestamp": "2026-11-30T08:25:41.365Z",
+      "fetchedAt": "2026-11-30T08:25:41.365Z",
+      "views": 7834079
     },
     {
       "platform": "Youtube",
       "topicId": "NUCu7Y7CfAc",
-      "title": "Luxury (Official Audio) Cheema Y Ft Gur Sidhu | New Punjabi Song 2026",
+      "title": "Luxury (Official Audio) Cheema Y Ft Gur Sidhu | Punjabi Song 2026",
       "url": "https://www.youtube.com/watch?v=NUCu7Y7CfAc",
       "metrics": {
-        "views": 3173941,
-        "likes": 37027,
-        "comments": 923
+        "views": 3645374,
+        "likes": 41376,
+        "comments": 978
       },
       "category": "10",
       "regionCode": "GB",
-      "timestamp": "2026-11-29T20:32:52.212Z",
-      "fetchedAt": "2026-11-29T20:32:52.212Z",
-      "views": 3173941
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "xkVqc7-6ZiQ",
-      "title": "GTA 6 just started a witch hunt..",
-      "url": "https://www.youtube.com/watch?v=xkVqc7-6ZiQ",
-      "metrics": {
-        "views": 2692462,
-        "likes": 105031,
-        "comments": 8306
-      },
-      "category": "24",
-      "regionCode": "GB",
-      "timestamp": "2026-11-29T20:32:52.212Z",
-      "fetchedAt": "2026-11-29T20:32:52.212Z",
-      "views": 2692462
+      "timestamp": "2026-11-30T08:25:41.365Z",
+      "fetchedAt": "2026-11-30T08:25:41.365Z",
+      "views": 3645374
     },
     {
       "platform": "Youtube",
@@ -92,79 +60,15 @@
       "title": "I Tried Every GTA 6 Cheat",
       "url": "https://www.youtube.com/watch?v=x5tBMkJJyL4",
       "metrics": {
-        "views": 2532695,
-        "likes": 41001,
-        "comments": 819
+        "views": 3572318,
+        "likes": 51256,
+        "comments": 949
       },
       "category": "20",
       "regionCode": "GB",
-      "timestamp": "2026-11-29T20:32:52.212Z",
-      "fetchedAt": "2026-11-29T20:32:52.212Z",
-      "views": 2532695
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "n_fp7WsSyEE",
-      "title": "Gukesh vs Sindarov | Game 5 | Salesforce FIDE World Championship 2026",
-      "url": "https://www.youtube.com/watch?v=n_fp7WsSyEE",
-      "metrics": {
-        "views": 2285657,
-        "likes": 21527,
-        "comments": 56
-      },
-      "category": "17",
-      "regionCode": "GB",
-      "timestamp": "2026-11-29T20:32:52.212Z",
-      "fetchedAt": "2026-11-29T20:32:52.212Z",
-      "views": 2285657
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "1WMXHqcXOhA",
-      "title": "NickEh30 Situation Somehow Got Even WORSE *JYNXZI REACTS*",
-      "url": "https://www.youtube.com/watch?v=1WMXHqcXOhA",
-      "metrics": {
-        "views": 1811123,
-        "likes": 19656,
-        "comments": 1422
-      },
-      "category": "20",
-      "regionCode": "GB",
-      "timestamp": "2026-11-29T20:32:52.212Z",
-      "fetchedAt": "2026-11-29T20:32:52.212Z",
-      "views": 1811123
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "3mv8whJtrX8",
-      "title": "Customs",
-      "url": "https://www.youtube.com/watch?v=3mv8whJtrX8",
-      "metrics": {
-        "views": 1695301,
-        "likes": 23822,
-        "comments": 216
-      },
-      "category": "10",
-      "regionCode": "GB",
-      "timestamp": "2026-11-29T20:32:52.212Z",
-      "fetchedAt": "2026-11-29T20:32:52.212Z",
-      "views": 1695301
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "R94997fYF2M",
-      "title": "Caramel - (Official Music Video) Amrinder Gill | Raj Ranjodh | Hazir",
-      "url": "https://www.youtube.com/watch?v=R94997fYF2M",
-      "metrics": {
-        "views": 1604118,
-        "likes": 12556,
-        "comments": 287
-      },
-      "category": "10",
-      "regionCode": "GB",
-      "timestamp": "2026-11-29T20:32:52.212Z",
-      "fetchedAt": "2026-11-29T20:32:52.212Z",
-      "views": 1604118
+      "timestamp": "2026-11-30T08:25:41.365Z",
+      "fetchedAt": "2026-11-30T08:25:41.365Z",
+      "views": 3572318
     },
     {
       "platform": "Youtube",
@@ -172,15 +76,31 @@
       "title": "Kaaval Mizhiye - Lyric Video | Athimanoharam | Mohanlal | Tharun Moorthy | Ashiq Usman | Jakes Bejoy",
       "url": "https://www.youtube.com/watch?v=cvLa3m97kOk",
       "metrics": {
-        "views": 1583822,
-        "likes": 20316,
-        "comments": 1388
+        "views": 1912476,
+        "likes": 21764,
+        "comments": 1468
       },
       "category": "10",
       "regionCode": "GB",
-      "timestamp": "2026-11-29T20:32:52.212Z",
-      "fetchedAt": "2026-11-29T20:32:52.212Z",
-      "views": 1583822
+      "timestamp": "2026-11-30T08:25:41.365Z",
+      "fetchedAt": "2026-11-30T08:25:41.365Z",
+      "views": 1912476
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "YqDI8mOYZ5E",
+      "title": "GTA 6 #3",
+      "url": "https://www.youtube.com/watch?v=YqDI8mOYZ5E",
+      "metrics": {
+        "views": 1874499,
+        "likes": 117394,
+        "comments": 13120
+      },
+      "category": "20",
+      "regionCode": "GB",
+      "timestamp": "2026-11-30T08:25:41.365Z",
+      "fetchedAt": "2026-11-30T08:25:41.365Z",
+      "views": 1874499
     },
     {
       "platform": "Youtube",
@@ -188,47 +108,47 @@
       "title": "Alok & Alan Walker - Headlights (feat.KIDDO) | EIDOZ Deep House Remix",
       "url": "https://www.youtube.com/watch?v=GarzbcVXZSY",
       "metrics": {
-        "views": 1102284,
-        "likes": 4509,
-        "comments": 99
+        "views": 1220821,
+        "likes": 4901,
+        "comments": 106
       },
       "category": "10",
       "regionCode": "GB",
-      "timestamp": "2026-11-29T20:32:52.212Z",
-      "fetchedAt": "2026-11-29T20:32:52.212Z",
-      "views": 1102284
+      "timestamp": "2026-11-30T08:25:41.365Z",
+      "fetchedAt": "2026-11-30T08:25:41.365Z",
+      "views": 1220821
     },
     {
       "platform": "Youtube",
-      "topicId": "D1C49ZV2dhI",
-      "title": "WATCHPARTY | 2026 PMGC League | Group Green Day 1 | PUBG MOBILE Global Championship",
-      "url": "https://www.youtube.com/watch?v=D1C49ZV2dhI",
+      "topicId": "lfgVGMsokn8",
+      "title": "Avengers: Doomsday | New TV Spot | X-Men",
+      "url": "https://www.youtube.com/watch?v=lfgVGMsokn8",
       "metrics": {
-        "views": 1101969,
-        "likes": 26092,
-        "comments": 27
+        "views": 1165805,
+        "likes": 10492,
+        "comments": 379
       },
-      "category": "20",
+      "category": "24",
       "regionCode": "GB",
-      "timestamp": "2026-11-29T20:32:52.212Z",
-      "fetchedAt": "2026-11-29T20:32:52.212Z",
-      "views": 1101969
+      "timestamp": "2026-11-30T08:25:41.365Z",
+      "fetchedAt": "2026-11-30T08:25:41.365Z",
+      "views": 1165805
     },
     {
       "platform": "Youtube",
-      "topicId": "M-BmVLrG6Po",
-      "title": "I Hosted a Tournament with Signature Pokemon",
-      "url": "https://www.youtube.com/watch?v=M-BmVLrG6Po",
+      "topicId": "fNoJlIlLLZA",
+      "title": "The Deadliest Catch but it's a Horror Game",
+      "url": "https://www.youtube.com/watch?v=fNoJlIlLLZA",
       "metrics": {
-        "views": 1085611,
-        "likes": 25999,
-        "comments": 1695
+        "views": 1109830,
+        "likes": 36153,
+        "comments": 981
       },
       "category": "20",
       "regionCode": "GB",
-      "timestamp": "2026-11-29T20:32:52.212Z",
-      "fetchedAt": "2026-11-29T20:32:52.212Z",
-      "views": 1085611
+      "timestamp": "2026-11-30T08:25:41.365Z",
+      "fetchedAt": "2026-11-30T08:25:41.365Z",
+      "views": 1109830
     },
     {
       "platform": "Youtube",
@@ -236,47 +156,15 @@
       "title": "Ninao - Afrox (Acharuli Gandagana)",
       "url": "https://www.youtube.com/watch?v=AQwBKdn3YMg",
       "metrics": {
-        "views": 856837,
-        "likes": 11225,
-        "comments": 220
+        "views": 961920,
+        "likes": 12109,
+        "comments": 229
       },
       "category": "10",
       "regionCode": "GB",
-      "timestamp": "2026-11-29T20:32:52.212Z",
-      "fetchedAt": "2026-11-29T20:32:52.212Z",
-      "views": 856837
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "OYp8KCcD-nM",
-      "title": "Daddy Cool - KING Version (From “KING”)",
-      "url": "https://www.youtube.com/watch?v=OYp8KCcD-nM",
-      "metrics": {
-        "views": 824202,
-        "likes": 14824,
-        "comments": 492
-      },
-      "category": "10",
-      "regionCode": "GB",
-      "timestamp": "2026-11-29T20:32:52.212Z",
-      "fetchedAt": "2026-11-29T20:32:52.212Z",
-      "views": 824202
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "j85FL_H889s",
-      "title": "AVENGERS DOOMSDAY NEW FOOTAGE | Magneto vs Doom | Malachi Von Doom Explained",
-      "url": "https://www.youtube.com/watch?v=j85FL_H889s",
-      "metrics": {
-        "views": 752829,
-        "likes": 13483,
-        "comments": 694
-      },
-      "category": "24",
-      "regionCode": "GB",
-      "timestamp": "2026-11-29T20:32:52.212Z",
-      "fetchedAt": "2026-11-29T20:32:52.212Z",
-      "views": 752829
+      "timestamp": "2026-11-30T08:25:41.365Z",
+      "fetchedAt": "2026-11-30T08:25:41.365Z",
+      "views": 961920
     },
     {
       "platform": "Youtube",
@@ -284,15 +172,15 @@
       "title": "Subnautica 2 | Tar Trek Update Trailer",
       "url": "https://www.youtube.com/watch?v=evx5Tl7PHCc",
       "metrics": {
-        "views": 734326,
-        "likes": 16016,
-        "comments": 533
+        "views": 928381,
+        "likes": 18037,
+        "comments": 570
       },
       "category": "20",
       "regionCode": "GB",
-      "timestamp": "2026-11-29T20:32:52.212Z",
-      "fetchedAt": "2026-11-29T20:32:52.212Z",
-      "views": 734326
+      "timestamp": "2026-11-30T08:25:41.365Z",
+      "fetchedAt": "2026-11-30T08:25:41.365Z",
+      "views": 928381
     },
     {
       "platform": "Youtube",
@@ -300,175 +188,31 @@
       "title": "Fortnite Out of Time | End Event Teaser Trailer",
       "url": "https://www.youtube.com/watch?v=jQmafpcpJ48",
       "metrics": {
-        "views": 673989,
-        "likes": 20539,
-        "comments": 1572
+        "views": 750392,
+        "likes": 21341,
+        "comments": 1639
       },
       "category": "20",
       "regionCode": "GB",
-      "timestamp": "2026-11-29T20:32:52.212Z",
-      "fetchedAt": "2026-11-29T20:32:52.212Z",
-      "views": 673989
+      "timestamp": "2026-11-30T08:25:41.365Z",
+      "fetchedAt": "2026-11-30T08:25:41.365Z",
+      "views": 750392
     },
     {
       "platform": "Youtube",
-      "topicId": "oSpeGreZL2M",
-      "title": "Sangeeth - Lyrical | Reality | Kiran Abbavaram, Devika Bhatt | Bheems Ceciroleo",
-      "url": "https://www.youtube.com/watch?v=oSpeGreZL2M",
+      "topicId": "b-jLc8ikZoM",
+      "title": "PUSHING TOP 100 LEGEND DIVISION",
+      "url": "https://www.youtube.com/watch?v=b-jLc8ikZoM",
       "metrics": {
-        "views": 559720,
-        "likes": 6292,
-        "comments": 212
-      },
-      "category": "10",
-      "regionCode": "GB",
-      "timestamp": "2026-11-29T20:32:52.212Z",
-      "fetchedAt": "2026-11-29T20:32:52.212Z",
-      "views": 559720
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "eOMbST9pga4",
-      "title": "GTA 6 - 33+ NEW SECRET Mechanics I Wish I Knew Sooner",
-      "url": "https://www.youtube.com/watch?v=eOMbST9pga4",
-      "metrics": {
-        "views": 548260,
-        "likes": 8821,
-        "comments": 803
-      },
-      "category": "20",
-      "regionCode": "GB",
-      "timestamp": "2026-11-29T20:32:52.212Z",
-      "fetchedAt": "2026-11-29T20:32:52.212Z",
-      "views": 548260
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "WTYxohxSKbA",
-      "title": "Best Christmas Hits 2027 🎅 Top Christmas Songs ✨ Best Holiday Songs",
-      "url": "https://www.youtube.com/watch?v=WTYxohxSKbA",
-      "metrics": {
-        "views": 535834,
-        "likes": 925,
-        "comments": 46
-      },
-      "category": "10",
-      "regionCode": "GB",
-      "timestamp": "2026-11-29T20:32:52.212Z",
-      "fetchedAt": "2026-11-29T20:32:52.212Z",
-      "views": 535834
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "SvqFTEMiTw8",
-      "title": "Who Is Your God (Lyrics)",
-      "url": "https://www.youtube.com/watch?v=SvqFTEMiTw8",
-      "metrics": {
-        "views": 465496,
-        "likes": 12025,
-        "comments": 459
+        "views": 684777,
+        "likes": 5642,
+        "comments": 48
       },
       "category": "24",
       "regionCode": "GB",
-      "timestamp": "2026-11-29T20:32:52.212Z",
-      "fetchedAt": "2026-11-29T20:32:52.212Z",
-      "views": 465496
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "ZVvlCy99AQg",
-      "title": "James Blunt - Another Year (Official Music Video)",
-      "url": "https://www.youtube.com/watch?v=ZVvlCy99AQg",
-      "metrics": {
-        "views": 419078,
-        "likes": 9211,
-        "comments": 639
-      },
-      "category": "10",
-      "regionCode": "GB",
-      "timestamp": "2026-11-29T20:32:52.212Z",
-      "fetchedAt": "2026-11-29T20:32:52.212Z",
-      "views": 419078
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "W_Z1abJ6des",
-      "title": "Toni de la Brasov  ❄️🧑‍🎄 Scrie-i Moșului de mine ❄️🧑‍🎄 Ce sarbatoare mișto ❄️🧑‍🎄 Oficial video 2026",
-      "url": "https://www.youtube.com/watch?v=W_Z1abJ6des",
-      "metrics": {
-        "views": 398160,
-        "likes": 13172,
-        "comments": 283
-      },
-      "category": "10",
-      "regionCode": "GB",
-      "timestamp": "2026-11-29T20:32:52.212Z",
-      "fetchedAt": "2026-11-29T20:32:52.212Z",
-      "views": 398160
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "RhLPfu8IPTA",
-      "title": "Skillibeng - GTA VI ft Skippa (Official Music Video 2026)",
-      "url": "https://www.youtube.com/watch?v=RhLPfu8IPTA",
-      "metrics": {
-        "views": 338903,
-        "likes": 19905,
-        "comments": 837
-      },
-      "category": "10",
-      "regionCode": "GB",
-      "timestamp": "2026-11-29T20:32:52.212Z",
-      "fetchedAt": "2026-11-29T20:32:52.212Z",
-      "views": 338903
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "6ss8eITCGVE",
-      "title": "Perspectiva suferinței (Rugăciune) (feat. Cristian Barbosu)",
-      "url": "https://www.youtube.com/watch?v=6ss8eITCGVE",
-      "metrics": {
-        "views": 335898,
-        "likes": 391,
-        "comments": 14
-      },
-      "category": "10",
-      "regionCode": "GB",
-      "timestamp": "2026-11-29T20:32:52.212Z",
-      "fetchedAt": "2026-11-29T20:32:52.212Z",
-      "views": 335898
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "yfc6WBJTsQY",
-      "title": "Mariah Carey - All I Want For Christmas Is You (Lyrics)",
-      "url": "https://www.youtube.com/watch?v=yfc6WBJTsQY",
-      "metrics": {
-        "views": 324148,
-        "likes": 1108,
-        "comments": 65
-      },
-      "category": "10",
-      "regionCode": "GB",
-      "timestamp": "2026-11-29T20:32:52.212Z",
-      "fetchedAt": "2026-11-29T20:32:52.212Z",
-      "views": 324148
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "zM3AYmR3wPI",
-      "title": "🎄 Top 100 Christmas Songs of All Time 2027 🎅 Best Pop Christmas Hits & Holiday Music Playlist #3",
-      "url": "https://www.youtube.com/watch?v=zM3AYmR3wPI",
-      "metrics": {
-        "views": 288151,
-        "likes": 960,
-        "comments": 16
-      },
-      "category": "22",
-      "regionCode": "GB",
-      "timestamp": "2026-11-29T20:32:52.212Z",
-      "fetchedAt": "2026-11-29T20:32:52.212Z",
-      "views": 288151
+      "timestamp": "2026-11-30T08:25:41.365Z",
+      "fetchedAt": "2026-11-30T08:25:41.365Z",
+      "views": 684777
     },
     {
       "platform": "Youtube",
@@ -476,111 +220,95 @@
       "title": "SINK MONSTER Flooded Our World..",
       "url": "https://www.youtube.com/watch?v=mEnG04vtZAU",
       "metrics": {
-        "views": 273980,
-        "likes": 2882,
-        "comments": 511
+        "views": 603944,
+        "likes": 4419,
+        "comments": 648
       },
       "category": "24",
       "regionCode": "GB",
-      "timestamp": "2026-11-29T20:32:52.212Z",
-      "fetchedAt": "2026-11-29T20:32:52.212Z",
-      "views": 273980
+      "timestamp": "2026-11-30T08:25:41.365Z",
+      "fetchedAt": "2026-11-30T08:25:41.365Z",
+      "views": 603944
     },
     {
       "platform": "Youtube",
-      "topicId": "3aPJ3qdzXz4",
-      "title": "Using FAKE Water to Ragebait My Friends",
-      "url": "https://www.youtube.com/watch?v=3aPJ3qdzXz4",
+      "topicId": "WTYxohxSKbA",
+      "title": "Best Christmas Hits 2027 🎅 Top Christmas Songs ✨ Best Holiday Songs",
+      "url": "https://www.youtube.com/watch?v=WTYxohxSKbA",
       "metrics": {
-        "views": 238882,
-        "likes": 2643,
-        "comments": 347
+        "views": 585190,
+        "likes": 985,
+        "comments": 46
+      },
+      "category": "10",
+      "regionCode": "GB",
+      "timestamp": "2026-11-30T08:25:41.365Z",
+      "fetchedAt": "2026-11-30T08:25:41.365Z",
+      "views": 585190
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "oPTRH6vnFi0",
+      "title": "Fortnite is Ending...",
+      "url": "https://www.youtube.com/watch?v=oPTRH6vnFi0",
+      "metrics": {
+        "views": 572770,
+        "likes": 6104,
+        "comments": 586
       },
       "category": "20",
       "regionCode": "GB",
-      "timestamp": "2026-11-29T20:32:52.212Z",
-      "fetchedAt": "2026-11-29T20:32:52.212Z",
-      "views": 238882
+      "timestamp": "2026-11-30T08:25:41.365Z",
+      "fetchedAt": "2026-11-30T08:25:41.365Z",
+      "views": 572770
     },
     {
       "platform": "Youtube",
-      "topicId": "XXOwPLGsz_4",
-      "title": "Reacting to the TOP 30 GTA 6 Clips SO FAR!",
-      "url": "https://www.youtube.com/watch?v=XXOwPLGsz_4",
+      "topicId": "cxXLeV7ZTJ0",
+      "title": "BLUNDER AT WORLD CHESS CHAMPIONSHIP!!!",
+      "url": "https://www.youtube.com/watch?v=cxXLeV7ZTJ0",
       "metrics": {
-        "views": 237235,
-        "likes": 6694,
-        "comments": 412
+        "views": 501713,
+        "likes": 8749,
+        "comments": 665
       },
       "category": "20",
       "regionCode": "GB",
-      "timestamp": "2026-11-29T20:32:52.212Z",
-      "fetchedAt": "2026-11-29T20:32:52.212Z",
-      "views": 237235
+      "timestamp": "2026-11-30T08:25:41.365Z",
+      "fetchedAt": "2026-11-30T08:25:41.365Z",
+      "views": 501713
     },
     {
       "platform": "Youtube",
-      "topicId": "c5Ij6Dl5n84",
-      "title": "I Survived 100 Days in EXPANDING BIOMES in Minecraft Hardcore",
-      "url": "https://www.youtube.com/watch?v=c5Ij6Dl5n84",
+      "topicId": "W_Z1abJ6des",
+      "title": "Toni de la Brasov  ❄️🧑‍🎄 Scrie-i Moșului de mine ❄️🧑‍🎄 Ce sarbatoare mișto ❄️🧑‍🎄 Oficial video 2026",
+      "url": "https://www.youtube.com/watch?v=W_Z1abJ6des",
       "metrics": {
-        "views": 234034,
-        "likes": 5458,
-        "comments": 479
+        "views": 498877,
+        "likes": 14404,
+        "comments": 319
+      },
+      "category": "10",
+      "regionCode": "GB",
+      "timestamp": "2026-11-30T08:25:41.365Z",
+      "fetchedAt": "2026-11-30T08:25:41.365Z",
+      "views": 498877
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "XshsUOwGcs8",
+      "title": "I Tried Another Minecraft Horror Mod…",
+      "url": "https://www.youtube.com/watch?v=XshsUOwGcs8",
+      "metrics": {
+        "views": 488347,
+        "likes": 12667,
+        "comments": 1429
       },
       "category": "20",
       "regionCode": "GB",
-      "timestamp": "2026-11-29T20:32:52.212Z",
-      "fetchedAt": "2026-11-29T20:32:52.212Z",
-      "views": 234034
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "KQKZKBBj-_M",
-      "title": "The Gilla Infection",
-      "url": "https://www.youtube.com/watch?v=KQKZKBBj-_M",
-      "metrics": {
-        "views": 218711,
-        "likes": 3135,
-        "comments": 1012
-      },
-      "category": "24",
-      "regionCode": "GB",
-      "timestamp": "2026-11-29T20:32:52.212Z",
-      "fetchedAt": "2026-11-29T20:32:52.212Z",
-      "views": 218711
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "ZRvT-iLDuo8",
-      "title": "I Spent $935,765 on the NEW HYDROGEN CAR In Driving Empire!",
-      "url": "https://www.youtube.com/watch?v=ZRvT-iLDuo8",
-      "metrics": {
-        "views": 197190,
-        "likes": 3291,
-        "comments": 422
-      },
-      "category": "20",
-      "regionCode": "GB",
-      "timestamp": "2026-11-29T20:32:52.212Z",
-      "fetchedAt": "2026-11-29T20:32:52.212Z",
-      "views": 197190
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "kaVNnfH26AY",
-      "title": "We Found A STAIRWAY To HEAVEN In GTA 5...",
-      "url": "https://www.youtube.com/watch?v=kaVNnfH26AY",
-      "metrics": {
-        "views": 187318,
-        "likes": 3536,
-        "comments": 542
-      },
-      "category": "20",
-      "regionCode": "GB",
-      "timestamp": "2026-11-29T20:32:52.212Z",
-      "fetchedAt": "2026-11-29T20:32:52.212Z",
-      "views": 187318
+      "timestamp": "2026-11-30T08:25:41.365Z",
+      "fetchedAt": "2026-11-30T08:25:41.365Z",
+      "views": 488347
     },
     {
       "platform": "Youtube",
@@ -588,95 +316,31 @@
       "title": "ROBLOX STAY THE NIGHT...",
       "url": "https://www.youtube.com/watch?v=gssBKfwD5KI",
       "metrics": {
-        "views": 141835,
-        "likes": 2972,
-        "comments": 400
+        "views": 479255,
+        "likes": 5202,
+        "comments": 623
       },
       "category": "20",
       "regionCode": "GB",
-      "timestamp": "2026-11-29T20:32:52.212Z",
-      "fetchedAt": "2026-11-29T20:32:52.212Z",
-      "views": 141835
+      "timestamp": "2026-11-30T08:25:41.365Z",
+      "fetchedAt": "2026-11-30T08:25:41.365Z",
+      "views": 479255
     },
     {
       "platform": "Youtube",
-      "topicId": "9vClitsufoI",
-      "title": "Revealing My $25,000 Rivals Account!",
-      "url": "https://www.youtube.com/watch?v=9vClitsufoI",
+      "topicId": "QLaPC2heXIQ",
+      "title": "We built a desert stronghold in the new age of Rust... ft Frost",
+      "url": "https://www.youtube.com/watch?v=QLaPC2heXIQ",
       "metrics": {
-        "views": 141812,
-        "likes": 2119,
-        "comments": 633
+        "views": 417633,
+        "likes": 9603,
+        "comments": 574
       },
       "category": "20",
       "regionCode": "GB",
-      "timestamp": "2026-11-29T20:32:52.212Z",
-      "fetchedAt": "2026-11-29T20:32:52.212Z",
-      "views": 141812
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "tArhx5T8Nlw",
-      "title": "‘ILY Season’ Special Clip | 2026 ENniversary - ENHYPEN (엔하이픈)",
-      "url": "https://www.youtube.com/watch?v=tArhx5T8Nlw",
-      "metrics": {
-        "views": 136575,
-        "likes": 24195,
-        "comments": 2397
-      },
-      "category": "24",
-      "regionCode": "GB",
-      "timestamp": "2026-11-29T20:32:52.212Z",
-      "fetchedAt": "2026-11-29T20:32:52.212Z",
-      "views": 136575
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "T25YbrVB22g",
-      "title": "1 Captain From Every Club",
-      "url": "https://www.youtube.com/watch?v=T25YbrVB22g",
-      "metrics": {
-        "views": 135174,
-        "likes": 2679,
-        "comments": 156
-      },
-      "category": "20",
-      "regionCode": "GB",
-      "timestamp": "2026-11-29T20:32:52.212Z",
-      "fetchedAt": "2026-11-29T20:32:52.212Z",
-      "views": 135174
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "pVhcrAG7VWc",
-      "title": "Thank God It's Christmas... Again! (Radio Edit)",
-      "url": "https://www.youtube.com/watch?v=pVhcrAG7VWc",
-      "metrics": {
-        "views": 132024,
-        "likes": 2324,
-        "comments": 75
-      },
-      "category": "10",
-      "regionCode": "GB",
-      "timestamp": "2026-11-29T20:32:52.212Z",
-      "fetchedAt": "2026-11-29T20:32:52.212Z",
-      "views": 132024
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "LRxGPJDuopk",
-      "title": "I Caught Him Online Dating...",
-      "url": "https://www.youtube.com/watch?v=LRxGPJDuopk",
-      "metrics": {
-        "views": 97076,
-        "likes": 1583,
-        "comments": 282
-      },
-      "category": "20",
-      "regionCode": "GB",
-      "timestamp": "2026-11-29T20:32:52.212Z",
-      "fetchedAt": "2026-11-29T20:32:52.212Z",
-      "views": 97076
+      "timestamp": "2026-11-30T08:25:41.365Z",
+      "fetchedAt": "2026-11-30T08:25:41.365Z",
+      "views": 417633
     },
     {
       "platform": "Youtube",
@@ -684,63 +348,95 @@
       "title": "ROBLOX DRAW THE OTHER HALF...",
       "url": "https://www.youtube.com/watch?v=Yv7HPZEJjYQ",
       "metrics": {
-        "views": 95374,
-        "likes": 2065,
-        "comments": 271
+        "views": 408026,
+        "likes": 3773,
+        "comments": 428
       },
       "category": "20",
       "regionCode": "GB",
-      "timestamp": "2026-11-29T20:32:52.212Z",
-      "fetchedAt": "2026-11-29T20:32:52.212Z",
-      "views": 95374
+      "timestamp": "2026-11-30T08:25:41.365Z",
+      "fetchedAt": "2026-11-30T08:25:41.365Z",
+      "views": 408026
     },
     {
       "platform": "Youtube",
-      "topicId": "7qv29EKyN0M",
-      "title": "I Built a ZOO for BABY ANIMALS in Minecraft...",
-      "url": "https://www.youtube.com/watch?v=7qv29EKyN0M",
+      "topicId": "ZRvT-iLDuo8",
+      "title": "I Spent $935,765 on the NEW HYDROGEN CAR In Driving Empire!",
+      "url": "https://www.youtube.com/watch?v=ZRvT-iLDuo8",
       "metrics": {
-        "views": 93068,
-        "likes": 1256,
-        "comments": 161
+        "views": 384981,
+        "likes": 4620,
+        "comments": 523
       },
       "category": "20",
       "regionCode": "GB",
-      "timestamp": "2026-11-29T20:32:52.212Z",
-      "fetchedAt": "2026-11-29T20:32:52.212Z",
-      "views": 93068
+      "timestamp": "2026-11-30T08:25:41.365Z",
+      "fetchedAt": "2026-11-30T08:25:41.365Z",
+      "views": 384981
     },
     {
       "platform": "Youtube",
-      "topicId": "8eP2y9CqhlQ",
-      "title": "Jux & Tiwa Savage & Shoday - TENSION (Official Music Video)",
-      "url": "https://www.youtube.com/watch?v=8eP2y9CqhlQ",
+      "topicId": "I-xnosDPZmw",
+      "title": "Jamming Withers in Our Hole - Sky Factory Season 7 EP 12",
+      "url": "https://www.youtube.com/watch?v=I-xnosDPZmw",
       "metrics": {
-        "views": 85903,
-        "likes": 7330,
-        "comments": 1275
+        "views": 347180,
+        "likes": 15696,
+        "comments": 1306
       },
-      "category": "10",
+      "category": "20",
       "regionCode": "GB",
-      "timestamp": "2026-11-29T20:32:52.212Z",
-      "fetchedAt": "2026-11-29T20:32:52.212Z",
-      "views": 85903
+      "timestamp": "2026-11-30T08:25:41.365Z",
+      "fetchedAt": "2026-11-30T08:25:41.365Z",
+      "views": 347180
     },
     {
       "platform": "Youtube",
-      "topicId": "PDvQXUf2RLc",
-      "title": "Toyah & Robert's Sunday Lunch: Eye Of The Tiger",
-      "url": "https://www.youtube.com/watch?v=PDvQXUf2RLc",
+      "topicId": "uMSZwMBvyHQ",
+      "title": "A New GTA 6 Update is Coming…",
+      "url": "https://www.youtube.com/watch?v=uMSZwMBvyHQ",
       "metrics": {
-        "views": 61248,
-        "likes": 1423,
-        "comments": 92
+        "views": 336600,
+        "likes": 3863,
+        "comments": 1451
       },
-      "category": "10",
+      "category": "20",
       "regionCode": "GB",
-      "timestamp": "2026-11-29T20:32:52.212Z",
-      "fetchedAt": "2026-11-29T20:32:52.212Z",
-      "views": 61248
+      "timestamp": "2026-11-30T08:25:41.365Z",
+      "fetchedAt": "2026-11-30T08:25:41.365Z",
+      "views": 336600
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "ZytlLMu6kEg",
+      "title": "40 INSANE Details In GTA 6! #2",
+      "url": "https://www.youtube.com/watch?v=ZytlLMu6kEg",
+      "metrics": {
+        "views": 332912,
+        "likes": 3549,
+        "comments": 139
+      },
+      "category": "20",
+      "regionCode": "GB",
+      "timestamp": "2026-11-30T08:25:41.365Z",
+      "fetchedAt": "2026-11-30T08:25:41.365Z",
+      "views": 332912
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "zM3AYmR3wPI",
+      "title": "🎄 Top 100 Christmas Songs of All Time 2027 🎅 Best Pop Christmas Hits & Holiday Music Playlist #3",
+      "url": "https://www.youtube.com/watch?v=zM3AYmR3wPI",
+      "metrics": {
+        "views": 316544,
+        "likes": 1068,
+        "comments": 17
+      },
+      "category": "22",
+      "regionCode": "GB",
+      "timestamp": "2026-11-30T08:25:41.365Z",
+      "fetchedAt": "2026-11-30T08:25:41.365Z",
+      "views": 316544
     },
     {
       "platform": "Youtube",
@@ -748,22 +444,310 @@
       "title": "Top Christmas Songs of All Time Playlist 🎄 Best Christmas Music 2027 🎅 Christmas Songs Playlist",
       "url": "https://www.youtube.com/watch?v=q7RFBaFpnvc",
       "metrics": {
-        "views": 17194,
-        "likes": 161,
-        "comments": 8
+        "views": 294216,
+        "likes": 803,
+        "comments": 68
       },
       "category": "10",
       "regionCode": "GB",
-      "timestamp": "2026-11-29T20:32:52.212Z",
-      "fetchedAt": "2026-11-29T20:32:52.212Z",
-      "views": 17194
+      "timestamp": "2026-11-30T08:25:41.365Z",
+      "fetchedAt": "2026-11-30T08:25:41.365Z",
+      "views": 294216
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "EJ4QP-CJiKg",
+      "title": "I Took His #1 Leaderboard...",
+      "url": "https://www.youtube.com/watch?v=EJ4QP-CJiKg",
+      "metrics": {
+        "views": 268054,
+        "likes": 3913,
+        "comments": 241
+      },
+      "category": "20",
+      "regionCode": "GB",
+      "timestamp": "2026-11-30T08:25:41.365Z",
+      "fetchedAt": "2026-11-30T08:25:41.365Z",
+      "views": 268054
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "mrXPz5RUXzo",
+      "title": "I found a needle in the haystack the engineering way!",
+      "url": "https://www.youtube.com/watch?v=mrXPz5RUXzo",
+      "metrics": {
+        "views": 249160,
+        "likes": 4243,
+        "comments": 172
+      },
+      "category": "20",
+      "regionCode": "GB",
+      "timestamp": "2026-11-30T08:25:41.365Z",
+      "fetchedAt": "2026-11-30T08:25:41.365Z",
+      "views": 249160
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "NwNSEqO-A_I",
+      "title": "Avengers Doomsday Final Trailers: Too Much or GIVE US MORE? | NR Podcast",
+      "url": "https://www.youtube.com/watch?v=NwNSEqO-A_I",
+      "metrics": {
+        "views": 240684,
+        "likes": 3898,
+        "comments": 356
+      },
+      "category": "24",
+      "regionCode": "GB",
+      "timestamp": "2026-11-30T08:25:41.365Z",
+      "fetchedAt": "2026-11-30T08:25:41.365Z",
+      "views": 240684
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "PYSGue2bTbc",
+      "title": "I Spent 50 Hours Robbing Mansions in GTA 6",
+      "url": "https://www.youtube.com/watch?v=PYSGue2bTbc",
+      "metrics": {
+        "views": 231748,
+        "likes": 2688,
+        "comments": 133
+      },
+      "category": "20",
+      "regionCode": "GB",
+      "timestamp": "2026-11-30T08:25:41.365Z",
+      "fetchedAt": "2026-11-30T08:25:41.365Z",
+      "views": 231748
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "Hy1bZ1QKYDk",
+      "title": "Making $6,274,918,712 Using a MAGNET in Roblox",
+      "url": "https://www.youtube.com/watch?v=Hy1bZ1QKYDk",
+      "metrics": {
+        "views": 221256,
+        "likes": 5338,
+        "comments": 239
+      },
+      "category": "20",
+      "regionCode": "GB",
+      "timestamp": "2026-11-30T08:25:41.365Z",
+      "fetchedAt": "2026-11-30T08:25:41.365Z",
+      "views": 221256
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "8eP2y9CqhlQ",
+      "title": "Jux & Tiwa Savage & Shoday - TENSION (Official Music Video)",
+      "url": "https://www.youtube.com/watch?v=8eP2y9CqhlQ",
+      "metrics": {
+        "views": 216181,
+        "likes": 11506,
+        "comments": 1705
+      },
+      "category": "10",
+      "regionCode": "GB",
+      "timestamp": "2026-11-30T08:25:41.365Z",
+      "fetchedAt": "2026-11-30T08:25:41.365Z",
+      "views": 216181
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "KW8DIBVoIIk",
+      "title": "Total Roblox Drama except I turn EVIL halfway through 😈",
+      "url": "https://www.youtube.com/watch?v=KW8DIBVoIIk",
+      "metrics": {
+        "views": 214740,
+        "likes": 11009,
+        "comments": 1629
+      },
+      "category": "20",
+      "regionCode": "GB",
+      "timestamp": "2026-11-30T08:25:41.365Z",
+      "fetchedAt": "2026-11-30T08:25:41.365Z",
+      "views": 214740
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "XRamJLAgtc0",
+      "title": "Breaking GTA 6 and finding Speedrun Strats - Chapter 2 (Second Playthrough)",
+      "url": "https://www.youtube.com/watch?v=XRamJLAgtc0",
+      "metrics": {
+        "views": 200712,
+        "likes": 1036,
+        "comments": 2
+      },
+      "category": "20",
+      "regionCode": "GB",
+      "timestamp": "2026-11-30T08:25:41.365Z",
+      "fetchedAt": "2026-11-30T08:25:41.365Z",
+      "views": 200712
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "LRxGPJDuopk",
+      "title": "I Caught Him Online Dating...",
+      "url": "https://www.youtube.com/watch?v=LRxGPJDuopk",
+      "metrics": {
+        "views": 196212,
+        "likes": 2301,
+        "comments": 395
+      },
+      "category": "20",
+      "regionCode": "GB",
+      "timestamp": "2026-11-30T08:25:41.365Z",
+      "fetchedAt": "2026-11-30T08:25:41.365Z",
+      "views": 196212
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "T25YbrVB22g",
+      "title": "1 Captain From Every Club",
+      "url": "https://www.youtube.com/watch?v=T25YbrVB22g",
+      "metrics": {
+        "views": 194120,
+        "likes": 3278,
+        "comments": 182
+      },
+      "category": "20",
+      "regionCode": "GB",
+      "timestamp": "2026-11-30T08:25:41.365Z",
+      "fetchedAt": "2026-11-30T08:25:41.365Z",
+      "views": 194120
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "QvakgF22upw",
+      "title": "finding a bean in a ball pit",
+      "url": "https://www.youtube.com/watch?v=QvakgF22upw",
+      "metrics": {
+        "views": 178322,
+        "likes": 3668,
+        "comments": 196
+      },
+      "category": "20",
+      "regionCode": "GB",
+      "timestamp": "2026-11-30T08:25:41.365Z",
+      "fetchedAt": "2026-11-30T08:25:41.365Z",
+      "views": 178322
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "MsZzKlLF_IY",
+      "title": "12x 1 OF 5 ICON PICKS! 🤯 FC 27 Ultimate Team",
+      "url": "https://www.youtube.com/watch?v=MsZzKlLF_IY",
+      "metrics": {
+        "views": 148078,
+        "likes": 1856,
+        "comments": 99
+      },
+      "category": "20",
+      "regionCode": "GB",
+      "timestamp": "2026-11-30T08:25:41.365Z",
+      "fetchedAt": "2026-11-30T08:25:41.365Z",
+      "views": 148078
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "bCbRDUceQp8",
+      "title": "Goldbridge Plays GTA 6 Episode 3",
+      "url": "https://www.youtube.com/watch?v=bCbRDUceQp8",
+      "metrics": {
+        "views": 126061,
+        "likes": 1500,
+        "comments": 42
+      },
+      "category": "20",
+      "regionCode": "GB",
+      "timestamp": "2026-11-30T08:25:41.365Z",
+      "fetchedAt": "2026-11-30T08:25:41.365Z",
+      "views": 126061
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "PDvQXUf2RLc",
+      "title": "Toyah & Robert's Sunday Lunch: Eye Of The Tiger",
+      "url": "https://www.youtube.com/watch?v=PDvQXUf2RLc",
+      "metrics": {
+        "views": 110871,
+        "likes": 1770,
+        "comments": 125
+      },
+      "category": "10",
+      "regionCode": "GB",
+      "timestamp": "2026-11-30T08:25:41.365Z",
+      "fetchedAt": "2026-11-30T08:25:41.365Z",
+      "views": 110871
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "y33VBVQq-vY",
+      "title": "I Robbed 22 BANKS in GTA 6 and Nobody Noticed",
+      "url": "https://www.youtube.com/watch?v=y33VBVQq-vY",
+      "metrics": {
+        "views": 78315,
+        "likes": 1265,
+        "comments": 57
+      },
+      "category": "20",
+      "regionCode": "GB",
+      "timestamp": "2026-11-30T08:25:41.365Z",
+      "fetchedAt": "2026-11-30T08:25:41.365Z",
+      "views": 78315
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "XDYoWYmVHVM",
+      "title": "I Bought 3 NEW Thunderstruck ICONS For My Team! (OGRTG #66)",
+      "url": "https://www.youtube.com/watch?v=XDYoWYmVHVM",
+      "metrics": {
+        "views": 57453,
+        "likes": 793,
+        "comments": 29
+      },
+      "category": "20",
+      "regionCode": "GB",
+      "timestamp": "2026-11-30T08:25:41.365Z",
+      "fetchedAt": "2026-11-30T08:25:41.365Z",
+      "views": 57453
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "z7UA6UHFZpg",
+      "title": "DONE",
+      "url": "https://www.youtube.com/watch?v=z7UA6UHFZpg",
+      "metrics": {
+        "views": 22306,
+        "likes": 532,
+        "comments": 62
+      },
+      "category": "10",
+      "regionCode": "GB",
+      "timestamp": "2026-11-30T08:25:41.365Z",
+      "fetchedAt": "2026-11-30T08:25:41.365Z",
+      "views": 22306
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "bedVcGiGeM0",
+      "title": "Malzo x Lil Macks - 3 Double O [Music Video]",
+      "url": "https://www.youtube.com/watch?v=bedVcGiGeM0",
+      "metrics": {
+        "views": 5893,
+        "likes": 379,
+        "comments": 18
+      },
+      "category": "10",
+      "regionCode": "GB",
+      "timestamp": "2026-11-30T08:25:41.365Z",
+      "fetchedAt": "2026-11-30T08:25:41.365Z",
+      "views": 5893
     }
   ],
   "meta": {
     "region": "GB",
-    "generatedAt": "2026-11-29T20:32:52.789Z",
-    "fetchedAt": "2026-11-29T20:32:52.212Z",
-    "videoCount": 47,
+    "generatedAt": "2026-11-30T08:25:41.923Z",
+    "fetchedAt": "2026-11-30T08:25:41.365Z",
+    "videoCount": 46,
     "cached": false,
     "source": "render-backend"
   }
