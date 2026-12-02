@@ -4,7 +4,7 @@
   "refreshed": true,
   "page": 1,
   "limit": 50,
-  "count": 48,
+  "count": 47,
   "data": [
     {
       "platform": "Youtube",
@@ -12,223 +12,47 @@
       "title": "Star Wars: Starfighter | Teaser Trailer | In Theaters May 28, 2027",
       "url": "https://www.youtube.com/watch?v=-2--8j4JRcI",
       "metrics": {
-        "views": 10046149,
-        "likes": 201615,
-        "comments": 17387
+        "views": 18165654,
+        "likes": 280180,
+        "comments": 22926
       },
       "category": "24",
       "regionCode": "GB",
-      "timestamp": "2026-12-01T02:06:38.343Z",
-      "fetchedAt": "2026-12-01T02:06:38.343Z",
-      "views": 10046149
+      "timestamp": "2026-12-02T02:33:48.146Z",
+      "fetchedAt": "2026-12-02T02:33:48.146Z",
+      "views": 18165654
     },
     {
       "platform": "Youtube",
-      "topicId": "NUCu7Y7CfAc",
-      "title": "Luxury (Official Audio) Cheema Y Ft Gur Sidhu | Punjabi Song 2026",
-      "url": "https://www.youtube.com/watch?v=NUCu7Y7CfAc",
+      "topicId": "XR0zx5NUu-I",
+      "title": "The Take | Official Teaser | Netflix",
+      "url": "https://www.youtube.com/watch?v=XR0zx5NUu-I",
       "metrics": {
-        "views": 4447491,
-        "likes": 48067,
-        "comments": 1106
+        "views": 4417965,
+        "likes": 61978,
+        "comments": 5979
       },
-      "category": "10",
+      "category": "24",
       "regionCode": "GB",
-      "timestamp": "2026-12-01T02:06:38.343Z",
-      "fetchedAt": "2026-12-01T02:06:38.343Z",
-      "views": 4447491
+      "timestamp": "2026-12-02T02:33:48.146Z",
+      "fetchedAt": "2026-12-02T02:33:48.146Z",
+      "views": 4417965
     },
     {
       "platform": "Youtube",
-      "topicId": "YqDI8mOYZ5E",
-      "title": "GTA 6 #3",
-      "url": "https://www.youtube.com/watch?v=YqDI8mOYZ5E",
+      "topicId": "BaRFGlaVsR8",
+      "title": "Voltron - Exclusive Trailer (2027) Henry Cavill, Alba Baptista, Sterling K. Brown",
+      "url": "https://www.youtube.com/watch?v=BaRFGlaVsR8",
       "metrics": {
-        "views": 3193935,
-        "likes": 162967,
-        "comments": 15287
+        "views": 3030307,
+        "likes": 48569,
+        "comments": 6005
       },
-      "category": "20",
+      "category": "24",
       "regionCode": "GB",
-      "timestamp": "2026-12-01T02:06:38.343Z",
-      "fetchedAt": "2026-12-01T02:06:38.343Z",
-      "views": 3193935
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "ZWR9U4T8No4",
-      "title": "Dream Girl (Music Video) Jordan Sandhu | Tanu Grewal | Kaptaan | Avvy Sra | New Punjabi Songs 2026",
-      "url": "https://www.youtube.com/watch?v=ZWR9U4T8No4",
-      "metrics": {
-        "views": 1985294,
-        "likes": 7124,
-        "comments": 159
-      },
-      "category": "10",
-      "regionCode": "GB",
-      "timestamp": "2026-12-01T02:06:38.343Z",
-      "fetchedAt": "2026-12-01T02:06:38.343Z",
-      "views": 1985294
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "fFiGWddOs4M",
-      "title": "It’s actually over..",
-      "url": "https://www.youtube.com/watch?v=fFiGWddOs4M",
-      "metrics": {
-        "views": 1677000,
-        "likes": 47594,
-        "comments": 10157
-      },
-      "category": "20",
-      "regionCode": "GB",
-      "timestamp": "2026-12-01T02:06:38.343Z",
-      "fetchedAt": "2026-12-01T02:06:38.343Z",
-      "views": 1677000
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "OLVzsIdJkGs",
-      "title": "Everything Changed in the NEW GTA 6 Update",
-      "url": "https://www.youtube.com/watch?v=OLVzsIdJkGs",
-      "metrics": {
-        "views": 1179778,
-        "likes": 17890,
-        "comments": 3211
-      },
-      "category": "20",
-      "regionCode": "GB",
-      "timestamp": "2026-12-01T02:06:38.343Z",
-      "fetchedAt": "2026-12-01T02:06:38.343Z",
-      "views": 1179778
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "Ez4Ii3u3zko",
-      "title": "♟ Chess | Salesforce FIDE World Championship 2026 | Game 6 | 🇮🇳 Gukesh D 🆚 Javokhir Sindarov  🇺🇿",
-      "url": "https://www.youtube.com/watch?v=Ez4Ii3u3zko",
-      "metrics": {
-        "views": 1041860,
-        "likes": 5850,
-        "comments": 38
-      },
-      "category": "17",
-      "regionCode": "GB",
-      "timestamp": "2026-12-01T02:06:38.343Z",
-      "fetchedAt": "2026-12-01T02:06:38.343Z",
-      "views": 1041860
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "EOG130DuRdE",
-      "title": "The Holidays Are Coming to Hay Day!",
-      "url": "https://www.youtube.com/watch?v=EOG130DuRdE",
-      "metrics": {
-        "views": 960757,
-        "likes": 21269,
-        "comments": 940
-      },
-      "category": "20",
-      "regionCode": "GB",
-      "timestamp": "2026-12-01T02:06:38.343Z",
-      "fetchedAt": "2026-12-01T02:06:38.343Z",
-      "views": 960757
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "W_Z1abJ6des",
-      "title": "Toni de la Brasov  ❄️🧑‍🎄 Scrie-i Moșului de mine ❄️🧑‍🎄 Ce sarbatoare mișto ❄️🧑‍🎄 Oficial video 2026",
-      "url": "https://www.youtube.com/watch?v=W_Z1abJ6des",
-      "metrics": {
-        "views": 823317,
-        "likes": 17790,
-        "comments": 370
-      },
-      "category": "10",
-      "regionCode": "GB",
-      "timestamp": "2026-12-01T02:06:38.343Z",
-      "fetchedAt": "2026-12-01T02:06:38.343Z",
-      "views": 823317
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "8eP2y9CqhlQ",
-      "title": "Jux & Tiwa Savage & Shoday - TENSION (Official Music Video)",
-      "url": "https://www.youtube.com/watch?v=8eP2y9CqhlQ",
-      "metrics": {
-        "views": 807100,
-        "likes": 18081,
-        "comments": 2168
-      },
-      "category": "10",
-      "regionCode": "GB",
-      "timestamp": "2026-12-01T02:06:38.343Z",
-      "fetchedAt": "2026-12-01T02:06:38.343Z",
-      "views": 807100
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "q7RFBaFpnvc",
-      "title": "Top Christmas Songs of All Time Playlist 🎄 Best Christmas Music 2027 🎅 Christmas Songs Playlist",
-      "url": "https://www.youtube.com/watch?v=q7RFBaFpnvc",
-      "metrics": {
-        "views": 680691,
-        "likes": 1865,
-        "comments": 115
-      },
-      "category": "10",
-      "regionCode": "GB",
-      "timestamp": "2026-12-01T02:06:38.343Z",
-      "fetchedAt": "2026-12-01T02:06:38.343Z",
-      "views": 680691
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "_00qdY-e-iw",
-      "title": "YAY RAT GAME",
-      "url": "https://www.youtube.com/watch?v=_00qdY-e-iw",
-      "metrics": {
-        "views": 620005,
-        "likes": 30352,
-        "comments": 1073
-      },
-      "category": "20",
-      "regionCode": "GB",
-      "timestamp": "2026-12-01T02:06:38.343Z",
-      "fetchedAt": "2026-12-01T02:06:38.343Z",
-      "views": 620005
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "TYL__krGVvc",
-      "title": "GTA 6 NEW UPDATE Is Finally Here! Here's Everything That Changed...",
-      "url": "https://www.youtube.com/watch?v=TYL__krGVvc",
-      "metrics": {
-        "views": 608340,
-        "likes": 8217,
-        "comments": 1532
-      },
-      "category": "20",
-      "regionCode": "GB",
-      "timestamp": "2026-12-01T02:06:38.343Z",
-      "fetchedAt": "2026-12-01T02:06:38.343Z",
-      "views": 608340
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "7k6VhI-r6rc",
-      "title": "Top 50 Christmas Songs of All Time 🎅🏼 Classic Christmas Music with Fireplace 🎅🏼 Merry Christmas 2027",
-      "url": "https://www.youtube.com/watch?v=7k6VhI-r6rc",
-      "metrics": {
-        "views": 602475,
-        "likes": 1139,
-        "comments": 33
-      },
-      "category": "10",
-      "regionCode": "GB",
-      "timestamp": "2026-12-01T02:06:38.343Z",
-      "fetchedAt": "2026-12-01T02:06:38.343Z",
-      "views": 602475
+      "timestamp": "2026-12-02T02:33:48.146Z",
+      "fetchedAt": "2026-12-02T02:33:48.146Z",
+      "views": 3030307
     },
     {
       "platform": "Youtube",
@@ -236,271 +60,111 @@
       "title": "Why Does Key Lento Feel So Real?",
       "url": "https://www.youtube.com/watch?v=aRxLqjhQhWY",
       "metrics": {
-        "views": 554957,
-        "likes": 26529,
-        "comments": 1628
+        "views": 2295265,
+        "likes": 68747,
+        "comments": 3454
       },
       "category": "20",
       "regionCode": "GB",
-      "timestamp": "2026-12-01T02:06:38.343Z",
-      "fetchedAt": "2026-12-01T02:06:38.343Z",
-      "views": 554957
+      "timestamp": "2026-12-02T02:33:48.146Z",
+      "fetchedAt": "2026-12-02T02:33:48.146Z",
+      "views": 2295265
     },
     {
       "platform": "Youtube",
-      "topicId": "Ug-laMa2_Ec",
-      "title": "IVORIAN DOLL & HIMRA - ÇA MOUSSE (CLIP OFFICIEL)",
-      "url": "https://www.youtube.com/watch?v=Ug-laMa2_Ec",
+      "topicId": "o0PrjF7u8ow",
+      "title": "Kirby and the World Beyond – Pre-Order Trailer – Nintendo Switch 2",
+      "url": "https://www.youtube.com/watch?v=o0PrjF7u8ow",
       "metrics": {
-        "views": 494631,
-        "likes": 60585,
-        "comments": 5552
+        "views": 1795454,
+        "likes": 63379,
+        "comments": 9405
+      },
+      "category": "20",
+      "regionCode": "GB",
+      "timestamp": "2026-12-02T02:33:48.146Z",
+      "fetchedAt": "2026-12-02T02:33:48.146Z",
+      "views": 1795454
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "I2-d9wjlNu4",
+      "title": "EETHA - Mirch Masala (Music Video) Shraddha K, Akshara S | Shreya G, Madhura D | Ajay-Atul,Amitabh B",
+      "url": "https://www.youtube.com/watch?v=I2-d9wjlNu4",
+      "metrics": {
+        "views": 1788264,
+        "likes": 50525,
+        "comments": 1024
       },
       "category": "10",
       "regionCode": "GB",
-      "timestamp": "2026-12-01T02:06:38.343Z",
-      "fetchedAt": "2026-12-01T02:06:38.343Z",
-      "views": 494631
+      "timestamp": "2026-12-02T02:33:48.146Z",
+      "fetchedAt": "2026-12-02T02:33:48.146Z",
+      "views": 1788264
     },
     {
       "platform": "Youtube",
-      "topicId": "aou3FAKNGgU",
-      "title": "Dj Elynzoo - One life",
-      "url": "https://www.youtube.com/watch?v=aou3FAKNGgU",
+      "topicId": "srSGDJOz4BM",
+      "title": "Alaakaa Loova (Tamil) Video Song | OM | Dhanush | Mammootty | Sai Pallavi | Rajkumar | Sai",
+      "url": "https://www.youtube.com/watch?v=srSGDJOz4BM",
       "metrics": {
-        "views": 494115,
-        "likes": 5310,
-        "comments": 53
+        "views": 1702077,
+        "likes": 34479,
+        "comments": 879
       },
       "category": "10",
       "regionCode": "GB",
-      "timestamp": "2026-12-01T02:06:38.343Z",
-      "fetchedAt": "2026-12-01T02:06:38.343Z",
-      "views": 494115
+      "timestamp": "2026-12-02T02:33:48.146Z",
+      "fetchedAt": "2026-12-02T02:33:48.146Z",
+      "views": 1702077
     },
     {
       "platform": "Youtube",
-      "topicId": "Me_NU5PI8Vk",
-      "title": "The biggest launch in gaming history has one major flaw...",
-      "url": "https://www.youtube.com/watch?v=Me_NU5PI8Vk",
+      "topicId": "HDNkz2OC8l8",
+      "title": "Avengers: Doomsday | “Consequences” Trailer | Marvel Studios",
+      "url": "https://www.youtube.com/watch?v=HDNkz2OC8l8",
       "metrics": {
-        "views": 477880,
-        "likes": 9862,
-        "comments": 688
+        "views": 865345,
+        "likes": 4924,
+        "comments": 304
       },
-      "category": "28",
+      "category": "1",
       "regionCode": "GB",
-      "timestamp": "2026-12-01T02:06:38.343Z",
-      "fetchedAt": "2026-12-01T02:06:38.343Z",
-      "views": 477880
+      "timestamp": "2026-12-02T02:33:48.146Z",
+      "fetchedAt": "2026-12-02T02:33:48.146Z",
+      "views": 865345
     },
     {
       "platform": "Youtube",
-      "topicId": "2d8b0TsYlSU",
-      "title": "Ashe - Stop The Wedding! (Lyrics)",
-      "url": "https://www.youtube.com/watch?v=2d8b0TsYlSU",
+      "topicId": "iaFyJacajwY",
+      "title": "Seungmin \"FOR.EVER\" | [Stray Kids : SKZ-PLAYER]",
+      "url": "https://www.youtube.com/watch?v=iaFyJacajwY",
       "metrics": {
-        "views": 405400,
-        "likes": 1615,
-        "comments": 51
-      },
-      "category": "10",
-      "regionCode": "GB",
-      "timestamp": "2026-12-01T02:06:38.343Z",
-      "fetchedAt": "2026-12-01T02:06:38.343Z",
-      "views": 405400
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "sZ4xhK6JAsk",
-      "title": "GAME 6 INCLUDES A BRILLIANT !! SAC OF THE ROOOOOOOOOOOK!!!!",
-      "url": "https://www.youtube.com/watch?v=sZ4xhK6JAsk",
-      "metrics": {
-        "views": 378941,
-        "likes": 8333,
-        "comments": 803
-      },
-      "category": "20",
-      "regionCode": "GB",
-      "timestamp": "2026-12-01T02:06:38.343Z",
-      "fetchedAt": "2026-12-01T02:06:38.343Z",
-      "views": 378941
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "XlAYTM0gWNo",
-      "title": "Guess The Streamers View Count Game???",
-      "url": "https://www.youtube.com/watch?v=XlAYTM0gWNo",
-      "metrics": {
-        "views": 311680,
-        "likes": 5213,
-        "comments": 240
-      },
-      "category": "20",
-      "regionCode": "GB",
-      "timestamp": "2026-12-01T02:06:38.343Z",
-      "fetchedAt": "2026-12-01T02:06:38.343Z",
-      "views": 311680
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "ZXy1IFl7LgU",
-      "title": "Fortnite Chapter 8 “INFINITE” | Official Teaser Trailer ",
-      "url": "https://www.youtube.com/watch?v=ZXy1IFl7LgU",
-      "metrics": {
-        "views": 289012,
-        "likes": 4706,
-        "comments": 233
-      },
-      "category": "20",
-      "regionCode": "GB",
-      "timestamp": "2026-12-01T02:06:38.343Z",
-      "fetchedAt": "2026-12-01T02:06:38.343Z",
-      "views": 289012
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "Ab4d_oqnBn4",
-      "title": "Minecraft, But You Can COMBINE MOBS!",
-      "url": "https://www.youtube.com/watch?v=Ab4d_oqnBn4",
-      "metrics": {
-        "views": 222880,
-        "likes": 2395,
-        "comments": 342
-      },
-      "category": "24",
-      "regionCode": "GB",
-      "timestamp": "2026-12-01T02:06:38.343Z",
-      "fetchedAt": "2026-12-01T02:06:38.343Z",
-      "views": 222880
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "WpXb1PjTTxA",
-      "title": "Gears of War: E-Day | Season 2 Trailer",
-      "url": "https://www.youtube.com/watch?v=WpXb1PjTTxA",
-      "metrics": {
-        "views": 166738,
-        "likes": 9827,
-        "comments": 1413
-      },
-      "category": "20",
-      "regionCode": "GB",
-      "timestamp": "2026-12-01T02:06:38.343Z",
-      "fetchedAt": "2026-12-01T02:06:38.343Z",
-      "views": 166738
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "IwrDiI7ghFA",
-      "title": "INSANE ENDING | Grand Theft Auto 6 - Part 13 (END)",
-      "url": "https://www.youtube.com/watch?v=IwrDiI7ghFA",
-      "metrics": {
-        "views": 158228,
-        "likes": 4945,
-        "comments": 762
-      },
-      "category": "20",
-      "regionCode": "GB",
-      "timestamp": "2026-12-01T02:06:38.343Z",
-      "fetchedAt": "2026-12-01T02:06:38.343Z",
-      "views": 158228
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "PDvQXUf2RLc",
-      "title": "Toyah & Robert's Sunday Lunch: Eye Of The Tiger",
-      "url": "https://www.youtube.com/watch?v=PDvQXUf2RLc",
-      "metrics": {
-        "views": 145369,
-        "likes": 1958,
-        "comments": 141
+        "views": 843888,
+        "likes": 146042,
+        "comments": 8257
       },
       "category": "10",
       "regionCode": "GB",
-      "timestamp": "2026-12-01T02:06:38.343Z",
-      "fetchedAt": "2026-12-01T02:06:38.343Z",
-      "views": 145369
+      "timestamp": "2026-12-02T02:33:48.146Z",
+      "fetchedAt": "2026-12-02T02:33:48.146Z",
+      "views": 843888
     },
     {
       "platform": "Youtube",
-      "topicId": "9RbkF5pn0So",
-      "title": "I Tore my ACL…",
-      "url": "https://www.youtube.com/watch?v=9RbkF5pn0So",
+      "topicId": "Zk3lVZLOz7c",
+      "title": "Marius Chină ✗ Serena ✗ Ionuț Dolănescu ✗ Codruța Filip - Înflorește România 🇷🇴 Videoclip Oficial",
+      "url": "https://www.youtube.com/watch?v=Zk3lVZLOz7c",
       "metrics": {
-        "views": 137801,
-        "likes": 6486,
-        "comments": 342
-      },
-      "category": "20",
-      "regionCode": "GB",
-      "timestamp": "2026-12-01T02:06:38.343Z",
-      "fetchedAt": "2026-12-01T02:06:38.343Z",
-      "views": 137801
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "fC-FgGC5dmU",
-      "title": "Jurassic World Evolution 3: Sanctuary Expansion | Official Announce Trailer",
-      "url": "https://www.youtube.com/watch?v=fC-FgGC5dmU",
-      "metrics": {
-        "views": 131609,
-        "likes": 7163,
-        "comments": 547
-      },
-      "category": "20",
-      "regionCode": "GB",
-      "timestamp": "2026-12-01T02:06:38.343Z",
-      "fetchedAt": "2026-12-01T02:06:38.343Z",
-      "views": 131609
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "g6tuEVa_Ubo",
-      "title": "FERO - KUSH",
-      "url": "https://www.youtube.com/watch?v=g6tuEVa_Ubo",
-      "metrics": {
-        "views": 126413,
-        "likes": 4662,
-        "comments": 189
+        "views": 808023,
+        "likes": 7663,
+        "comments": 290
       },
       "category": "10",
       "regionCode": "GB",
-      "timestamp": "2026-12-01T02:06:38.343Z",
-      "fetchedAt": "2026-12-01T02:06:38.343Z",
-      "views": 126413
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "ZaQcYVmgdbo",
-      "title": "STAR WARS STARFIGHTER TRAILER 2027 Ryan Gosling & New Jedi Order Breakdown",
-      "url": "https://www.youtube.com/watch?v=ZaQcYVmgdbo",
-      "metrics": {
-        "views": 119836,
-        "likes": 2694,
-        "comments": 452
-      },
-      "category": "24",
-      "regionCode": "GB",
-      "timestamp": "2026-12-01T02:06:38.343Z",
-      "fetchedAt": "2026-12-01T02:06:38.343Z",
-      "views": 119836
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "KwUmWQpAvVI",
-      "title": "STAR WARS: STARFIGHTER Official Trailer (2027) Ryan Gosling",
-      "url": "https://www.youtube.com/watch?v=KwUmWQpAvVI",
-      "metrics": {
-        "views": 109659,
-        "likes": 1800,
-        "comments": 316
-      },
-      "category": "24",
-      "regionCode": "GB",
-      "timestamp": "2026-12-01T02:06:38.343Z",
-      "fetchedAt": "2026-12-01T02:06:38.343Z",
-      "views": 109659
+      "timestamp": "2026-12-02T02:33:48.146Z",
+      "fetchedAt": "2026-12-02T02:33:48.146Z",
+      "views": 808023
     },
     {
       "platform": "Youtube",
@@ -508,278 +172,598 @@
       "title": "Star Wars: Starfighter Teaser Trailer Breakdown: Star Wars Easter Eggs you missed!",
       "url": "https://www.youtube.com/watch?v=pUCpaRe18uY",
       "metrics": {
-        "views": 109525,
-        "likes": 2645,
+        "views": 678403,
+        "likes": 7880,
+        "comments": 660
+      },
+      "category": "1",
+      "regionCode": "GB",
+      "timestamp": "2026-12-02T02:33:48.146Z",
+      "fetchedAt": "2026-12-02T02:33:48.146Z",
+      "views": 678403
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "1KooqnG5C00",
+      "title": "The Studio — Season 2 Official Teaser | Apple TV",
+      "url": "https://www.youtube.com/watch?v=1KooqnG5C00",
+      "metrics": {
+        "views": 536274,
+        "likes": 7406,
         "comments": 275
       },
+      "category": "24",
+      "regionCode": "GB",
+      "timestamp": "2026-12-02T02:33:48.146Z",
+      "fetchedAt": "2026-12-02T02:33:48.146Z",
+      "views": 536274
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "QflpAntR4to",
+      "title": "I Played GTA 6 In Roblox..",
+      "url": "https://www.youtube.com/watch?v=QflpAntR4to",
+      "metrics": {
+        "views": 449997,
+        "likes": 5235,
+        "comments": 947
+      },
+      "category": "20",
+      "regionCode": "GB",
+      "timestamp": "2026-12-02T02:33:48.146Z",
+      "fetchedAt": "2026-12-02T02:33:48.146Z",
+      "views": 449997
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "TcK5zMMDEts",
+      "title": "DARK vs HACKER ISLAND in Minecraft!",
+      "url": "https://www.youtube.com/watch?v=TcK5zMMDEts",
+      "metrics": {
+        "views": 444398,
+        "likes": 3523,
+        "comments": 430
+      },
+      "category": "24",
+      "regionCode": "GB",
+      "timestamp": "2026-12-02T02:33:48.146Z",
+      "fetchedAt": "2026-12-02T02:33:48.146Z",
+      "views": 444398
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "pXSVNgRAodU",
+      "title": "ABSOLUTELY UNBELIEVABLE Guess The Elo",
+      "url": "https://www.youtube.com/watch?v=pXSVNgRAodU",
+      "metrics": {
+        "views": 392510,
+        "likes": 9216,
+        "comments": 740
+      },
+      "category": "24",
+      "regionCode": "GB",
+      "timestamp": "2026-12-02T02:33:48.146Z",
+      "fetchedAt": "2026-12-02T02:33:48.146Z",
+      "views": 392510
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "VCrZUc-K9oU",
+      "title": "Honest Trailers | You Can See Everything",
+      "url": "https://www.youtube.com/watch?v=VCrZUc-K9oU",
+      "metrics": {
+        "views": 357821,
+        "likes": 6719,
+        "comments": 627
+      },
+      "category": "22",
+      "regionCode": "GB",
+      "timestamp": "2026-12-02T02:33:48.146Z",
+      "fetchedAt": "2026-12-02T02:33:48.146Z",
+      "views": 357821
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "KwUmWQpAvVI",
+      "title": "STAR WARS: STARFIGHTER Official Trailer (2027) Ryan Gosling",
+      "url": "https://www.youtube.com/watch?v=KwUmWQpAvVI",
+      "metrics": {
+        "views": 332231,
+        "likes": 3539,
+        "comments": 710
+      },
+      "category": "24",
+      "regionCode": "GB",
+      "timestamp": "2026-12-02T02:33:48.146Z",
+      "fetchedAt": "2026-12-02T02:33:48.146Z",
+      "views": 332231
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "lAsS0qiuPeE",
+      "title": "Becoming a TSUNAMI To Troll My Friends In Minecraft!",
+      "url": "https://www.youtube.com/watch?v=lAsS0qiuPeE",
+      "metrics": {
+        "views": 325000,
+        "likes": 4575,
+        "comments": 378
+      },
+      "category": "20",
+      "regionCode": "GB",
+      "timestamp": "2026-12-02T02:33:48.146Z",
+      "fetchedAt": "2026-12-02T02:33:48.146Z",
+      "views": 325000
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "ltU3ji37SEI",
+      "title": "I Attempted A Gaming Gauntlet...",
+      "url": "https://www.youtube.com/watch?v=ltU3ji37SEI",
+      "metrics": {
+        "views": 320127,
+        "likes": 5748,
+        "comments": 348
+      },
+      "category": "20",
+      "regionCode": "GB",
+      "timestamp": "2026-12-02T02:33:48.146Z",
+      "fetchedAt": "2026-12-02T02:33:48.146Z",
+      "views": 320127
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "pUXYmIs-CQA",
+      "title": "THE TAKE Official Trailer (2027) Denzel Washington, Robert Pattinson",
+      "url": "https://www.youtube.com/watch?v=pUXYmIs-CQA",
+      "metrics": {
+        "views": 313800,
+        "likes": 2071,
+        "comments": 318
+      },
       "category": "1",
       "regionCode": "GB",
-      "timestamp": "2026-12-01T02:06:38.343Z",
-      "fetchedAt": "2026-12-01T02:06:38.343Z",
-      "views": 109525
+      "timestamp": "2026-12-02T02:33:48.146Z",
+      "fetchedAt": "2026-12-02T02:33:48.146Z",
+      "views": 313800
     },
     {
       "platform": "Youtube",
-      "topicId": "vSaAoNmq-ck",
-      "title": "Patriotic",
-      "url": "https://www.youtube.com/watch?v=vSaAoNmq-ck",
+      "topicId": "keP4Gp4I4Ts",
+      "title": "Top 50 Christmas Songs of All Time 🎄 Best Christmas Songs Playlist 2027",
+      "url": "https://www.youtube.com/watch?v=keP4Gp4I4Ts",
       "metrics": {
-        "views": 97224,
-        "likes": 7525,
-        "comments": 649
+        "views": 288040,
+        "likes": 815,
+        "comments": 73
       },
       "category": "10",
       "regionCode": "GB",
-      "timestamp": "2026-12-01T02:06:38.343Z",
-      "fetchedAt": "2026-12-01T02:06:38.343Z",
-      "views": 97224
+      "timestamp": "2026-12-02T02:33:48.146Z",
+      "fetchedAt": "2026-12-02T02:33:48.146Z",
+      "views": 288040
     },
     {
       "platform": "Youtube",
-      "topicId": "jukk0dDGDOc",
-      "title": "STAR WARS: STARFIGHTER Official Trailer (2027) Ryan Golsing",
-      "url": "https://www.youtube.com/watch?v=jukk0dDGDOc",
+      "topicId": "Ca2Kut-H900",
+      "title": "RAYE, Amma, Absolutely - 'Joy.' (Live at The 100th Macy’s Thanksgiving Day Parade)",
+      "url": "https://www.youtube.com/watch?v=Ca2Kut-H900",
       "metrics": {
-        "views": 92969,
-        "likes": 1252,
-        "comments": 232
-      },
-      "category": "1",
-      "regionCode": "GB",
-      "timestamp": "2026-12-01T02:06:38.343Z",
-      "fetchedAt": "2026-12-01T02:06:38.343Z",
-      "views": 92969
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "HYFVlubyukQ",
-      "title": "STARFIGHTER TRAILER BREAKDOWN..",
-      "url": "https://www.youtube.com/watch?v=HYFVlubyukQ",
-      "metrics": {
-        "views": 80334,
-        "likes": 858,
-        "comments": 198
-      },
-      "category": "24",
-      "regionCode": "GB",
-      "timestamp": "2026-12-01T02:06:38.343Z",
-      "fetchedAt": "2026-12-01T02:06:38.343Z",
-      "views": 80334
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "fvf2CGJ1uIc",
-      "title": "MAY THE APATHY BE WITH YOU – Star Wars: Starfighter Teaser Trailer REACTION",
-      "url": "https://www.youtube.com/watch?v=fvf2CGJ1uIc",
-      "metrics": {
-        "views": 80070,
-        "likes": 3728,
-        "comments": 961
+        "views": 267064,
+        "likes": 8521,
+        "comments": 318
       },
       "category": "10",
       "regionCode": "GB",
-      "timestamp": "2026-12-01T02:06:38.343Z",
-      "fetchedAt": "2026-12-01T02:06:38.343Z",
-      "views": 80070
+      "timestamp": "2026-12-02T02:33:48.146Z",
+      "fetchedAt": "2026-12-02T02:33:48.146Z",
+      "views": 267064
     },
     {
       "platform": "Youtube",
-      "topicId": "CPsACBmL8tM",
-      "title": "Fortnite INFINITE: Season 1 (Official Trailer Teasers)",
-      "url": "https://www.youtube.com/watch?v=CPsACBmL8tM",
+      "topicId": "eOgsU9Mfveg",
+      "title": "Ravyn Lenae - Love Me Not",
+      "url": "https://www.youtube.com/watch?v=eOgsU9Mfveg",
       "metrics": {
-        "views": 76647,
-        "likes": 2573,
-        "comments": 269
-      },
-      "category": "20",
-      "regionCode": "GB",
-      "timestamp": "2026-12-01T02:06:38.343Z",
-      "fetchedAt": "2026-12-01T02:06:38.343Z",
-      "views": 76647
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "Wiz5eemhoV0",
-      "title": "Fortnite CHAPTER INFINITE: SEASON 1 Official Trailer",
-      "url": "https://www.youtube.com/watch?v=Wiz5eemhoV0",
-      "metrics": {
-        "views": 63595,
-        "likes": 1364,
-        "comments": 182
-      },
-      "category": "20",
-      "regionCode": "GB",
-      "timestamp": "2026-12-01T02:06:38.343Z",
-      "fetchedAt": "2026-12-01T02:06:38.343Z",
-      "views": 63595
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "HHa5JM64y7I",
-      "title": "Star Wars: Starfighter | Teaser Trailer | Reaction!",
-      "url": "https://www.youtube.com/watch?v=HHa5JM64y7I",
-      "metrics": {
-        "views": 53442,
-        "likes": 1785,
-        "comments": 106
-      },
-      "category": "24",
-      "regionCode": "GB",
-      "timestamp": "2026-12-01T02:06:38.343Z",
-      "fetchedAt": "2026-12-01T02:06:38.343Z",
-      "views": 53442
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "Z6BIC75PFT4",
-      "title": "STAR WARS: STARFIGHTER | Official Trailer (2027) 4K",
-      "url": "https://www.youtube.com/watch?v=Z6BIC75PFT4",
-      "metrics": {
-        "views": 50795,
-        "likes": 739,
-        "comments": 221
-      },
-      "category": "24",
-      "regionCode": "GB",
-      "timestamp": "2026-12-01T02:06:38.343Z",
-      "fetchedAt": "2026-12-01T02:06:38.343Z",
-      "views": 50795
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "BSoclxdisvg",
-      "title": "Star Wars: Starfighter Trailer, Doomsday Crosses $200 Million Pre-Sales - The John Campea Show",
-      "url": "https://www.youtube.com/watch?v=BSoclxdisvg",
-      "metrics": {
-        "views": 48662,
-        "likes": 1003,
-        "comments": 39
-      },
-      "category": "24",
-      "regionCode": "GB",
-      "timestamp": "2026-12-01T02:06:38.343Z",
-      "fetchedAt": "2026-12-01T02:06:38.343Z",
-      "views": 48662
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "OdT2yvc7vm4",
-      "title": "Star Wars : Starfighter Trailer REACTION",
-      "url": "https://www.youtube.com/watch?v=OdT2yvc7vm4",
-      "metrics": {
-        "views": 45079,
-        "likes": 1844,
-        "comments": 840
-      },
-      "category": "24",
-      "regionCode": "GB",
-      "timestamp": "2026-12-01T02:06:38.343Z",
-      "fetchedAt": "2026-12-01T02:06:38.343Z",
-      "views": 45079
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "xIraLYbSliI",
-      "title": "Star Wars: Starfighter Teaser Trailer BREAKDOWN",
-      "url": "https://www.youtube.com/watch?v=xIraLYbSliI",
-      "metrics": {
-        "views": 37725,
-        "likes": 1749,
-        "comments": 150
-      },
-      "category": "24",
-      "regionCode": "GB",
-      "timestamp": "2026-12-01T02:06:38.343Z",
-      "fetchedAt": "2026-12-01T02:06:38.343Z",
-      "views": 37725
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "A2RMGWxERQA",
-      "title": "Nuh Beats - \"Tere Bina\" (Remix) | Music Video",
-      "url": "https://www.youtube.com/watch?v=A2RMGWxERQA",
-      "metrics": {
-        "views": 32743,
-        "likes": 336,
-        "comments": 13
+        "views": 266365,
+        "likes": 1984,
+        "comments": 122
       },
       "category": "10",
       "regionCode": "GB",
-      "timestamp": "2026-12-01T02:06:38.343Z",
-      "fetchedAt": "2026-12-01T02:06:38.343Z",
-      "views": 32743
+      "timestamp": "2026-12-02T02:33:48.146Z",
+      "fetchedAt": "2026-12-02T02:33:48.146Z",
+      "views": 266365
     },
     {
       "platform": "Youtube",
-      "topicId": "CQ81kzpPXWI",
-      "title": "I Robbed EVERY BANK in GTA 6",
-      "url": "https://www.youtube.com/watch?v=CQ81kzpPXWI",
+      "topicId": "4ignk2tBSgA",
+      "title": "Top 50 Christmas Songs of All Time 🎅🏼 Classic Christmas Music with Fireplace 🎅🏼 Christmas Playlist",
+      "url": "https://www.youtube.com/watch?v=4ignk2tBSgA",
       "metrics": {
-        "views": 30692,
-        "likes": 972,
-        "comments": 70
-      },
-      "category": "20",
-      "regionCode": "GB",
-      "timestamp": "2026-12-01T02:06:38.343Z",
-      "fetchedAt": "2026-12-01T02:06:38.343Z",
-      "views": 30692
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "z7UA6UHFZpg",
-      "title": "DONE",
-      "url": "https://www.youtube.com/watch?v=z7UA6UHFZpg",
-      "metrics": {
-        "views": 30667,
-        "likes": 694,
-        "comments": 77
-      },
-      "category": "10",
-      "regionCode": "GB",
-      "timestamp": "2026-12-01T02:06:38.343Z",
-      "fetchedAt": "2026-12-01T02:06:38.343Z",
-      "views": 30667
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "lQwUv-Jcbxo",
-      "title": "Unknown T - NINA (Visualiser)",
-      "url": "https://www.youtube.com/watch?v=lQwUv-Jcbxo",
-      "metrics": {
-        "views": 28573,
-        "likes": 1128,
-        "comments": 40
-      },
-      "category": "10",
-      "regionCode": "GB",
-      "timestamp": "2026-12-01T02:06:38.343Z",
-      "fetchedAt": "2026-12-01T02:06:38.343Z",
-      "views": 28573
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "bedVcGiGeM0",
-      "title": "Malzo x Lil Macks - 3 Double O [Music Video]",
-      "url": "https://www.youtube.com/watch?v=bedVcGiGeM0",
-      "metrics": {
-        "views": 13519,
-        "likes": 636,
+        "views": 255688,
+        "likes": 1242,
         "comments": 27
       },
       "category": "10",
       "regionCode": "GB",
-      "timestamp": "2026-12-01T02:06:38.343Z",
-      "fetchedAt": "2026-12-01T02:06:38.343Z",
-      "views": 13519
+      "timestamp": "2026-12-02T02:33:48.146Z",
+      "fetchedAt": "2026-12-02T02:33:48.146Z",
+      "views": 255688
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "v4Xu88nWMu0",
+      "title": "I Broke Slay the Spire 2 by Modding Myself into the Game",
+      "url": "https://www.youtube.com/watch?v=v4Xu88nWMu0",
+      "metrics": {
+        "views": 248933,
+        "likes": 7819,
+        "comments": 360
+      },
+      "category": "20",
+      "regionCode": "GB",
+      "timestamp": "2026-12-02T02:33:48.146Z",
+      "fetchedAt": "2026-12-02T02:33:48.146Z",
+      "views": 248933
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "Q396RbnBv1s",
+      "title": "WHAT IS WRONG WITH NICKEH30",
+      "url": "https://www.youtube.com/watch?v=Q396RbnBv1s",
+      "metrics": {
+        "views": 244942,
+        "likes": 5954,
+        "comments": 275
+      },
+      "category": "24",
+      "regionCode": "GB",
+      "timestamp": "2026-12-02T02:33:48.146Z",
+      "fetchedAt": "2026-12-02T02:33:48.146Z",
+      "views": 244942
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "akcbZiBH3Lw",
+      "title": "Pretending to be Noob in MY GRANDPA IS THIRSTY...",
+      "url": "https://www.youtube.com/watch?v=akcbZiBH3Lw",
+      "metrics": {
+        "views": 236730,
+        "likes": 3104,
+        "comments": 287
+      },
+      "category": "20",
+      "regionCode": "GB",
+      "timestamp": "2026-12-02T02:33:48.146Z",
+      "fetchedAt": "2026-12-02T02:33:48.146Z",
+      "views": 236730
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "8xJiXhy9Zvg",
+      "title": "I collected 1,000,000 coins to see what’s at the bottom (I regret everything)",
+      "url": "https://www.youtube.com/watch?v=8xJiXhy9Zvg",
+      "metrics": {
+        "views": 202070,
+        "likes": 3582,
+        "comments": 182
+      },
+      "category": "20",
+      "regionCode": "GB",
+      "timestamp": "2026-12-02T02:33:48.146Z",
+      "fetchedAt": "2026-12-02T02:33:48.146Z",
+      "views": 202070
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "IUJJ1FEQFE8",
+      "title": "the eternal sunshine tour: A Two-Part Event | Official Trailer | Peacock Original",
+      "url": "https://www.youtube.com/watch?v=IUJJ1FEQFE8",
+      "metrics": {
+        "views": 201008,
+        "likes": 15458,
+        "comments": 1121
+      },
+      "category": "10",
+      "regionCode": "GB",
+      "timestamp": "2026-12-02T02:33:48.146Z",
+      "fetchedAt": "2026-12-02T02:33:48.146Z",
+      "views": 201008
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "G3wUIWZXtvw",
+      "title": "Permit Me",
+      "url": "https://www.youtube.com/watch?v=G3wUIWZXtvw",
+      "metrics": {
+        "views": 185174,
+        "likes": 3591,
+        "comments": 554
+      },
+      "category": "10",
+      "regionCode": "GB",
+      "timestamp": "2026-12-02T02:33:48.146Z",
+      "fetchedAt": "2026-12-02T02:33:48.146Z",
+      "views": 185174
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "M-CvEoBM8ng",
+      "title": "Barcelona vs Real Madrid Takeover Showdown...",
+      "url": "https://www.youtube.com/watch?v=M-CvEoBM8ng",
+      "metrics": {
+        "views": 176106,
+        "likes": 5387,
+        "comments": 287
+      },
+      "category": "20",
+      "regionCode": "GB",
+      "timestamp": "2026-12-02T02:33:48.146Z",
+      "fetchedAt": "2026-12-02T02:33:48.146Z",
+      "views": 176106
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "RoYkmSRy9vs",
+      "title": "Hinol Polska Wersja ft. Jano Polska Wersja - PODIRYTOWANY STARY H/J (prod. 2check)",
+      "url": "https://www.youtube.com/watch?v=RoYkmSRy9vs",
+      "metrics": {
+        "views": 163135,
+        "likes": 7410,
+        "comments": 339
+      },
+      "category": "10",
+      "regionCode": "GB",
+      "timestamp": "2026-12-02T02:33:48.146Z",
+      "fetchedAt": "2026-12-02T02:33:48.146Z",
+      "views": 163135
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "VXDbeJJ_HSc",
+      "title": "STAR WARS STARFIGHTER TRAILER BREAKDOWN! 100 Easter Eggs You Missed!",
+      "url": "https://www.youtube.com/watch?v=VXDbeJJ_HSc",
+      "metrics": {
+        "views": 119371,
+        "likes": 3251,
+        "comments": 178
+      },
+      "category": "24",
+      "regionCode": "GB",
+      "timestamp": "2026-12-02T02:33:48.146Z",
+      "fetchedAt": "2026-12-02T02:33:48.146Z",
+      "views": 119371
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "QhRFmWTfIZg",
+      "title": "MC 張天賦 - 有一位懂我 My Exclusive (Official Music Video)",
+      "url": "https://www.youtube.com/watch?v=QhRFmWTfIZg",
+      "metrics": {
+        "views": 102042,
+        "likes": 3451,
+        "comments": 187
+      },
+      "category": "10",
+      "regionCode": "GB",
+      "timestamp": "2026-12-02T02:33:48.146Z",
+      "fetchedAt": "2026-12-02T02:33:48.146Z",
+      "views": 102042
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "1mqLRT1sgxg",
+      "title": "Voltron - Official Teaser Trailer | Reaction!",
+      "url": "https://www.youtube.com/watch?v=1mqLRT1sgxg",
+      "metrics": {
+        "views": 101230,
+        "likes": 4717,
+        "comments": 366
+      },
+      "category": "24",
+      "regionCode": "GB",
+      "timestamp": "2026-12-02T02:33:48.146Z",
+      "fetchedAt": "2026-12-02T02:33:48.146Z",
+      "views": 101230
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "n_4siNNxZP4",
+      "title": "Best Christmas Hits 2027 🎅 Top Christmas Songs Playlist✨ Best Holiday Songs",
+      "url": "https://www.youtube.com/watch?v=n_4siNNxZP4",
+      "metrics": {
+        "views": 96944,
+        "likes": 225,
+        "comments": 5
+      },
+      "category": "10",
+      "regionCode": "GB",
+      "timestamp": "2026-12-02T02:33:48.146Z",
+      "fetchedAt": "2026-12-02T02:33:48.146Z",
+      "views": 96944
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "OrEbhz7fdpI",
+      "title": "Star Wars: Starfighter | Teaser Trailer REACTION!!",
+      "url": "https://www.youtube.com/watch?v=OrEbhz7fdpI",
+      "metrics": {
+        "views": 74844,
+        "likes": 3251,
+        "comments": 229
+      },
+      "category": "20",
+      "regionCode": "GB",
+      "timestamp": "2026-12-02T02:33:48.146Z",
+      "fetchedAt": "2026-12-02T02:33:48.146Z",
+      "views": 74844
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "yr0ojSY7xlI",
+      "title": "Christmas Trains and OpenTTD | Jingle Jam 2026 Day 1",
+      "url": "https://www.youtube.com/watch?v=yr0ojSY7xlI",
+      "metrics": {
+        "views": 67830,
+        "likes": 1039,
+        "comments": 3
+      },
+      "category": "20",
+      "regionCode": "GB",
+      "timestamp": "2026-12-02T02:33:48.146Z",
+      "fetchedAt": "2026-12-02T02:33:48.146Z",
+      "views": 67830
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "G-scyO4AAnM",
+      "title": "The Outlast Trials - Project Cerberus | New Prime Asset Teaser Trailer",
+      "url": "https://www.youtube.com/watch?v=G-scyO4AAnM",
+      "metrics": {
+        "views": 67582,
+        "likes": 6264,
+        "comments": 564
+      },
+      "category": "20",
+      "regionCode": "GB",
+      "timestamp": "2026-12-02T02:33:48.146Z",
+      "fetchedAt": "2026-12-02T02:33:48.146Z",
+      "views": 67582
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "mWphMfSVEuQ",
+      "title": "Voltron | Official Teaser Trailer REACTION!!",
+      "url": "https://www.youtube.com/watch?v=mWphMfSVEuQ",
+      "metrics": {
+        "views": 55062,
+        "likes": 1547,
+        "comments": 176
+      },
+      "category": "24",
+      "regionCode": "GB",
+      "timestamp": "2026-12-02T02:33:48.146Z",
+      "fetchedAt": "2026-12-02T02:33:48.146Z",
+      "views": 55062
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "65GTEvGGK48",
+      "title": "FC27 SQUAD BUILDER SHOWDOWN ADVENT DAY 1!!! Thunderstruck Kane vs Bateson",
+      "url": "https://www.youtube.com/watch?v=65GTEvGGK48",
+      "metrics": {
+        "views": 55059,
+        "likes": 1286,
+        "comments": 167
+      },
+      "category": "20",
+      "regionCode": "GB",
+      "timestamp": "2026-12-02T02:33:48.146Z",
+      "fetchedAt": "2026-12-02T02:33:48.146Z",
+      "views": 55059
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "1Ck6NTbv9vE",
+      "title": "Jamie Miller - Babydoll (Lyrics)",
+      "url": "https://www.youtube.com/watch?v=1Ck6NTbv9vE",
+      "metrics": {
+        "views": 32521,
+        "likes": 67,
+        "comments": 3
+      },
+      "category": "10",
+      "regionCode": "GB",
+      "timestamp": "2026-12-02T02:33:48.146Z",
+      "fetchedAt": "2026-12-02T02:33:48.146Z",
+      "views": 32521
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "Seh-LHP-h3A",
+      "title": "The End Of The World (From “Avengers: Doomsday”) (Preview)",
+      "url": "https://www.youtube.com/watch?v=Seh-LHP-h3A",
+      "metrics": {
+        "views": 31260,
+        "likes": 2689,
+        "comments": 238
+      },
+      "category": "10",
+      "regionCode": "GB",
+      "timestamp": "2026-12-02T02:33:48.146Z",
+      "fetchedAt": "2026-12-02T02:33:48.146Z",
+      "views": 31260
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "xrDNTFhb9Oo",
+      "title": "Netflix drop Fury-AJ Trailer 👀",
+      "url": "https://www.youtube.com/watch?v=xrDNTFhb9Oo",
+      "metrics": {
+        "views": 20600,
+        "likes": 291,
+        "comments": 126
+      },
+      "category": "17",
+      "regionCode": "GB",
+      "timestamp": "2026-12-02T02:33:48.146Z",
+      "fetchedAt": "2026-12-02T02:33:48.146Z",
+      "views": 20600
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "-LjvuQl-QRo",
+      "title": "UB40 - You’re Still The One (Official Music Video)",
+      "url": "https://www.youtube.com/watch?v=-LjvuQl-QRo",
+      "metrics": {
+        "views": 20492,
+        "likes": 864,
+        "comments": 112
+      },
+      "category": "10",
+      "regionCode": "GB",
+      "timestamp": "2026-12-02T02:33:48.146Z",
+      "fetchedAt": "2026-12-02T02:33:48.146Z",
+      "views": 20492
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "w81U8gAhdmY",
+      "title": "\"You've Got a Friend in Me\" - Marsh Family parody of Randy Newman's Toy Story song on Trump & Putin",
+      "url": "https://www.youtube.com/watch?v=w81U8gAhdmY",
+      "metrics": {
+        "views": 12935,
+        "likes": 1311,
+        "comments": 48
+      },
+      "category": "10",
+      "regionCode": "GB",
+      "timestamp": "2026-12-02T02:33:48.146Z",
+      "fetchedAt": "2026-12-02T02:33:48.146Z",
+      "views": 12935
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "Oq8aNb7nBL8",
+      "title": "Hzino - Sabr",
+      "url": "https://www.youtube.com/watch?v=Oq8aNb7nBL8",
+      "metrics": {
+        "views": 4272,
+        "likes": 305,
+        "comments": 36
+      },
+      "category": "10",
+      "regionCode": "GB",
+      "timestamp": "2026-12-02T02:33:48.146Z",
+      "fetchedAt": "2026-12-02T02:33:48.146Z",
+      "views": 4272
     }
   ],
   "meta": {
     "region": "GB",
-    "generatedAt": "2026-12-01T02:06:38.879Z",
-    "fetchedAt": "2026-12-01T02:06:38.343Z",
-    "videoCount": 48,
+    "generatedAt": "2026-12-02T02:33:48.524Z",
+    "fetchedAt": "2026-12-02T02:33:48.146Z",
+    "videoCount": 47,
     "cached": false,
     "source": "render-backend"
   }
