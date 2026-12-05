@@ -4,7 +4,7 @@
   "refreshed": true,
   "page": 1,
   "limit": 50,
-  "count": 48,
+  "count": 47,
   "data": [
     {
       "platform": "Youtube",
@@ -12,79 +12,15 @@
       "title": "Marvel’s Iron Man | Official Reveal Trailer",
       "url": "https://www.youtube.com/watch?v=qb2ngsLuFd8",
       "metrics": {
-        "views": 16791431,
-        "likes": 450170,
-        "comments": 34459
+        "views": 18045513,
+        "likes": 465247,
+        "comments": 35198
       },
       "category": "24",
       "regionCode": "US",
-      "timestamp": "2026-12-04T20:52:47.543Z",
-      "fetchedAt": "2026-12-04T20:52:47.543Z",
-      "views": 16791431
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "tTdyWAuHonw",
-      "title": "Suzy Says",
-      "url": "https://www.youtube.com/watch?v=tTdyWAuHonw",
-      "metrics": {
-        "views": 5608227,
-        "likes": 344883,
-        "comments": 28901
-      },
-      "category": "20",
-      "regionCode": "US",
-      "timestamp": "2026-12-04T20:52:47.543Z",
-      "fetchedAt": "2026-12-04T20:52:47.543Z",
-      "views": 5608227
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "12s3TIigzeI",
-      "title": "Love is Blind (Feat. Jung Kook of BTS)",
-      "url": "https://www.youtube.com/watch?v=12s3TIigzeI",
-      "metrics": {
-        "views": 3990520,
-        "likes": 342553,
-        "comments": 30462
-      },
-      "category": "10",
-      "regionCode": "US",
-      "timestamp": "2026-12-04T20:52:47.543Z",
-      "fetchedAt": "2026-12-04T20:52:47.543Z",
-      "views": 3990520
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "Dh8wBxUv3Is",
-      "title": "THE ONE PIECE | Official Trailer | Netflix",
-      "url": "https://www.youtube.com/watch?v=Dh8wBxUv3Is",
-      "metrics": {
-        "views": 3632269,
-        "likes": 89783,
-        "comments": 16875
-      },
-      "category": "24",
-      "regionCode": "US",
-      "timestamp": "2026-12-04T20:52:47.543Z",
-      "fetchedAt": "2026-12-04T20:52:47.543Z",
-      "views": 3632269
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "CQk4I9M1Fiw",
-      "title": "[A] PGL Major Singapore 2026 - Stage 3 - Day 3",
-      "url": "https://www.youtube.com/watch?v=CQk4I9M1Fiw",
-      "metrics": {
-        "views": 2786232,
-        "likes": 16845,
-        "comments": 24
-      },
-      "category": "20",
-      "regionCode": "US",
-      "timestamp": "2026-12-04T20:52:47.543Z",
-      "fetchedAt": "2026-12-04T20:52:47.543Z",
-      "views": 2786232
+      "timestamp": "2026-12-05T07:48:37.703Z",
+      "fetchedAt": "2026-12-05T07:48:37.703Z",
+      "views": 18045513
     },
     {
       "platform": "Youtube",
@@ -92,95 +28,31 @@
       "title": "skibidi toilet 83 (part 3)",
       "url": "https://www.youtube.com/watch?v=e07HktRsbKk",
       "metrics": {
-        "views": 2601149,
-        "likes": 161195,
-        "comments": 35231
+        "views": 4953472,
+        "likes": 212649,
+        "comments": 40758
       },
       "category": "24",
       "regionCode": "US",
-      "timestamp": "2026-12-04T20:52:47.543Z",
-      "fetchedAt": "2026-12-04T20:52:47.543Z",
-      "views": 2601149
+      "timestamp": "2026-12-05T07:48:37.703Z",
+      "fetchedAt": "2026-12-05T07:48:37.703Z",
+      "views": 4953472
     },
     {
       "platform": "Youtube",
-      "topicId": "sUSTvtIm3Tk",
-      "title": "Marvel's Iron Man - Official Reveal Teaser Trailer",
-      "url": "https://www.youtube.com/watch?v=sUSTvtIm3Tk",
+      "topicId": "jvnKh_znwuE",
+      "title": "Spider-Man: Beyond the Spider-Verse - Official Location Found Teaser Trailer (2027)",
+      "url": "https://www.youtube.com/watch?v=jvnKh_znwuE",
       "metrics": {
-        "views": 2360944,
-        "likes": 32798,
-        "comments": 2208
-      },
-      "category": "20",
-      "regionCode": "US",
-      "timestamp": "2026-12-04T20:52:47.543Z",
-      "fetchedAt": "2026-12-04T20:52:47.543Z",
-      "views": 2360944
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "pVTcnga1HDw",
-      "title": "Salesforce FIDE World Championship 2026 Game 9: GUKESH v. SINDAROV! 6 Games Left, 1 Chess Crown!",
-      "url": "https://www.youtube.com/watch?v=pVTcnga1HDw",
-      "metrics": {
-        "views": 1609793,
-        "likes": 7588,
-        "comments": 13
-      },
-      "category": "20",
-      "regionCode": "US",
-      "timestamp": "2026-12-04T20:52:47.543Z",
-      "fetchedAt": "2026-12-04T20:52:47.543Z",
-      "views": 1609793
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "hFZrXAc_dJA",
-      "title": "Shot in the Dark | Hudson Hero Trailer | Overwatch",
-      "url": "https://www.youtube.com/watch?v=hFZrXAc_dJA",
-      "metrics": {
-        "views": 1542294,
-        "likes": 55528,
-        "comments": 4621
-      },
-      "category": "20",
-      "regionCode": "US",
-      "timestamp": "2026-12-04T20:52:47.543Z",
-      "fetchedAt": "2026-12-04T20:52:47.543Z",
-      "views": 1542294
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "ermIJ9QF-6g",
-      "title": "Luis Miguel - Mi Gran Amor",
-      "url": "https://www.youtube.com/watch?v=ermIJ9QF-6g",
-      "metrics": {
-        "views": 1346874,
-        "likes": 87133,
-        "comments": 10932
-      },
-      "category": "10",
-      "regionCode": "US",
-      "timestamp": "2026-12-04T20:52:47.543Z",
-      "fetchedAt": "2026-12-04T20:52:47.543Z",
-      "views": 1346874
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "RqehECHYuRc",
-      "title": "The Chosen Crucifixion Official Trailer",
-      "url": "https://www.youtube.com/watch?v=RqehECHYuRc",
-      "metrics": {
-        "views": 1310117,
-        "likes": 39499,
-        "comments": 3237
+        "views": 2240053,
+        "likes": 44123,
+        "comments": 1373
       },
       "category": "24",
       "regionCode": "US",
-      "timestamp": "2026-12-04T20:52:47.543Z",
-      "fetchedAt": "2026-12-04T20:52:47.543Z",
-      "views": 1310117
+      "timestamp": "2026-12-05T07:48:37.703Z",
+      "fetchedAt": "2026-12-05T07:48:37.703Z",
+      "views": 2240053
     },
     {
       "platform": "Youtube",
@@ -188,127 +60,31 @@
       "title": "LNMLDM - Hades66 (Official Video)",
       "url": "https://www.youtube.com/watch?v=hdpP_cEts5c",
       "metrics": {
-        "views": 1273494,
-        "likes": 142901,
-        "comments": 8126
+        "views": 1897803,
+        "likes": 158157,
+        "comments": 8349
       },
       "category": "10",
       "regionCode": "US",
-      "timestamp": "2026-12-04T20:52:47.543Z",
-      "fetchedAt": "2026-12-04T20:52:47.543Z",
-      "views": 1273494
+      "timestamp": "2026-12-05T07:48:37.703Z",
+      "fetchedAt": "2026-12-05T07:48:37.703Z",
+      "views": 1897803
     },
     {
       "platform": "Youtube",
-      "topicId": "Buy_twFMaSA",
-      "title": "🔴LIVE | ROB RUN | THE DYNASTY GROWS STRONGER BYE THE DAY | JOHN X KONA | #BUNGULATE",
-      "url": "https://www.youtube.com/watch?v=Buy_twFMaSA",
+      "topicId": "hFZrXAc_dJA",
+      "title": "Shot in the Dark | Hudson Hero Trailer | Overwatch",
+      "url": "https://www.youtube.com/watch?v=hFZrXAc_dJA",
       "metrics": {
-        "views": 1252629,
-        "likes": 9551,
-        "comments": 91
+        "views": 1810945,
+        "likes": 58548,
+        "comments": 4807
       },
       "category": "20",
       "regionCode": "US",
-      "timestamp": "2026-12-04T20:52:47.543Z",
-      "fetchedAt": "2026-12-04T20:52:47.543Z",
-      "views": 1252629
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "HQPsvi4cnXY",
-      "title": "'Spectre 35' Update Trailer / War Thunder",
-      "url": "https://www.youtube.com/watch?v=HQPsvi4cnXY",
-      "metrics": {
-        "views": 1205090,
-        "likes": 34514,
-        "comments": 4981
-      },
-      "category": "20",
-      "regionCode": "US",
-      "timestamp": "2026-12-04T20:52:47.543Z",
-      "fetchedAt": "2026-12-04T20:52:47.543Z",
-      "views": 1205090
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "Zi0amxcAoqs",
-      "title": "Genshin Impact Version 7.3 Special Program #GenshinImpact #SpecialProgram",
-      "url": "https://www.youtube.com/watch?v=Zi0amxcAoqs",
-      "metrics": {
-        "views": 1198938,
-        "likes": 50338,
-        "comments": 4187
-      },
-      "category": "20",
-      "regionCode": "US",
-      "timestamp": "2026-12-04T20:52:47.543Z",
-      "fetchedAt": "2026-12-04T20:52:47.543Z",
-      "views": 1198938
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "13wjnh_3gx8",
-      "title": "STEEL BALL RUN JoJo’s Bizarre Adventure 4th STAGE | Official Teaser | Netflix Anime",
-      "url": "https://www.youtube.com/watch?v=13wjnh_3gx8",
-      "metrics": {
-        "views": 1050926,
-        "likes": 21739,
-        "comments": 1635
-      },
-      "category": "1",
-      "regionCode": "US",
-      "timestamp": "2026-12-04T20:52:47.543Z",
-      "fetchedAt": "2026-12-04T20:52:47.543Z",
-      "views": 1050926
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "_e2zsZGYQ_g",
-      "title": "SIENNA SPIRO - The End Of The World (from “Avengers: Doomsday”) (Official Music Video)",
-      "url": "https://www.youtube.com/watch?v=_e2zsZGYQ_g",
-      "metrics": {
-        "views": 969879,
-        "likes": 41592,
-        "comments": 3069
-      },
-      "category": "22",
-      "regionCode": "US",
-      "timestamp": "2026-12-04T20:52:47.543Z",
-      "fetchedAt": "2026-12-04T20:52:47.543Z",
-      "views": 969879
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "3Q5yJAaqvUQ",
-      "title": "Top 50 Christmas Songs of All Time 🎅 Best Christmas Music Playlist 🎄 ✨ Best Holiday Songs",
-      "url": "https://www.youtube.com/watch?v=3Q5yJAaqvUQ",
-      "metrics": {
-        "views": 836501,
-        "likes": 1867,
-        "comments": 84
-      },
-      "category": "10",
-      "regionCode": "US",
-      "timestamp": "2026-12-04T20:52:47.543Z",
-      "fetchedAt": "2026-12-04T20:52:47.543Z",
-      "views": 836501
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "kee7gqiJN6w",
-      "title": "I Got A Nightshift Job At A Garage…",
-      "url": "https://www.youtube.com/watch?v=kee7gqiJN6w",
-      "metrics": {
-        "views": 766687,
-        "likes": 13259,
-        "comments": 1059
-      },
-      "category": "20",
-      "regionCode": "US",
-      "timestamp": "2026-12-04T20:52:47.543Z",
-      "fetchedAt": "2026-12-04T20:52:47.543Z",
-      "views": 766687
+      "timestamp": "2026-12-05T07:48:37.703Z",
+      "fetchedAt": "2026-12-05T07:48:37.703Z",
+      "views": 1810945
     },
     {
       "platform": "Youtube",
@@ -316,191 +92,79 @@
       "title": "Panic Carefully | Official Teaser Trailer",
       "url": "https://www.youtube.com/watch?v=sjLK-uc_axg",
       "metrics": {
-        "views": 719472,
-        "likes": 16425,
-        "comments": 1581
+        "views": 1765412,
+        "likes": 25328,
+        "comments": 2458
       },
       "category": "1",
       "regionCode": "US",
-      "timestamp": "2026-12-04T20:52:47.543Z",
-      "fetchedAt": "2026-12-04T20:52:47.543Z",
-      "views": 719472
+      "timestamp": "2026-12-05T07:48:37.703Z",
+      "fetchedAt": "2026-12-05T07:48:37.703Z",
+      "views": 1765412
     },
     {
       "platform": "Youtube",
-      "topicId": "5tJlmU6wE0w",
-      "title": "Avengers Doomsday New Footage Breakdown | Doctor Doom Dark Magic Revealed!",
-      "url": "https://www.youtube.com/watch?v=5tJlmU6wE0w",
+      "topicId": "HQPsvi4cnXY",
+      "title": "'Spectre 35' Update Trailer / War Thunder",
+      "url": "https://www.youtube.com/watch?v=HQPsvi4cnXY",
       "metrics": {
-        "views": 710606,
-        "likes": 13026,
-        "comments": 660
-      },
-      "category": "24",
-      "regionCode": "US",
-      "timestamp": "2026-12-04T20:52:47.543Z",
-      "fetchedAt": "2026-12-04T20:52:47.543Z",
-      "views": 710606
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "L7QzF_qOo88",
-      "title": "This is NOT Roblox...",
-      "url": "https://www.youtube.com/watch?v=L7QzF_qOo88",
-      "metrics": {
-        "views": 604640,
-        "likes": 20559,
-        "comments": 2591
+        "views": 1747501,
+        "likes": 36569,
+        "comments": 5179
       },
       "category": "20",
       "regionCode": "US",
-      "timestamp": "2026-12-04T20:52:47.543Z",
-      "fetchedAt": "2026-12-04T20:52:47.543Z",
-      "views": 604640
+      "timestamp": "2026-12-05T07:48:37.703Z",
+      "fetchedAt": "2026-12-05T07:48:37.703Z",
+      "views": 1747501
     },
     {
       "platform": "Youtube",
-      "topicId": "xl1lDZLenDc",
-      "title": "Meet the Smoothest Criminal in GTA 6!",
-      "url": "https://www.youtube.com/watch?v=xl1lDZLenDc",
+      "topicId": "_e2zsZGYQ_g",
+      "title": "SIENNA SPIRO - The End Of The World (from “Avengers: Doomsday”) (Official Music Video)",
+      "url": "https://www.youtube.com/watch?v=_e2zsZGYQ_g",
       "metrics": {
-        "views": 545013,
-        "likes": 11388,
-        "comments": 410
-      },
-      "category": "20",
-      "regionCode": "US",
-      "timestamp": "2026-12-04T20:52:47.543Z",
-      "fetchedAt": "2026-12-04T20:52:47.543Z",
-      "views": 545013
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "6wQmK1-BjJ8",
-      "title": "Escaping Max Stars in Every GTA",
-      "url": "https://www.youtube.com/watch?v=6wQmK1-BjJ8",
-      "metrics": {
-        "views": 514192,
-        "likes": 8194,
-        "comments": 508
-      },
-      "category": "20",
-      "regionCode": "US",
-      "timestamp": "2026-12-04T20:52:47.543Z",
-      "fetchedAt": "2026-12-04T20:52:47.543Z",
-      "views": 514192
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "Rh-IZvqyPX8",
-      "title": "X-MEN 2028 | Spider-Man Brand New Day Post Credit Scene!",
-      "url": "https://www.youtube.com/watch?v=Rh-IZvqyPX8",
-      "metrics": {
-        "views": 481924,
-        "likes": 5083,
-        "comments": 392
-      },
-      "category": "24",
-      "regionCode": "US",
-      "timestamp": "2026-12-04T20:52:47.543Z",
-      "fetchedAt": "2026-12-04T20:52:47.543Z",
-      "views": 481924
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "3VTO804zopM",
-      "title": "Palworld: Side by Side - Update Announcement Trailer - Pocketpair",
-      "url": "https://www.youtube.com/watch?v=3VTO804zopM",
-      "metrics": {
-        "views": 473622,
-        "likes": 10775,
-        "comments": 944
-      },
-      "category": "20",
-      "regionCode": "US",
-      "timestamp": "2026-12-04T20:52:47.543Z",
-      "fetchedAt": "2026-12-04T20:52:47.543Z",
-      "views": 473622
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "LsGzGDy8nHc",
-      "title": "NEW GODZILLA X KONG: SUPERNOVA SPACEGODZILLA TEASER TRAILER ",
-      "url": "https://www.youtube.com/watch?v=LsGzGDy8nHc",
-      "metrics": {
-        "views": 456495,
-        "likes": 5811,
-        "comments": 587
+        "views": 1641678,
+        "likes": 58871,
+        "comments": 3846
       },
       "category": "22",
       "regionCode": "US",
-      "timestamp": "2026-12-04T20:52:47.543Z",
-      "fetchedAt": "2026-12-04T20:52:47.543Z",
-      "views": 456495
+      "timestamp": "2026-12-05T07:48:37.703Z",
+      "fetchedAt": "2026-12-05T07:48:37.703Z",
+      "views": 1641678
     },
     {
       "platform": "Youtube",
-      "topicId": "tDF-hptknxU",
-      "title": "Spider-Man: Brand New Day NEW Footage BREAKDOWN - Doomsday, Daredevil, and X-Men!",
-      "url": "https://www.youtube.com/watch?v=tDF-hptknxU",
+      "topicId": "13wjnh_3gx8",
+      "title": "STEEL BALL RUN JoJo’s Bizarre Adventure 4th STAGE | Official Teaser | Netflix Anime",
+      "url": "https://www.youtube.com/watch?v=13wjnh_3gx8",
       "metrics": {
-        "views": 401374,
-        "likes": 5522,
-        "comments": 424
+        "views": 1420490,
+        "likes": 27351,
+        "comments": 1916
       },
       "category": "1",
       "regionCode": "US",
-      "timestamp": "2026-12-04T20:52:47.543Z",
-      "fetchedAt": "2026-12-04T20:52:47.543Z",
-      "views": 401374
+      "timestamp": "2026-12-05T07:48:37.703Z",
+      "fetchedAt": "2026-12-05T07:48:37.703Z",
+      "views": 1420490
     },
     {
       "platform": "Youtube",
-      "topicId": "tK8Cbe7xozw",
-      "title": "AVENGERS: DOOMSDAY | Doom Battle (2026) Movie CLIP 4K",
-      "url": "https://www.youtube.com/watch?v=tK8Cbe7xozw",
+      "topicId": "MvnjVVUggIc",
+      "title": "Goon God - Freaky Holidays (official song)",
+      "url": "https://www.youtube.com/watch?v=MvnjVVUggIc",
       "metrics": {
-        "views": 346699,
-        "likes": 3588,
-        "comments": 340
-      },
-      "category": "24",
-      "regionCode": "US",
-      "timestamp": "2026-12-04T20:52:47.543Z",
-      "fetchedAt": "2026-12-04T20:52:47.543Z",
-      "views": 346699
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "LnM5Zm3J25I",
-      "title": "FINAL FANTASY XIV: Evercold Benchmark Trailer",
-      "url": "https://www.youtube.com/watch?v=LnM5Zm3J25I",
-      "metrics": {
-        "views": 265016,
-        "likes": 6332,
-        "comments": 0
-      },
-      "category": "20",
-      "regionCode": "US",
-      "timestamp": "2026-12-04T20:52:47.543Z",
-      "fetchedAt": "2026-12-04T20:52:47.543Z",
-      "views": 265016
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "OkWueN59pWM",
-      "title": "NEW LIFE",
-      "url": "https://www.youtube.com/watch?v=OkWueN59pWM",
-      "metrics": {
-        "views": 264642,
-        "likes": 12835,
-        "comments": 469
+        "views": 1192734,
+        "likes": 45095,
+        "comments": 4461
       },
       "category": "10",
       "regionCode": "US",
-      "timestamp": "2026-12-04T20:52:47.543Z",
-      "fetchedAt": "2026-12-04T20:52:47.543Z",
-      "views": 264642
+      "timestamp": "2026-12-05T07:48:37.703Z",
+      "fetchedAt": "2026-12-05T07:48:37.703Z",
+      "views": 1192734
     },
     {
       "platform": "Youtube",
@@ -508,31 +172,175 @@
       "title": "GTA 3: The \"Definitive\" Review - Angry Video Game Nerd (AVGN)",
       "url": "https://www.youtube.com/watch?v=XTH_JPd8rD0",
       "metrics": {
-        "views": 252351,
-        "likes": 21138,
-        "comments": 2727
+        "views": 1189281,
+        "likes": 46732,
+        "comments": 4996
       },
       "category": "20",
       "regionCode": "US",
-      "timestamp": "2026-12-04T20:52:47.543Z",
-      "fetchedAt": "2026-12-04T20:52:47.543Z",
-      "views": 252351
+      "timestamp": "2026-12-05T07:48:37.703Z",
+      "fetchedAt": "2026-12-05T07:48:37.703Z",
+      "views": 1189281
     },
     {
       "platform": "Youtube",
-      "topicId": "XU-T9Czcgh4",
-      "title": "La Noche Perfecta",
-      "url": "https://www.youtube.com/watch?v=XU-T9Czcgh4",
+      "topicId": "3Q5yJAaqvUQ",
+      "title": "Top 50 Christmas Songs of All Time 🎅 Best Christmas Music Playlist 🎄 ✨ Best Holiday Songs",
+      "url": "https://www.youtube.com/watch?v=3Q5yJAaqvUQ",
       "metrics": {
-        "views": 248283,
-        "likes": 8114,
-        "comments": 70
+        "views": 1120493,
+        "likes": 2300,
+        "comments": 92
       },
       "category": "10",
       "regionCode": "US",
-      "timestamp": "2026-12-04T20:52:47.543Z",
-      "fetchedAt": "2026-12-04T20:52:47.543Z",
-      "views": 248283
+      "timestamp": "2026-12-05T07:48:37.703Z",
+      "fetchedAt": "2026-12-05T07:48:37.703Z",
+      "views": 1120493
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "CWYRHB4MX-k",
+      "title": "MOST INSANE GAME OF THE WORLD CHESS CHAMPIONSHIP",
+      "url": "https://www.youtube.com/watch?v=CWYRHB4MX-k",
+      "metrics": {
+        "views": 959411,
+        "likes": 24667,
+        "comments": 2363
+      },
+      "category": "24",
+      "regionCode": "US",
+      "timestamp": "2026-12-05T07:48:37.703Z",
+      "fetchedAt": "2026-12-05T07:48:37.703Z",
+      "views": 959411
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "5tJlmU6wE0w",
+      "title": "Avengers Doomsday New Footage Breakdown | Doctor Doom Dark Magic Revealed!",
+      "url": "https://www.youtube.com/watch?v=5tJlmU6wE0w",
+      "metrics": {
+        "views": 767863,
+        "likes": 13592,
+        "comments": 669
+      },
+      "category": "24",
+      "regionCode": "US",
+      "timestamp": "2026-12-05T07:48:37.703Z",
+      "fetchedAt": "2026-12-05T07:48:37.703Z",
+      "views": 767863
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "UdsrA7XRs2w",
+      "title": "Final Life: Episode 6 - MY FINAL LIFE!",
+      "url": "https://www.youtube.com/watch?v=UdsrA7XRs2w",
+      "metrics": {
+        "views": 751364,
+        "likes": 38325,
+        "comments": 2800
+      },
+      "category": "20",
+      "regionCode": "US",
+      "timestamp": "2026-12-05T07:48:37.703Z",
+      "fetchedAt": "2026-12-05T07:48:37.703Z",
+      "views": 751364
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "oBAYs-pM4qg",
+      "title": "Millennials keep ruining everything..",
+      "url": "https://www.youtube.com/watch?v=oBAYs-pM4qg",
+      "metrics": {
+        "views": 691059,
+        "likes": 25980,
+        "comments": 3233
+      },
+      "category": "20",
+      "regionCode": "US",
+      "timestamp": "2026-12-05T07:48:37.703Z",
+      "fetchedAt": "2026-12-05T07:48:37.703Z",
+      "views": 691059
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "ltSTSLI6PaU",
+      "title": "SPIDER-MAN: BEYOND THE SPIDER-VERSE Official Teaser Trailer (2027)",
+      "url": "https://www.youtube.com/watch?v=ltSTSLI6PaU",
+      "metrics": {
+        "views": 636564,
+        "likes": 9537,
+        "comments": 840
+      },
+      "category": "24",
+      "regionCode": "US",
+      "timestamp": "2026-12-05T07:48:37.703Z",
+      "fetchedAt": "2026-12-05T07:48:37.703Z",
+      "views": 636564
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "LsGzGDy8nHc",
+      "title": "NEW GODZILLA X KONG: SUPERNOVA SPACEGODZILLA TEASER TRAILER ",
+      "url": "https://www.youtube.com/watch?v=LsGzGDy8nHc",
+      "metrics": {
+        "views": 626787,
+        "likes": 7478,
+        "comments": 715
+      },
+      "category": "22",
+      "regionCode": "US",
+      "timestamp": "2026-12-05T07:48:37.703Z",
+      "fetchedAt": "2026-12-05T07:48:37.703Z",
+      "views": 626787
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "h6tsN614Ksw",
+      "title": "We Pitched Offensive Video Games To Strangers 2",
+      "url": "https://www.youtube.com/watch?v=h6tsN614Ksw",
+      "metrics": {
+        "views": 573715,
+        "likes": 24339,
+        "comments": 2116
+      },
+      "category": "24",
+      "regionCode": "US",
+      "timestamp": "2026-12-05T07:48:37.703Z",
+      "fetchedAt": "2026-12-05T07:48:37.703Z",
+      "views": 573715
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "tK8Cbe7xozw",
+      "title": "AVENGERS: DOOMSDAY | Doom Battle (2026) Movie CLIP 4K",
+      "url": "https://www.youtube.com/watch?v=tK8Cbe7xozw",
+      "metrics": {
+        "views": 541890,
+        "likes": 4432,
+        "comments": 419
+      },
+      "category": "24",
+      "regionCode": "US",
+      "timestamp": "2026-12-05T07:48:37.703Z",
+      "fetchedAt": "2026-12-05T07:48:37.703Z",
+      "views": 541890
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "rCXwcQDtZM4",
+      "title": "ROBLOX SNIPE FOR ANIMALS!",
+      "url": "https://www.youtube.com/watch?v=rCXwcQDtZM4",
+      "metrics": {
+        "views": 528179,
+        "likes": 4682,
+        "comments": 654
+      },
+      "category": "20",
+      "regionCode": "US",
+      "timestamp": "2026-12-05T07:48:37.703Z",
+      "fetchedAt": "2026-12-05T07:48:37.703Z",
+      "views": 528179
     },
     {
       "platform": "Youtube",
@@ -540,47 +348,207 @@
       "title": "FINAL LIFE: Episode 6 - Panic",
       "url": "https://www.youtube.com/watch?v=EKcs-6THZh0",
       "metrics": {
-        "views": 232793,
-        "likes": 14956,
-        "comments": 754
+        "views": 524340,
+        "likes": 21708,
+        "comments": 1029
       },
       "category": "20",
       "regionCode": "US",
-      "timestamp": "2026-12-04T20:52:47.543Z",
-      "fetchedAt": "2026-12-04T20:52:47.543Z",
-      "views": 232793
+      "timestamp": "2026-12-05T07:48:37.703Z",
+      "fetchedAt": "2026-12-05T07:48:37.703Z",
+      "views": 524340
     },
     {
       "platform": "Youtube",
-      "topicId": "1CoD9rIDKkI",
-      "title": "Marvel's Iron Man - ANGRYJOE GETS ANGRY! - ANGRY Trailer Reaction!",
-      "url": "https://www.youtube.com/watch?v=1CoD9rIDKkI",
+      "topicId": "KvvBXiOnzts",
+      "title": "Marvel's Wolverine - Game Update (Dec 2026) Trailer | PS5 Games",
+      "url": "https://www.youtube.com/watch?v=KvvBXiOnzts",
       "metrics": {
-        "views": 198209,
-        "likes": 4335,
-        "comments": 1260
+        "views": 487339,
+        "likes": 10080,
+        "comments": 1355
       },
       "category": "20",
       "regionCode": "US",
-      "timestamp": "2026-12-04T20:52:47.543Z",
-      "fetchedAt": "2026-12-04T20:52:47.543Z",
-      "views": 198209
+      "timestamp": "2026-12-05T07:48:37.703Z",
+      "fetchedAt": "2026-12-05T07:48:37.703Z",
+      "views": 487339
     },
     {
       "platform": "Youtube",
-      "topicId": "FPl3OLmWLCY",
-      "title": "Sazón - Dany Ome y Kevincito El 13  ft @zurdomcoficial - (Video Oficial)",
-      "url": "https://www.youtube.com/watch?v=FPl3OLmWLCY",
+      "topicId": "tDF-hptknxU",
+      "title": "Spider-Man: Brand New Day NEW Footage BREAKDOWN - Doomsday, Daredevil, and X-Men!",
+      "url": "https://www.youtube.com/watch?v=tDF-hptknxU",
       "metrics": {
-        "views": 182682,
-        "likes": 9457,
-        "comments": 1032
+        "views": 473503,
+        "likes": 6138,
+        "comments": 458
+      },
+      "category": "1",
+      "regionCode": "US",
+      "timestamp": "2026-12-05T07:48:37.703Z",
+      "fetchedAt": "2026-12-05T07:48:37.703Z",
+      "views": 473503
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "OkWueN59pWM",
+      "title": "NEW LIFE (feat. Ye)",
+      "url": "https://www.youtube.com/watch?v=OkWueN59pWM",
+      "metrics": {
+        "views": 464453,
+        "likes": 17703,
+        "comments": 539
       },
       "category": "10",
       "regionCode": "US",
-      "timestamp": "2026-12-04T20:52:47.543Z",
-      "fetchedAt": "2026-12-04T20:52:47.543Z",
-      "views": 182682
+      "timestamp": "2026-12-05T07:48:37.703Z",
+      "fetchedAt": "2026-12-05T07:48:37.703Z",
+      "views": 464453
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "nnjL5iUmucU",
+      "title": "Countdown to Out of Time | A New Era Begins",
+      "url": "https://www.youtube.com/watch?v=nnjL5iUmucU",
+      "metrics": {
+        "views": 431028,
+        "likes": 20059,
+        "comments": 1035
+      },
+      "category": "20",
+      "regionCode": "US",
+      "timestamp": "2026-12-05T07:48:37.703Z",
+      "fetchedAt": "2026-12-05T07:48:37.703Z",
+      "views": 431028
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "LnM5Zm3J25I",
+      "title": "FINAL FANTASY XIV: Evercold Benchmark Trailer",
+      "url": "https://www.youtube.com/watch?v=LnM5Zm3J25I",
+      "metrics": {
+        "views": 414846,
+        "likes": 8200,
+        "comments": 0
+      },
+      "category": "20",
+      "regionCode": "US",
+      "timestamp": "2026-12-05T07:48:37.703Z",
+      "fetchedAt": "2026-12-05T07:48:37.703Z",
+      "views": 414846
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "OCdw-QVXUbU",
+      "title": "The Twin | Official Trailer | Netflix",
+      "url": "https://www.youtube.com/watch?v=OCdw-QVXUbU",
+      "metrics": {
+        "views": 395612,
+        "likes": 3566,
+        "comments": 182
+      },
+      "category": "24",
+      "regionCode": "US",
+      "timestamp": "2026-12-05T07:48:37.703Z",
+      "fetchedAt": "2026-12-05T07:48:37.703Z",
+      "views": 395612
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "FfPNI9EwIq8",
+      "title": "EVERYONE IS BUTTER in Roblox!",
+      "url": "https://www.youtube.com/watch?v=FfPNI9EwIq8",
+      "metrics": {
+        "views": 374821,
+        "likes": 12107,
+        "comments": 387
+      },
+      "category": "20",
+      "regionCode": "US",
+      "timestamp": "2026-12-05T07:48:37.703Z",
+      "fetchedAt": "2026-12-05T07:48:37.703Z",
+      "views": 374821
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "qwNgILAgs3M",
+      "title": "Mama…",
+      "url": "https://www.youtube.com/watch?v=qwNgILAgs3M",
+      "metrics": {
+        "views": 358470,
+        "likes": 7918,
+        "comments": 966
+      },
+      "category": "20",
+      "regionCode": "US",
+      "timestamp": "2026-12-05T07:48:37.703Z",
+      "fetchedAt": "2026-12-05T07:48:37.703Z",
+      "views": 358470
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "8WNKpC18PK0",
+      "title": "FUERZA REGIDA - Y TODO PARA QUÉ (LIVE SESSION)",
+      "url": "https://www.youtube.com/watch?v=8WNKpC18PK0",
+      "metrics": {
+        "views": 343231,
+        "likes": 6149,
+        "comments": 118
+      },
+      "category": "10",
+      "regionCode": "US",
+      "timestamp": "2026-12-05T07:48:37.703Z",
+      "fetchedAt": "2026-12-05T07:48:37.703Z",
+      "views": 343231
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "jqLGiBu8XxU",
+      "title": "AVENGERS DOOMSDAY TRAILER CCXP Footage Breakdown & Easter Eggs",
+      "url": "https://www.youtube.com/watch?v=jqLGiBu8XxU",
+      "metrics": {
+        "views": 316458,
+        "likes": 4310,
+        "comments": 561
+      },
+      "category": "24",
+      "regionCode": "US",
+      "timestamp": "2026-12-05T07:48:37.703Z",
+      "fetchedAt": "2026-12-05T07:48:37.703Z",
+      "views": 316458
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "NyAACbHPJ8E",
+      "title": "#CDL2027 Kickoff Classic | Day 1 Alpha",
+      "url": "https://www.youtube.com/watch?v=NyAACbHPJ8E",
+      "metrics": {
+        "views": 301687,
+        "likes": 1544,
+        "comments": 3
+      },
+      "category": "20",
+      "regionCode": "US",
+      "timestamp": "2026-12-05T07:48:37.703Z",
+      "fetchedAt": "2026-12-05T07:48:37.703Z",
+      "views": 301687
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "9d46_CAuXe0",
+      "title": "I Found the FUNNIEST Roblox Story on YouTube...",
+      "url": "https://www.youtube.com/watch?v=9d46_CAuXe0",
+      "metrics": {
+        "views": 268807,
+        "likes": 6547,
+        "comments": 2589
+      },
+      "category": "22",
+      "regionCode": "US",
+      "timestamp": "2026-12-05T07:48:37.703Z",
+      "fetchedAt": "2026-12-05T07:48:37.703Z",
+      "views": 268807
     },
     {
       "platform": "Youtube",
@@ -588,159 +556,47 @@
       "title": "Fox BD, YTB Fatt - Chicken Pimpin [Official Music Video]",
       "url": "https://www.youtube.com/watch?v=G2F1cA0cGVk",
       "metrics": {
-        "views": 158291,
-        "likes": 9060,
-        "comments": 397
+        "views": 243657,
+        "likes": 11093,
+        "comments": 444
       },
       "category": "22",
       "regionCode": "US",
-      "timestamp": "2026-12-04T20:52:47.543Z",
-      "fetchedAt": "2026-12-04T20:52:47.543Z",
-      "views": 158291
+      "timestamp": "2026-12-05T07:48:37.703Z",
+      "fetchedAt": "2026-12-05T07:48:37.703Z",
+      "views": 243657
     },
     {
       "platform": "Youtube",
-      "topicId": "5iXYRSXUrrk",
-      "title": "My Soulmate is Here! | Final Life | Ep.6",
-      "url": "https://www.youtube.com/watch?v=5iXYRSXUrrk",
+      "topicId": "Zm61v9StBhk",
+      "title": "Good Kid - Coffee (Official Video)",
+      "url": "https://www.youtube.com/watch?v=Zm61v9StBhk",
       "metrics": {
-        "views": 137879,
-        "likes": 11830,
-        "comments": 789
-      },
-      "category": "20",
-      "regionCode": "US",
-      "timestamp": "2026-12-04T20:52:47.543Z",
-      "fetchedAt": "2026-12-04T20:52:47.543Z",
-      "views": 137879
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "yCBlkbkkcMU",
-      "title": "Flight Was Having His BEST Day $$ Financially On GTA 6 Until...",
-      "url": "https://www.youtube.com/watch?v=yCBlkbkkcMU",
-      "metrics": {
-        "views": 137726,
-        "likes": 1508,
-        "comments": 114
-      },
-      "category": "20",
-      "regionCode": "US",
-      "timestamp": "2026-12-04T20:52:47.543Z",
-      "fetchedAt": "2026-12-04T20:52:47.543Z",
-      "views": 137726
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "qsupgsXpQg4",
-      "title": "Meme Tonight",
-      "url": "https://www.youtube.com/watch?v=qsupgsXpQg4",
-      "metrics": {
-        "views": 109196,
-        "likes": 5411,
-        "comments": 326
+        "views": 216976,
+        "likes": 20560,
+        "comments": 1961
       },
       "category": "10",
       "regionCode": "US",
-      "timestamp": "2026-12-04T20:52:47.543Z",
-      "fetchedAt": "2026-12-04T20:52:47.543Z",
-      "views": 109196
+      "timestamp": "2026-12-05T07:48:37.703Z",
+      "fetchedAt": "2026-12-05T07:48:37.703Z",
+      "views": 216976
     },
     {
       "platform": "Youtube",
-      "topicId": "7J_ZuBML4VY",
-      "title": "Through The White",
-      "url": "https://www.youtube.com/watch?v=7J_ZuBML4VY",
+      "topicId": "CCPh2LCVOjE",
+      "title": "Soulidified - Repeat (Official Video)",
+      "url": "https://www.youtube.com/watch?v=CCPh2LCVOjE",
       "metrics": {
-        "views": 108979,
-        "likes": 7369,
-        "comments": 616
+        "views": 205565,
+        "likes": 16012,
+        "comments": 1531
       },
       "category": "10",
       "regionCode": "US",
-      "timestamp": "2026-12-04T20:52:47.543Z",
-      "fetchedAt": "2026-12-04T20:52:47.543Z",
-      "views": 108979
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "OwUrH6J1_N0",
-      "title": "Love & Hate - (Visualizer)",
-      "url": "https://www.youtube.com/watch?v=OwUrH6J1_N0",
-      "metrics": {
-        "views": 106137,
-        "likes": 1633,
-        "comments": 97
-      },
-      "category": "10",
-      "regionCode": "US",
-      "timestamp": "2026-12-04T20:52:47.543Z",
-      "fetchedAt": "2026-12-04T20:52:47.543Z",
-      "views": 106137
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "Ulrx6WsSwkA",
-      "title": "BossMan Dlow - Verified (Official Music Video)",
-      "url": "https://www.youtube.com/watch?v=Ulrx6WsSwkA",
-      "metrics": {
-        "views": 95545,
-        "likes": 5315,
-        "comments": 248
-      },
-      "category": "10",
-      "regionCode": "US",
-      "timestamp": "2026-12-04T20:52:47.543Z",
-      "fetchedAt": "2026-12-04T20:52:47.543Z",
-      "views": 95545
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "lNY_QKIqaVA",
-      "title": "Jarahn - Pangar Siassi (Audio) feat. Brenz",
-      "url": "https://www.youtube.com/watch?v=lNY_QKIqaVA",
-      "metrics": {
-        "views": 93811,
-        "likes": 3062,
-        "comments": 204
-      },
-      "category": "10",
-      "regionCode": "US",
-      "timestamp": "2026-12-04T20:52:47.543Z",
-      "fetchedAt": "2026-12-04T20:52:47.543Z",
-      "views": 93811
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "8uKEKI_X2gc",
-      "title": "YTLS",
-      "url": "https://www.youtube.com/watch?v=8uKEKI_X2gc",
-      "metrics": {
-        "views": 64970,
-        "likes": 1733,
-        "comments": 32
-      },
-      "category": "10",
-      "regionCode": "US",
-      "timestamp": "2026-12-04T20:52:47.543Z",
-      "fetchedAt": "2026-12-04T20:52:47.543Z",
-      "views": 64970
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "x2DU2LMuv0c",
-      "title": "Iron Man Got Pulled From The Game Awards",
-      "url": "https://www.youtube.com/watch?v=x2DU2LMuv0c",
-      "metrics": {
-        "views": 39657,
-        "likes": 1683,
-        "comments": 347
-      },
-      "category": "22",
-      "regionCode": "US",
-      "timestamp": "2026-12-04T20:52:47.543Z",
-      "fetchedAt": "2026-12-04T20:52:47.543Z",
-      "views": 39657
+      "timestamp": "2026-12-05T07:48:37.703Z",
+      "fetchedAt": "2026-12-05T07:48:37.703Z",
+      "views": 205565
     },
     {
       "platform": "Youtube",
@@ -748,38 +604,166 @@
       "title": "Top Christmas Songs of All Time Playlist 🎄 Best Christmas Music 2027",
       "url": "https://www.youtube.com/watch?v=BOXIyp07Nv4",
       "metrics": {
-        "views": 34505,
-        "likes": 215,
-        "comments": 15
+        "views": 201758,
+        "likes": 653,
+        "comments": 39
       },
       "category": "10",
       "regionCode": "US",
-      "timestamp": "2026-12-04T20:52:47.543Z",
-      "fetchedAt": "2026-12-04T20:52:47.543Z",
-      "views": 34505
+      "timestamp": "2026-12-05T07:48:37.703Z",
+      "fetchedAt": "2026-12-05T07:48:37.703Z",
+      "views": 201758
     },
     {
       "platform": "Youtube",
-      "topicId": "uHsVBMXtQz0",
-      "title": "Heaven Without Dying",
-      "url": "https://www.youtube.com/watch?v=uHsVBMXtQz0",
+      "topicId": "DSE36pArbGU",
+      "title": "K DILAK  -  MA PETITE FILLE  ( OFFICIAL VIDEO )",
+      "url": "https://www.youtube.com/watch?v=DSE36pArbGU",
       "metrics": {
-        "views": 14730,
-        "likes": 488,
-        "comments": 8
+        "views": 173103,
+        "likes": 10370,
+        "comments": 2639
       },
       "category": "10",
       "regionCode": "US",
-      "timestamp": "2026-12-04T20:52:47.543Z",
-      "fetchedAt": "2026-12-04T20:52:47.543Z",
-      "views": 14730
+      "timestamp": "2026-12-05T07:48:37.703Z",
+      "fetchedAt": "2026-12-05T07:48:37.703Z",
+      "views": 173103
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "rKNlJCtqrD8",
+      "title": "Avengers: Doomsday | New Teaser Trailer | Get Your Tickets and Assemble at TGV",
+      "url": "https://www.youtube.com/watch?v=rKNlJCtqrD8",
+      "metrics": {
+        "views": 167059,
+        "likes": 3663,
+        "comments": 153
+      },
+      "category": "22",
+      "regionCode": "US",
+      "timestamp": "2026-12-05T07:48:37.703Z",
+      "fetchedAt": "2026-12-05T07:48:37.703Z",
+      "views": 167059
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "qsupgsXpQg4",
+      "title": "Meme Tonight",
+      "url": "https://www.youtube.com/watch?v=qsupgsXpQg4",
+      "metrics": {
+        "views": 148009,
+        "likes": 6331,
+        "comments": 348
+      },
+      "category": "10",
+      "regionCode": "US",
+      "timestamp": "2026-12-05T07:48:37.703Z",
+      "fetchedAt": "2026-12-05T07:48:37.703Z",
+      "views": 148009
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "8uKEKI_X2gc",
+      "title": "YTLS",
+      "url": "https://www.youtube.com/watch?v=8uKEKI_X2gc",
+      "metrics": {
+        "views": 117387,
+        "likes": 2420,
+        "comments": 38
+      },
+      "category": "10",
+      "regionCode": "US",
+      "timestamp": "2026-12-05T07:48:37.703Z",
+      "fetchedAt": "2026-12-05T07:48:37.703Z",
+      "views": 117387
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "AWPI79EhAYU",
+      "title": "Breaking Benjamin - Through The White (Official Lyric Video)",
+      "url": "https://www.youtube.com/watch?v=AWPI79EhAYU",
+      "metrics": {
+        "views": 111227,
+        "likes": 7532,
+        "comments": 938
+      },
+      "category": "10",
+      "regionCode": "US",
+      "timestamp": "2026-12-05T07:48:37.703Z",
+      "fetchedAt": "2026-12-05T07:48:37.703Z",
+      "views": 111227
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "OwUrH6J1_N0",
+      "title": "Love & Hate - (Visualizer)",
+      "url": "https://www.youtube.com/watch?v=OwUrH6J1_N0",
+      "metrics": {
+        "views": 110567,
+        "likes": 1671,
+        "comments": 98
+      },
+      "category": "10",
+      "regionCode": "US",
+      "timestamp": "2026-12-05T07:48:37.703Z",
+      "fetchedAt": "2026-12-05T07:48:37.703Z",
+      "views": 110567
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "lNY_QKIqaVA",
+      "title": "Jarahn - Pangar Siassi (Audio) feat. Brenz",
+      "url": "https://www.youtube.com/watch?v=lNY_QKIqaVA",
+      "metrics": {
+        "views": 96991,
+        "likes": 3103,
+        "comments": 205
+      },
+      "category": "10",
+      "regionCode": "US",
+      "timestamp": "2026-12-05T07:48:37.703Z",
+      "fetchedAt": "2026-12-05T07:48:37.703Z",
+      "views": 96991
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "vGvcHgPh5TM",
+      "title": "Monaleo - Parking Lot Pimpin (Official Video)",
+      "url": "https://www.youtube.com/watch?v=vGvcHgPh5TM",
+      "metrics": {
+        "views": 86345,
+        "likes": 6293,
+        "comments": 413
+      },
+      "category": "10",
+      "regionCode": "US",
+      "timestamp": "2026-12-05T07:48:37.703Z",
+      "fetchedAt": "2026-12-05T07:48:37.703Z",
+      "views": 86345
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "2jYQB3omkGI",
+      "title": "ImDontai Reacts To Marvel's Iron Man - Reveal Trailer",
+      "url": "https://www.youtube.com/watch?v=2jYQB3omkGI",
+      "metrics": {
+        "views": 68146,
+        "likes": 2059,
+        "comments": 178
+      },
+      "category": "22",
+      "regionCode": "US",
+      "timestamp": "2026-12-05T07:48:37.703Z",
+      "fetchedAt": "2026-12-05T07:48:37.703Z",
+      "views": 68146
     }
   ],
   "meta": {
     "region": "US",
-    "generatedAt": "2026-12-04T20:52:48.282Z",
-    "fetchedAt": "2026-12-04T20:52:47.543Z",
-    "videoCount": 48,
+    "generatedAt": "2026-12-05T07:48:38.448Z",
+    "fetchedAt": "2026-12-05T07:48:37.703Z",
+    "videoCount": 47,
     "cached": false,
     "source": "render-backend"
   }
