@@ -4,7 +4,7 @@
   "refreshed": true,
   "page": 1,
   "limit": 50,
-  "count": 50,
+  "count": 47,
   "data": [
     {
       "platform": "Youtube",
@@ -12,15 +12,15 @@
       "title": "GTA 6 Without Breaking Any Laws!",
       "url": "https://www.youtube.com/watch?v=YJ6MBae2ODE",
       "metrics": {
-        "views": 28862732,
-        "likes": 341390,
-        "comments": 12910
+        "views": 35728927,
+        "likes": 390236,
+        "comments": 14690
       },
       "category": "20",
       "regionCode": "CA",
-      "timestamp": "2026-12-06T20:33:54.249Z",
-      "fetchedAt": "2026-12-06T20:33:54.249Z",
-      "views": 28862732
+      "timestamp": "2026-12-07T08:15:08.374Z",
+      "fetchedAt": "2026-12-07T08:15:08.374Z",
+      "views": 35728927
     },
     {
       "platform": "Youtube",
@@ -28,15 +28,15 @@
       "title": "Marvel’s Iron Man | Official Reveal Trailer",
       "url": "https://www.youtube.com/watch?v=qb2ngsLuFd8",
       "metrics": {
-        "views": 19886532,
-        "likes": 483445,
-        "comments": 36287
+        "views": 20070204,
+        "likes": 485453,
+        "comments": 36433
       },
       "category": "24",
       "regionCode": "CA",
-      "timestamp": "2026-12-06T20:33:54.249Z",
-      "fetchedAt": "2026-12-06T20:33:54.249Z",
-      "views": 19886532
+      "timestamp": "2026-12-07T08:15:08.374Z",
+      "fetchedAt": "2026-12-07T08:15:08.374Z",
+      "views": 20070204
     },
     {
       "platform": "Youtube",
@@ -44,15 +44,15 @@
       "title": "Spider-Man: Beyond the Spider-Verse - Official Location Found Teaser Trailer (2027)",
       "url": "https://www.youtube.com/watch?v=jvnKh_znwuE",
       "metrics": {
-        "views": 8333809,
-        "likes": 116926,
-        "comments": 2880
+        "views": 9403468,
+        "likes": 126340,
+        "comments": 3101
       },
       "category": "24",
       "regionCode": "CA",
-      "timestamp": "2026-12-06T20:33:54.249Z",
-      "fetchedAt": "2026-12-06T20:33:54.249Z",
-      "views": 8333809
+      "timestamp": "2026-12-07T08:15:08.374Z",
+      "fetchedAt": "2026-12-07T08:15:08.374Z",
+      "views": 9403468
     },
     {
       "platform": "Youtube",
@@ -60,15 +60,15 @@
       "title": "I Explored Beyond the Minecraft Nether",
       "url": "https://www.youtube.com/watch?v=rRcSULCJcAI",
       "metrics": {
-        "views": 7804717,
-        "likes": 347344,
-        "comments": 54794
+        "views": 8812297,
+        "likes": 361231,
+        "comments": 55624
       },
       "category": "20",
       "regionCode": "CA",
-      "timestamp": "2026-12-06T20:33:54.249Z",
-      "fetchedAt": "2026-12-06T20:33:54.249Z",
-      "views": 7804717
+      "timestamp": "2026-12-07T08:15:08.374Z",
+      "fetchedAt": "2026-12-07T08:15:08.374Z",
+      "views": 8812297
     },
     {
       "platform": "Youtube",
@@ -76,47 +76,15 @@
       "title": "Vought Rising – Official Trailer | Prime Video",
       "url": "https://www.youtube.com/watch?v=TAGL8r0Ywic",
       "metrics": {
-        "views": 5754402,
-        "likes": 63434,
-        "comments": 3298
+        "views": 7888446,
+        "likes": 72611,
+        "comments": 3628
       },
       "category": "24",
       "regionCode": "CA",
-      "timestamp": "2026-12-06T20:33:54.249Z",
-      "fetchedAt": "2026-12-06T20:33:54.249Z",
-      "views": 5754402
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "_e2zsZGYQ_g",
-      "title": "SIENNA SPIRO - The End Of The World (from “Avengers: Doomsday”) (Official Music Video)",
-      "url": "https://www.youtube.com/watch?v=_e2zsZGYQ_g",
-      "metrics": {
-        "views": 3648632,
-        "likes": 94925,
-        "comments": 5396
-      },
-      "category": "22",
-      "regionCode": "CA",
-      "timestamp": "2026-12-06T20:33:54.249Z",
-      "fetchedAt": "2026-12-06T20:33:54.249Z",
-      "views": 3648632
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "rhyyhCcujGs",
-      "title": "🔴 LIVE! - FREE GOLD JONESY SKIN in FORTNITE! (Type !drops for info)",
-      "url": "https://www.youtube.com/watch?v=rhyyhCcujGs",
-      "metrics": {
-        "views": 3623490,
-        "likes": 26057,
-        "comments": 46
-      },
-      "category": "20",
-      "regionCode": "CA",
-      "timestamp": "2026-12-06T20:33:54.249Z",
-      "fetchedAt": "2026-12-06T20:33:54.249Z",
-      "views": 3623490
+      "timestamp": "2026-12-07T08:15:08.374Z",
+      "fetchedAt": "2026-12-07T08:15:08.374Z",
+      "views": 7888446
     },
     {
       "platform": "Youtube",
@@ -124,15 +92,15 @@
       "title": "Goon God - Freaky Holidays (official song)",
       "url": "https://www.youtube.com/watch?v=MvnjVVUggIc",
       "metrics": {
-        "views": 3288572,
-        "likes": 75412,
-        "comments": 6916
+        "views": 3631829,
+        "likes": 78796,
+        "comments": 7208
       },
       "category": "10",
       "regionCode": "CA",
-      "timestamp": "2026-12-06T20:33:54.249Z",
-      "fetchedAt": "2026-12-06T20:33:54.249Z",
-      "views": 3288572
+      "timestamp": "2026-12-07T08:15:08.374Z",
+      "fetchedAt": "2026-12-07T08:15:08.374Z",
+      "views": 3631829
     },
     {
       "platform": "Youtube",
@@ -140,79 +108,15 @@
       "title": "Panic Carefully | Official Teaser Trailer",
       "url": "https://www.youtube.com/watch?v=sjLK-uc_axg",
       "metrics": {
-        "views": 3091898,
-        "likes": 40908,
-        "comments": 3908
+        "views": 3304088,
+        "likes": 42999,
+        "comments": 4150
       },
       "category": "1",
       "regionCode": "CA",
-      "timestamp": "2026-12-06T20:33:54.249Z",
-      "fetchedAt": "2026-12-06T20:33:54.249Z",
-      "views": 3091898
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "O3b_fufRV2Q",
-      "title": "Gukesh vs Sindarov | Game 10 | Salesforce FIDE World Championship 2026",
-      "url": "https://www.youtube.com/watch?v=O3b_fufRV2Q",
-      "metrics": {
-        "views": 2669091,
-        "likes": 23177,
-        "comments": 27
-      },
-      "category": "17",
-      "regionCode": "CA",
-      "timestamp": "2026-12-06T20:33:54.249Z",
-      "fetchedAt": "2026-12-06T20:33:54.249Z",
-      "views": 2669091
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "pPJFd1abXBY",
-      "title": "Pakhiaan ( Official  Video ) Himmat sandhu | Jay B | New punjabi Songs 2026",
-      "url": "https://www.youtube.com/watch?v=pPJFd1abXBY",
-      "metrics": {
-        "views": 2465302,
-        "likes": 12267,
-        "comments": 587
-      },
-      "category": "10",
-      "regionCode": "CA",
-      "timestamp": "2026-12-06T20:33:54.249Z",
-      "fetchedAt": "2026-12-06T20:33:54.249Z",
-      "views": 2465302
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "Rca6vZG6coc",
-      "title": "PGL Major Singapore 2026 - Stage 3 - Day 5",
-      "url": "https://www.youtube.com/watch?v=Rca6vZG6coc",
-      "metrics": {
-        "views": 2349590,
-        "likes": 14210,
-        "comments": 45
-      },
-      "category": "20",
-      "regionCode": "CA",
-      "timestamp": "2026-12-06T20:33:54.249Z",
-      "fetchedAt": "2026-12-06T20:33:54.249Z",
-      "views": 2349590
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "5YsDbyY-UYU",
-      "title": "Didi B, Davido - PARTY (Clip officiel)",
-      "url": "https://www.youtube.com/watch?v=5YsDbyY-UYU",
-      "metrics": {
-        "views": 2278222,
-        "likes": 76808,
-        "comments": 12571
-      },
-      "category": "10",
-      "regionCode": "CA",
-      "timestamp": "2026-12-06T20:33:54.249Z",
-      "fetchedAt": "2026-12-06T20:33:54.249Z",
-      "views": 2278222
+      "timestamp": "2026-12-07T08:15:08.374Z",
+      "fetchedAt": "2026-12-07T08:15:08.374Z",
+      "views": 3304088
     },
     {
       "platform": "Youtube",
@@ -220,31 +124,15 @@
       "title": "GTA 6 Meme Olympics",
       "url": "https://www.youtube.com/watch?v=ixIaF7JbsOw",
       "metrics": {
-        "views": 2076040,
-        "likes": 41541,
-        "comments": 809
+        "views": 3070494,
+        "likes": 53905,
+        "comments": 888
       },
       "category": "20",
       "regionCode": "CA",
-      "timestamp": "2026-12-06T20:33:54.249Z",
-      "fetchedAt": "2026-12-06T20:33:54.249Z",
-      "views": 2076040
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "fK9Yatl18Rk",
-      "title": "Fortnite Out of Time | Full Event",
-      "url": "https://www.youtube.com/watch?v=fK9Yatl18Rk",
-      "metrics": {
-        "views": 1732275,
-        "likes": 40296,
-        "comments": 5562
-      },
-      "category": "20",
-      "regionCode": "CA",
-      "timestamp": "2026-12-06T20:33:54.249Z",
-      "fetchedAt": "2026-12-06T20:33:54.249Z",
-      "views": 1732275
+      "timestamp": "2026-12-07T08:15:08.374Z",
+      "fetchedAt": "2026-12-07T08:15:08.374Z",
+      "views": 3070494
     },
     {
       "platform": "Youtube",
@@ -252,31 +140,79 @@
       "title": "AVENGERS: DOOMSDAY \"Magneto Vs Incursion\" Trailer (2026) Marvel",
       "url": "https://www.youtube.com/watch?v=ULq_c8vdXSs",
       "metrics": {
-        "views": 1670767,
-        "likes": 7178,
-        "comments": 317
+        "views": 2771805,
+        "likes": 11862,
+        "comments": 469
       },
       "category": "1",
       "regionCode": "CA",
-      "timestamp": "2026-12-06T20:33:54.249Z",
-      "fetchedAt": "2026-12-06T20:33:54.249Z",
-      "views": 1670767
+      "timestamp": "2026-12-07T08:15:08.374Z",
+      "fetchedAt": "2026-12-07T08:15:08.374Z",
+      "views": 2771805
     },
     {
       "platform": "Youtube",
-      "topicId": "TbQ5IK_QbRM",
-      "title": "BODYCAM Zombies is Absolutely Horrifying...",
-      "url": "https://www.youtube.com/watch?v=TbQ5IK_QbRM",
+      "topicId": "pPJFd1abXBY",
+      "title": "Pakhiaan ( Official  Video ) Himmat sandhu | Jay B | New punjabi Songs 2026",
+      "url": "https://www.youtube.com/watch?v=pPJFd1abXBY",
       "metrics": {
-        "views": 1583262,
-        "likes": 46964,
-        "comments": 1245
+        "views": 2500755,
+        "likes": 12488,
+        "comments": 587
+      },
+      "category": "10",
+      "regionCode": "CA",
+      "timestamp": "2026-12-07T08:15:08.374Z",
+      "fetchedAt": "2026-12-07T08:15:08.374Z",
+      "views": 2500755
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "5YsDbyY-UYU",
+      "title": "Didi B, Davido - PARTY (Clip officiel)",
+      "url": "https://www.youtube.com/watch?v=5YsDbyY-UYU",
+      "metrics": {
+        "views": 2482134,
+        "likes": 79389,
+        "comments": 12812
+      },
+      "category": "10",
+      "regionCode": "CA",
+      "timestamp": "2026-12-07T08:15:08.374Z",
+      "fetchedAt": "2026-12-07T08:15:08.374Z",
+      "views": 2482134
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "OXS4CaoyWkY",
+      "title": "Eetha | Official Trailer | Shraddha Kapoor | Randeep H | Dinesh V | Laxman U | In Cinemas 4th Dec",
+      "url": "https://www.youtube.com/watch?v=OXS4CaoyWkY",
+      "metrics": {
+        "views": 2173130,
+        "likes": 14008,
+        "comments": 357
+      },
+      "category": "1",
+      "regionCode": "CA",
+      "timestamp": "2026-12-07T08:15:08.374Z",
+      "fetchedAt": "2026-12-07T08:15:08.374Z",
+      "views": 2173130
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "fK9Yatl18Rk",
+      "title": "Fortnite Out of Time | Full Event",
+      "url": "https://www.youtube.com/watch?v=fK9Yatl18Rk",
+      "metrics": {
+        "views": 1894611,
+        "likes": 42543,
+        "comments": 5833
       },
       "category": "20",
       "regionCode": "CA",
-      "timestamp": "2026-12-06T20:33:54.249Z",
-      "fetchedAt": "2026-12-06T20:33:54.249Z",
-      "views": 1583262
+      "timestamp": "2026-12-07T08:15:08.374Z",
+      "fetchedAt": "2026-12-07T08:15:08.374Z",
+      "views": 1894611
     },
     {
       "platform": "Youtube",
@@ -284,31 +220,15 @@
       "title": "SPIDER-MAN: BEYOND THE SPIDER-VERSE Official Teaser Trailer (2027)",
       "url": "https://www.youtube.com/watch?v=ltSTSLI6PaU",
       "metrics": {
-        "views": 1543962,
-        "likes": 18725,
-        "comments": 1085
+        "views": 1635644,
+        "likes": 19234,
+        "comments": 1095
       },
       "category": "24",
       "regionCode": "CA",
-      "timestamp": "2026-12-06T20:33:54.249Z",
-      "fetchedAt": "2026-12-06T20:33:54.249Z",
-      "views": 1543962
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "XfKANGcZTtw",
-      "title": "Hudson | New Hero Gameplay Trailer | Overwatch",
-      "url": "https://www.youtube.com/watch?v=XfKANGcZTtw",
-      "metrics": {
-        "views": 1326870,
-        "likes": 41286,
-        "comments": 3338
-      },
-      "category": "20",
-      "regionCode": "CA",
-      "timestamp": "2026-12-06T20:33:54.249Z",
-      "fetchedAt": "2026-12-06T20:33:54.249Z",
-      "views": 1326870
+      "timestamp": "2026-12-07T08:15:08.374Z",
+      "fetchedAt": "2026-12-07T08:15:08.374Z",
+      "views": 1635644
     },
     {
       "platform": "Youtube",
@@ -316,383 +236,31 @@
       "title": "유령열차 (Ghost Train) / 하츠네 미쿠・카사네 테토",
       "url": "https://www.youtube.com/watch?v=Vt-iCfowxfI",
       "metrics": {
-        "views": 1196223,
-        "likes": 64993,
-        "comments": 4104
+        "views": 1552993,
+        "likes": 79166,
+        "comments": 4659
       },
       "category": "10",
       "regionCode": "CA",
-      "timestamp": "2026-12-06T20:33:54.249Z",
-      "fetchedAt": "2026-12-06T20:33:54.249Z",
-      "views": 1196223
+      "timestamp": "2026-12-07T08:15:08.374Z",
+      "fetchedAt": "2026-12-07T08:15:08.374Z",
+      "views": 1552993
     },
     {
       "platform": "Youtube",
-      "topicId": "rKNlJCtqrD8",
-      "title": "Avengers: Doomsday | New Teaser Trailer | Get Your Tickets and Assemble at TGV",
-      "url": "https://www.youtube.com/watch?v=rKNlJCtqrD8",
+      "topicId": "XfKANGcZTtw",
+      "title": "Hudson | New Hero Gameplay Trailer | Overwatch",
+      "url": "https://www.youtube.com/watch?v=XfKANGcZTtw",
       "metrics": {
-        "views": 1167462,
-        "likes": 11763,
-        "comments": 360
-      },
-      "category": "22",
-      "regionCode": "CA",
-      "timestamp": "2026-12-06T20:33:54.249Z",
-      "fetchedAt": "2026-12-06T20:33:54.249Z",
-      "views": 1167462
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "d1JMY6rIOYk",
-      "title": "I Entered a Tournament with a Legendary Mega Pokemon",
-      "url": "https://www.youtube.com/watch?v=d1JMY6rIOYk",
-      "metrics": {
-        "views": 1085525,
-        "likes": 20361,
-        "comments": 944
+        "views": 1524705,
+        "likes": 44424,
+        "comments": 3551
       },
       "category": "20",
       "regionCode": "CA",
-      "timestamp": "2026-12-06T20:33:54.249Z",
-      "fetchedAt": "2026-12-06T20:33:54.249Z",
-      "views": 1085525
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "CQnBtJX5UWE",
-      "title": "Christmas Songs Playlist 🎅 Top Christmas Songs of All Time Playlist 🎄 Best Christmas Music 2027",
-      "url": "https://www.youtube.com/watch?v=CQnBtJX5UWE",
-      "metrics": {
-        "views": 1023083,
-        "likes": 2916,
-        "comments": 237
-      },
-      "category": "10",
-      "regionCode": "CA",
-      "timestamp": "2026-12-06T20:33:54.249Z",
-      "fetchedAt": "2026-12-06T20:33:54.249Z",
-      "views": 1023083
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "VPL3jAxoxG0",
-      "title": "BADGER'S BEST OF 2026",
-      "url": "https://www.youtube.com/watch?v=VPL3jAxoxG0",
-      "metrics": {
-        "views": 980323,
-        "likes": 53579,
-        "comments": 4971
-      },
-      "category": "20",
-      "regionCode": "CA",
-      "timestamp": "2026-12-06T20:33:54.249Z",
-      "fetchedAt": "2026-12-06T20:33:54.249Z",
-      "views": 980323
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "073H8rpp_58",
-      "title": "Fortnite *INFINITE* is HERE! (New Weapons, Map, Mythics)",
-      "url": "https://www.youtube.com/watch?v=073H8rpp_58",
-      "metrics": {
-        "views": 968312,
-        "likes": 8520,
-        "comments": 647
-      },
-      "category": "20",
-      "regionCode": "CA",
-      "timestamp": "2026-12-06T20:33:54.249Z",
-      "fetchedAt": "2026-12-06T20:33:54.249Z",
-      "views": 968312
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "X9sunxifRaA",
-      "title": "My Neighbor Has A Dark Secret…",
-      "url": "https://www.youtube.com/watch?v=X9sunxifRaA",
-      "metrics": {
-        "views": 918213,
-        "likes": 15541,
-        "comments": 1448
-      },
-      "category": "20",
-      "regionCode": "CA",
-      "timestamp": "2026-12-06T20:33:54.249Z",
-      "fetchedAt": "2026-12-06T20:33:54.249Z",
-      "views": 918213
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "RZ9HlLsw-ds",
-      "title": "A puppet man controlled my DAD!",
-      "url": "https://www.youtube.com/watch?v=RZ9HlLsw-ds",
-      "metrics": {
-        "views": 802693,
-        "likes": 10923,
-        "comments": 1840
-      },
-      "category": "22",
-      "regionCode": "CA",
-      "timestamp": "2026-12-06T20:33:54.249Z",
-      "fetchedAt": "2026-12-06T20:33:54.249Z",
-      "views": 802693
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "iM6PtI2eenA",
-      "title": "L2B - Dedans (Clip Officiel)",
-      "url": "https://www.youtube.com/watch?v=iM6PtI2eenA",
-      "metrics": {
-        "views": 763809,
-        "likes": 21789,
-        "comments": 636
-      },
-      "category": "10",
-      "regionCode": "CA",
-      "timestamp": "2026-12-06T20:33:54.249Z",
-      "fetchedAt": "2026-12-06T20:33:54.249Z",
-      "views": 763809
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "t0XM_o5xisA",
-      "title": "Silent Night – Classic Country Christmas | 70s Style Christmas Hymn 🎄",
-      "url": "https://www.youtube.com/watch?v=t0XM_o5xisA",
-      "metrics": {
-        "views": 631359,
-        "likes": 3265,
-        "comments": 120
-      },
-      "category": "10",
-      "regionCode": "CA",
-      "timestamp": "2026-12-06T20:33:54.249Z",
-      "fetchedAt": "2026-12-06T20:33:54.249Z",
-      "views": 631359
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "57o-BmJBuAU",
-      "title": "VOGUE (feat. Tame Impala & FKA Twigs)",
-      "url": "https://www.youtube.com/watch?v=57o-BmJBuAU",
-      "metrics": {
-        "views": 590995,
-        "likes": 14996,
-        "comments": 165
-      },
-      "category": "10",
-      "regionCode": "CA",
-      "timestamp": "2026-12-06T20:33:54.249Z",
-      "fetchedAt": "2026-12-06T20:33:54.249Z",
-      "views": 590995
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "77GSX8umxgQ",
-      "title": "Doomsday Spoilers are Insane? Space Godzilla Coming? - RoastVerse 191",
-      "url": "https://www.youtube.com/watch?v=77GSX8umxgQ",
-      "metrics": {
-        "views": 556309,
-        "likes": 19939,
-        "comments": 724
-      },
-      "category": "24",
-      "regionCode": "CA",
-      "timestamp": "2026-12-06T20:33:54.249Z",
-      "fetchedAt": "2026-12-06T20:33:54.249Z",
-      "views": 556309
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "DSE36pArbGU",
-      "title": "K DILAK  -  MA PETITE FILLE  ( OFFICIAL VIDEO )",
-      "url": "https://www.youtube.com/watch?v=DSE36pArbGU",
-      "metrics": {
-        "views": 501403,
-        "likes": 19213,
-        "comments": 4523
-      },
-      "category": "10",
-      "regionCode": "CA",
-      "timestamp": "2026-12-06T20:33:54.249Z",
-      "fetchedAt": "2026-12-06T20:33:54.249Z",
-      "views": 501403
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "m8300FYWcbU",
-      "title": "Top 50 Christmas Songs of All Time 🎅🏼 Best Christmas Music Playlist 🎅🏼 Christmas Playlist 2026",
-      "url": "https://www.youtube.com/watch?v=m8300FYWcbU",
-      "metrics": {
-        "views": 473817,
-        "likes": 1017,
-        "comments": 28
-      },
-      "category": "10",
-      "regionCode": "CA",
-      "timestamp": "2026-12-06T20:33:54.249Z",
-      "fetchedAt": "2026-12-06T20:33:54.249Z",
-      "views": 473817
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "XXZx-Qpyja4",
-      "title": "The Guy She Was Interested In Wasn't a Guy at All | Main Trailer | Crunchyroll",
-      "url": "https://www.youtube.com/watch?v=XXZx-Qpyja4",
-      "metrics": {
-        "views": 467315,
-        "likes": 20471,
-        "comments": 543
-      },
-      "category": "1",
-      "regionCode": "CA",
-      "timestamp": "2026-12-06T20:33:54.249Z",
-      "fetchedAt": "2026-12-06T20:33:54.249Z",
-      "views": 467315
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "y8L7iyKhS7A",
-      "title": "Minecraft, But Our BODIES Get REALISTIC!",
-      "url": "https://www.youtube.com/watch?v=y8L7iyKhS7A",
-      "metrics": {
-        "views": 398207,
-        "likes": 4773,
-        "comments": 898
-      },
-      "category": "24",
-      "regionCode": "CA",
-      "timestamp": "2026-12-06T20:33:54.249Z",
-      "fetchedAt": "2026-12-06T20:33:54.249Z",
-      "views": 398207
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "z9WhLaTSzu0",
-      "title": "What is GTA 6 about?",
-      "url": "https://www.youtube.com/watch?v=z9WhLaTSzu0",
-      "metrics": {
-        "views": 391459,
-        "likes": 15231,
-        "comments": 908
-      },
-      "category": "20",
-      "regionCode": "CA",
-      "timestamp": "2026-12-06T20:33:54.249Z",
-      "fetchedAt": "2026-12-06T20:33:54.249Z",
-      "views": 391459
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "NfamPlhYvHk",
-      "title": "Fortnite Drake Concert | Official Full Live Event (4K)",
-      "url": "https://www.youtube.com/watch?v=NfamPlhYvHk",
-      "metrics": {
-        "views": 374203,
-        "likes": 5937,
-        "comments": 609
-      },
-      "category": "20",
-      "regionCode": "CA",
-      "timestamp": "2026-12-06T20:33:54.249Z",
-      "fetchedAt": "2026-12-06T20:33:54.249Z",
-      "views": 374203
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "gNwAHvNEtDA",
-      "title": "Mahol (Official Audio) Pardeep Sran | Arsh Sidhu | Gaiphy |Protocol |  New Punjabi Songs 2026",
-      "url": "https://www.youtube.com/watch?v=gNwAHvNEtDA",
-      "metrics": {
-        "views": 345611,
-        "likes": 6172,
-        "comments": 11
-      },
-      "category": "10",
-      "regionCode": "CA",
-      "timestamp": "2026-12-06T20:33:54.249Z",
-      "fetchedAt": "2026-12-06T20:33:54.249Z",
-      "views": 345611
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "1W51enTLI-Q",
-      "title": "Classic Christmas Oldies 🎄 Frank Sinatra, Dean Martin, Bing Crosby & Nat King Cole",
-      "url": "https://www.youtube.com/watch?v=1W51enTLI-Q",
-      "metrics": {
-        "views": 273198,
-        "likes": 2567,
-        "comments": 44
-      },
-      "category": "10",
-      "regionCode": "CA",
-      "timestamp": "2026-12-06T20:33:54.249Z",
-      "fetchedAt": "2026-12-06T20:33:54.249Z",
-      "views": 273198
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "OQlp98TK-wM",
-      "title": "Deadpool Was Replaced in Avengers Doomsday Trailer",
-      "url": "https://www.youtube.com/watch?v=OQlp98TK-wM",
-      "metrics": {
-        "views": 270679,
-        "likes": 2825,
-        "comments": 364
-      },
-      "category": "1",
-      "regionCode": "CA",
-      "timestamp": "2026-12-06T20:33:54.249Z",
-      "fetchedAt": "2026-12-06T20:33:54.249Z",
-      "views": 270679
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "8mjPcm4rSoM",
-      "title": "UNDERGROUND SOUND STREAMER CYPHER",
-      "url": "https://www.youtube.com/watch?v=8mjPcm4rSoM",
-      "metrics": {
-        "views": 227361,
-        "likes": 7414,
-        "comments": 1309
-      },
-      "category": "10",
-      "regionCode": "CA",
-      "timestamp": "2026-12-06T20:33:54.249Z",
-      "fetchedAt": "2026-12-06T20:33:54.249Z",
-      "views": 227361
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "WTE8gt7Bk9I",
-      "title": "O Holy Night — Fall on Your Knees | 2026 Christmas Hymn | Angelic Hymn Of Heaven",
-      "url": "https://www.youtube.com/watch?v=WTE8gt7Bk9I",
-      "metrics": {
-        "views": 202728,
-        "likes": 1368,
-        "comments": 33
-      },
-      "category": "10",
-      "regionCode": "CA",
-      "timestamp": "2026-12-06T20:33:54.249Z",
-      "fetchedAt": "2026-12-06T20:33:54.249Z",
-      "views": 202728
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "dwiFENC1JCE",
-      "title": "Top 50 Christmas Songs of All Time Playlist🎄 Best Christmas Songs Playlist 2027",
-      "url": "https://www.youtube.com/watch?v=dwiFENC1JCE",
-      "metrics": {
-        "views": 184674,
-        "likes": 292,
-        "comments": 6
-      },
-      "category": "10",
-      "regionCode": "CA",
-      "timestamp": "2026-12-06T20:33:54.249Z",
-      "fetchedAt": "2026-12-06T20:33:54.249Z",
-      "views": 184674
+      "timestamp": "2026-12-07T08:15:08.374Z",
+      "fetchedAt": "2026-12-07T08:15:08.374Z",
+      "views": 1524705
     },
     {
       "platform": "Youtube",
@@ -700,31 +268,351 @@
       "title": "Hype Trailer: The Game Awards 2026",
       "url": "https://www.youtube.com/watch?v=qiQQC3mxq_E",
       "metrics": {
-        "views": 178553,
-        "likes": 10424,
-        "comments": 1097
+        "views": 1291817,
+        "likes": 17176,
+        "comments": 1733
       },
       "category": "20",
       "regionCode": "CA",
-      "timestamp": "2026-12-06T20:33:54.249Z",
-      "fetchedAt": "2026-12-06T20:33:54.249Z",
-      "views": 178553
+      "timestamp": "2026-12-07T08:15:08.374Z",
+      "fetchedAt": "2026-12-07T08:15:08.374Z",
+      "views": 1291817
     },
     {
       "platform": "Youtube",
-      "topicId": "SzXn9cY0fM4",
-      "title": "THE BOYS VOUGHT RISING TRAILER 2027 What Happens After Homelander",
-      "url": "https://www.youtube.com/watch?v=SzXn9cY0fM4",
+      "topicId": "nfucXY6xSm4",
+      "title": "YAY RAT BOAT GAME",
+      "url": "https://www.youtube.com/watch?v=nfucXY6xSm4",
       "metrics": {
-        "views": 140510,
-        "likes": 2091,
-        "comments": 208
+        "views": 1287726,
+        "likes": 41299,
+        "comments": 1787
+      },
+      "category": "20",
+      "regionCode": "CA",
+      "timestamp": "2026-12-07T08:15:08.374Z",
+      "fetchedAt": "2026-12-07T08:15:08.374Z",
+      "views": 1287726
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "77GSX8umxgQ",
+      "title": "Doomsday Spoilers are Insane? Space Godzilla Coming? - RoastVerse 191",
+      "url": "https://www.youtube.com/watch?v=77GSX8umxgQ",
+      "metrics": {
+        "views": 894730,
+        "likes": 26286,
+        "comments": 865
       },
       "category": "24",
       "regionCode": "CA",
-      "timestamp": "2026-12-06T20:33:54.249Z",
-      "fetchedAt": "2026-12-06T20:33:54.249Z",
-      "views": 140510
+      "timestamp": "2026-12-07T08:15:08.374Z",
+      "fetchedAt": "2026-12-07T08:15:08.374Z",
+      "views": 894730
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "y8L7iyKhS7A",
+      "title": "Minecraft, But Our BODIES Get REALISTIC!",
+      "url": "https://www.youtube.com/watch?v=y8L7iyKhS7A",
+      "metrics": {
+        "views": 850951,
+        "likes": 7043,
+        "comments": 1215
+      },
+      "category": "24",
+      "regionCode": "CA",
+      "timestamp": "2026-12-07T08:15:08.374Z",
+      "fetchedAt": "2026-12-07T08:15:08.374Z",
+      "views": 850951
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "m8300FYWcbU",
+      "title": "Top 50 Christmas Songs of All Time 🎅🏼 Best Christmas Music Playlist 🎅🏼 Christmas Playlist 2026",
+      "url": "https://www.youtube.com/watch?v=m8300FYWcbU",
+      "metrics": {
+        "views": 760766,
+        "likes": 1445,
+        "comments": 44
+      },
+      "category": "10",
+      "regionCode": "CA",
+      "timestamp": "2026-12-07T08:15:08.374Z",
+      "fetchedAt": "2026-12-07T08:15:08.374Z",
+      "views": 760766
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "0cq6v-GxwlA",
+      "title": "The Vanishing of Kane204",
+      "url": "https://www.youtube.com/watch?v=0cq6v-GxwlA",
+      "metrics": {
+        "views": 631670,
+        "likes": 53449,
+        "comments": 8938
+      },
+      "category": "20",
+      "regionCode": "CA",
+      "timestamp": "2026-12-07T08:15:08.374Z",
+      "fetchedAt": "2026-12-07T08:15:08.374Z",
+      "views": 631670
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "DSE36pArbGU",
+      "title": "K DILAK  -  MA PETITE FILLE  ( OFFICIAL VIDEO )",
+      "url": "https://www.youtube.com/watch?v=DSE36pArbGU",
+      "metrics": {
+        "views": 594183,
+        "likes": 20915,
+        "comments": 4766
+      },
+      "category": "10",
+      "regionCode": "CA",
+      "timestamp": "2026-12-07T08:15:08.374Z",
+      "fetchedAt": "2026-12-07T08:15:08.374Z",
+      "views": 594183
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "Lu5v7zdIg7w",
+      "title": "AVENGERS DOOMSDAY Tobey Maguire vs X-Men & 15 Minutes New Footage!",
+      "url": "https://www.youtube.com/watch?v=Lu5v7zdIg7w",
+      "metrics": {
+        "views": 594071,
+        "likes": 6682,
+        "comments": 713
+      },
+      "category": "24",
+      "regionCode": "CA",
+      "timestamp": "2026-12-07T08:15:08.374Z",
+      "fetchedAt": "2026-12-07T08:15:08.374Z",
+      "views": 594071
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "IXrTooZ8mqs",
+      "title": "I got ADMIN in a Roblox HORROR GAME",
+      "url": "https://www.youtube.com/watch?v=IXrTooZ8mqs",
+      "metrics": {
+        "views": 519415,
+        "likes": 18927,
+        "comments": 2015
+      },
+      "category": "20",
+      "regionCode": "CA",
+      "timestamp": "2026-12-07T08:15:08.374Z",
+      "fetchedAt": "2026-12-07T08:15:08.374Z",
+      "views": 519415
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "OQlp98TK-wM",
+      "title": "Deadpool Was Replaced in Avengers Doomsday Trailer",
+      "url": "https://www.youtube.com/watch?v=OQlp98TK-wM",
+      "metrics": {
+        "views": 462051,
+        "likes": 4756,
+        "comments": 542
+      },
+      "category": "1",
+      "regionCode": "CA",
+      "timestamp": "2026-12-07T08:15:08.374Z",
+      "fetchedAt": "2026-12-07T08:15:08.374Z",
+      "views": 462051
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "91I45iFhCYk",
+      "title": "FAST 53!!! PLEASE !DONATE PLEASE GOD PLEASE !RedBull !Alienware #GameChanger | Day 3",
+      "url": "https://www.youtube.com/watch?v=91I45iFhCYk",
+      "metrics": {
+        "views": 414940,
+        "likes": 2710,
+        "comments": 15
+      },
+      "category": "20",
+      "regionCode": "CA",
+      "timestamp": "2026-12-07T08:15:08.374Z",
+      "fetchedAt": "2026-12-07T08:15:08.374Z",
+      "views": 414940
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "pm0sk3Mx1a0",
+      "title": "Lord of Mysteries Season 2 | Official Trailer | Crunchyroll",
+      "url": "https://www.youtube.com/watch?v=pm0sk3Mx1a0",
+      "metrics": {
+        "views": 411141,
+        "likes": 12351,
+        "comments": 966
+      },
+      "category": "1",
+      "regionCode": "CA",
+      "timestamp": "2026-12-07T08:15:08.374Z",
+      "fetchedAt": "2026-12-07T08:15:08.374Z",
+      "views": 411141
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "jkZdpxeAQP4",
+      "title": "I Hired a professional artist to survive in rust...",
+      "url": "https://www.youtube.com/watch?v=jkZdpxeAQP4",
+      "metrics": {
+        "views": 400032,
+        "likes": 12446,
+        "comments": 1044
+      },
+      "category": "20",
+      "regionCode": "CA",
+      "timestamp": "2026-12-07T08:15:08.374Z",
+      "fetchedAt": "2026-12-07T08:15:08.374Z",
+      "views": 400032
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "BhoZvCwg4t8",
+      "title": "It Won’t Leave…",
+      "url": "https://www.youtube.com/watch?v=BhoZvCwg4t8",
+      "metrics": {
+        "views": 392502,
+        "likes": 8140,
+        "comments": 870
+      },
+      "category": "20",
+      "regionCode": "CA",
+      "timestamp": "2026-12-07T08:15:08.374Z",
+      "fetchedAt": "2026-12-07T08:15:08.374Z",
+      "views": 392502
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "8mjPcm4rSoM",
+      "title": "UNDERGROUND SOUND STREAMER CYPHER",
+      "url": "https://www.youtube.com/watch?v=8mjPcm4rSoM",
+      "metrics": {
+        "views": 363712,
+        "likes": 10068,
+        "comments": 1719
+      },
+      "category": "10",
+      "regionCode": "CA",
+      "timestamp": "2026-12-07T08:15:08.374Z",
+      "fetchedAt": "2026-12-07T08:15:08.374Z",
+      "views": 363712
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "dwiFENC1JCE",
+      "title": "Top 50 Christmas Songs of All Time Playlist🎄 Best Christmas Songs Playlist 2027",
+      "url": "https://www.youtube.com/watch?v=dwiFENC1JCE",
+      "metrics": {
+        "views": 335834,
+        "likes": 446,
+        "comments": 8
+      },
+      "category": "10",
+      "regionCode": "CA",
+      "timestamp": "2026-12-07T08:15:08.374Z",
+      "fetchedAt": "2026-12-07T08:15:08.374Z",
+      "views": 335834
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "Gs3aPSf2BLI",
+      "title": "THINKING SPACE II 85% (29-100) 🔴 TOP 4",
+      "url": "https://www.youtube.com/watch?v=Gs3aPSf2BLI",
+      "metrics": {
+        "views": 301563,
+        "likes": 5300,
+        "comments": 156
+      },
+      "category": "20",
+      "regionCode": "CA",
+      "timestamp": "2026-12-07T08:15:08.374Z",
+      "fetchedAt": "2026-12-07T08:15:08.374Z",
+      "views": 301563
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "jWhq6eJ551I",
+      "title": "I Became a DETECTIVE in GTA 6",
+      "url": "https://www.youtube.com/watch?v=jWhq6eJ551I",
+      "metrics": {
+        "views": 299566,
+        "likes": 6666,
+        "comments": 400
+      },
+      "category": "20",
+      "regionCode": "CA",
+      "timestamp": "2026-12-07T08:15:08.374Z",
+      "fetchedAt": "2026-12-07T08:15:08.374Z",
+      "views": 299566
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "nNwnoKEgaqk",
+      "title": "Lukas Graham - 7 Years (Lyrics)",
+      "url": "https://www.youtube.com/watch?v=nNwnoKEgaqk",
+      "metrics": {
+        "views": 242864,
+        "likes": 1785,
+        "comments": 25
+      },
+      "category": "10",
+      "regionCode": "CA",
+      "timestamp": "2026-12-07T08:15:08.374Z",
+      "fetchedAt": "2026-12-07T08:15:08.374Z",
+      "views": 242864
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "CppFWixyIEs",
+      "title": "Christmas Screensaver | Holiday Village at Night | Moving Winter TV Art & Vintage Music",
+      "url": "https://www.youtube.com/watch?v=CppFWixyIEs",
+      "metrics": {
+        "views": 238028,
+        "likes": 7313,
+        "comments": 55
+      },
+      "category": "22",
+      "regionCode": "CA",
+      "timestamp": "2026-12-07T08:15:08.374Z",
+      "fetchedAt": "2026-12-07T08:15:08.374Z",
+      "views": 238028
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "WTE8gt7Bk9I",
+      "title": "O Holy Night — Fall on Your Knees | 2026 Christmas Hymn | Angelic Hymn Of Heaven",
+      "url": "https://www.youtube.com/watch?v=WTE8gt7Bk9I",
+      "metrics": {
+        "views": 233308,
+        "likes": 1430,
+        "comments": 33
+      },
+      "category": "10",
+      "regionCode": "CA",
+      "timestamp": "2026-12-07T08:15:08.374Z",
+      "fetchedAt": "2026-12-07T08:15:08.374Z",
+      "views": 233308
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "JRQAPPCV4tw",
+      "title": "Snowy Forest Café - Cozy Indoor Jazz (Official Music Video)",
+      "url": "https://www.youtube.com/watch?v=JRQAPPCV4tw",
+      "metrics": {
+        "views": 192489,
+        "likes": 160,
+        "comments": 1
+      },
+      "category": "10",
+      "regionCode": "CA",
+      "timestamp": "2026-12-07T08:15:08.374Z",
+      "fetchedAt": "2026-12-07T08:15:08.374Z",
+      "views": 192489
     },
     {
       "platform": "Youtube",
@@ -732,15 +620,15 @@
       "title": "Siyaal",
       "url": "https://www.youtube.com/watch?v=5sgRI-LZNvw",
       "metrics": {
-        "views": 131268,
-        "likes": 4269,
-        "comments": 136
+        "views": 189000,
+        "likes": 4909,
+        "comments": 147
       },
       "category": "10",
       "regionCode": "CA",
-      "timestamp": "2026-12-06T20:33:54.249Z",
-      "fetchedAt": "2026-12-06T20:33:54.249Z",
-      "views": 131268
+      "timestamp": "2026-12-07T08:15:08.374Z",
+      "fetchedAt": "2026-12-07T08:15:08.374Z",
+      "views": 189000
     },
     {
       "platform": "Youtube",
@@ -748,15 +636,31 @@
       "title": "In the Bleak Midwinter ❄️ | Beautiful Irish Celtic Christmas Carol | Gaelic Whispers",
       "url": "https://www.youtube.com/watch?v=kEhJGAuZibs",
       "metrics": {
-        "views": 116915,
-        "likes": 474,
+        "views": 139639,
+        "likes": 512,
         "comments": 16
       },
       "category": "22",
       "regionCode": "CA",
-      "timestamp": "2026-12-06T20:33:54.249Z",
-      "fetchedAt": "2026-12-06T20:33:54.249Z",
-      "views": 116915
+      "timestamp": "2026-12-07T08:15:08.374Z",
+      "fetchedAt": "2026-12-07T08:15:08.374Z",
+      "views": 139639
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "5ekImLX3Zk8",
+      "title": "Morning In Balcony & A Calm Day - Hoa Mi Jazz (Official Music Video)",
+      "url": "https://www.youtube.com/watch?v=5ekImLX3Zk8",
+      "metrics": {
+        "views": 139451,
+        "likes": 91,
+        "comments": 3
+      },
+      "category": "10",
+      "regionCode": "CA",
+      "timestamp": "2026-12-07T08:15:08.374Z",
+      "fetchedAt": "2026-12-07T08:15:08.374Z",
+      "views": 139451
     },
     {
       "platform": "Youtube",
@@ -764,31 +668,47 @@
       "title": "CACHE TOI Dans Un DESSIN sur Roblox",
       "url": "https://www.youtube.com/watch?v=OLn56YKQXvA",
       "metrics": {
-        "views": 101254,
-        "likes": 834,
-        "comments": 71
+        "views": 134670,
+        "likes": 973,
+        "comments": 83
       },
       "category": "20",
       "regionCode": "CA",
-      "timestamp": "2026-12-06T20:33:54.249Z",
-      "fetchedAt": "2026-12-06T20:33:54.249Z",
-      "views": 101254
+      "timestamp": "2026-12-07T08:15:08.374Z",
+      "fetchedAt": "2026-12-07T08:15:08.374Z",
+      "views": 134670
     },
     {
       "platform": "Youtube",
-      "topicId": "zez54lq4v0A",
-      "title": "Série - Jeux de dames - Episode - 40 -  Bande annonce",
-      "url": "https://www.youtube.com/watch?v=zez54lq4v0A",
+      "topicId": "RweERqThJXk",
+      "title": "Hudson's Overwatch Gameplay Trailer IS HERE!!",
+      "url": "https://www.youtube.com/watch?v=RweERqThJXk",
       "metrics": {
-        "views": 62822,
-        "likes": 4806,
-        "comments": 57
+        "views": 91619,
+        "likes": 1777,
+        "comments": 162
       },
-      "category": "24",
+      "category": "20",
       "regionCode": "CA",
-      "timestamp": "2026-12-06T20:33:54.249Z",
-      "fetchedAt": "2026-12-06T20:33:54.249Z",
-      "views": 62822
+      "timestamp": "2026-12-07T08:15:08.374Z",
+      "fetchedAt": "2026-12-07T08:15:08.374Z",
+      "views": 91619
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "MFbTmm9KuL0",
+      "title": "WATSON-G - SÈY FÈY FÈ Feat. OG FRESH ZZ (Official Video)",
+      "url": "https://www.youtube.com/watch?v=MFbTmm9KuL0",
+      "metrics": {
+        "views": 90083,
+        "likes": 8785,
+        "comments": 885
+      },
+      "category": "22",
+      "regionCode": "CA",
+      "timestamp": "2026-12-07T08:15:08.374Z",
+      "fetchedAt": "2026-12-07T08:15:08.374Z",
+      "views": 90083
     },
     {
       "platform": "Youtube",
@@ -796,22 +716,54 @@
       "title": "Avengers Doomsday : Les teasers interdits !",
       "url": "https://www.youtube.com/watch?v=kZy55UK0on4",
       "metrics": {
-        "views": 20769,
-        "likes": 1044,
-        "comments": 94
+        "views": 68861,
+        "likes": 1798,
+        "comments": 143
       },
       "category": "1",
       "regionCode": "CA",
-      "timestamp": "2026-12-06T20:33:54.249Z",
-      "fetchedAt": "2026-12-06T20:33:54.249Z",
-      "views": 20769
+      "timestamp": "2026-12-07T08:15:08.374Z",
+      "fetchedAt": "2026-12-07T08:15:08.374Z",
+      "views": 68861
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "5LGNtjbFj6Q",
+      "title": "THE WARNING - 03 SATISFIED (Live From Auditorio Nacional, CDMX)",
+      "url": "https://www.youtube.com/watch?v=5LGNtjbFj6Q",
+      "metrics": {
+        "views": 63551,
+        "likes": 4688,
+        "comments": 307
+      },
+      "category": "10",
+      "regionCode": "CA",
+      "timestamp": "2026-12-07T08:15:08.374Z",
+      "fetchedAt": "2026-12-07T08:15:08.374Z",
+      "views": 63551
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "xo-4kJj18ws",
+      "title": "J Neat x Streameum - No Auto Neat (Official Music Video)",
+      "url": "https://www.youtube.com/watch?v=xo-4kJj18ws",
+      "metrics": {
+        "views": 5974,
+        "likes": 208,
+        "comments": 30
+      },
+      "category": "10",
+      "regionCode": "CA",
+      "timestamp": "2026-12-07T08:15:08.374Z",
+      "fetchedAt": "2026-12-07T08:15:08.374Z",
+      "views": 5974
     }
   ],
   "meta": {
     "region": "CA",
-    "generatedAt": "2026-12-06T20:33:55.104Z",
-    "fetchedAt": "2026-12-06T20:33:54.249Z",
-    "videoCount": 50,
+    "generatedAt": "2026-12-07T08:15:09.178Z",
+    "fetchedAt": "2026-12-07T08:15:08.374Z",
+    "videoCount": 47,
     "cached": false,
     "source": "render-backend"
   }
