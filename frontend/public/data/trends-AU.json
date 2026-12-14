@@ -4,7 +4,7 @@
   "refreshed": true,
   "page": 1,
   "limit": 50,
-  "count": 48,
+  "count": 50,
   "data": [
     {
       "platform": "Youtube",
@@ -12,15 +12,15 @@
       "title": "Love & War | Official Trailer | Sanjay Leela Bhansali | Ranbir Kapoor | Alia Bhatt | Vicky Kaushal",
       "url": "https://www.youtube.com/watch?v=Tu2Akm0mWTM",
       "metrics": {
-        "views": 121593395,
-        "likes": 243909,
-        "comments": 31374
+        "views": 122220436,
+        "likes": 257324,
+        "comments": 31117
       },
       "category": "1",
       "regionCode": "AU",
-      "timestamp": "2026-12-13T21:40:13.900Z",
-      "fetchedAt": "2026-12-13T21:40:13.900Z",
-      "views": 121593395
+      "timestamp": "2026-12-14T14:09:36.227Z",
+      "fetchedAt": "2026-12-14T14:09:36.227Z",
+      "views": 122220436
     },
     {
       "platform": "Youtube",
@@ -28,31 +28,15 @@
       "title": "Godzilla x Kong: Supernova | Official Teaser Trailer",
       "url": "https://www.youtube.com/watch?v=7-H5jiGZeTM",
       "metrics": {
-        "views": 32889838,
-        "likes": 278175,
-        "comments": 22685
+        "views": 35443589,
+        "likes": 279888,
+        "comments": 22782
       },
       "category": "24",
       "regionCode": "AU",
-      "timestamp": "2026-12-13T21:40:13.900Z",
-      "fetchedAt": "2026-12-13T21:40:13.900Z",
-      "views": 32889838
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "2BzzL39yxYU",
-      "title": "THE GAME AWARDS 2026: Official Livestream (The Weeknd, The Witcher 4, Lady Gaga, BioShock)",
-      "url": "https://www.youtube.com/watch?v=2BzzL39yxYU",
-      "metrics": {
-        "views": 19919311,
-        "likes": 313878,
-        "comments": 3118
-      },
-      "category": "20",
-      "regionCode": "AU",
-      "timestamp": "2026-12-13T21:40:13.900Z",
-      "fetchedAt": "2026-12-13T21:40:13.900Z",
-      "views": 19919311
+      "timestamp": "2026-12-14T14:09:36.227Z",
+      "fetchedAt": "2026-12-14T14:09:36.227Z",
+      "views": 35443589
     },
     {
       "platform": "Youtube",
@@ -60,47 +44,31 @@
       "title": "How To Train Your Dragon 2 | Official Trailer",
       "url": "https://www.youtube.com/watch?v=M34P44nuRRc",
       "metrics": {
-        "views": 19461966,
-        "likes": 158080,
-        "comments": 8183
+        "views": 23457752,
+        "likes": 160663,
+        "comments": 8243
       },
       "category": "24",
       "regionCode": "AU",
-      "timestamp": "2026-12-13T21:40:13.900Z",
-      "fetchedAt": "2026-12-13T21:40:13.900Z",
-      "views": 19461966
+      "timestamp": "2026-12-14T14:09:36.227Z",
+      "fetchedAt": "2026-12-14T14:09:36.227Z",
+      "views": 23457752
     },
     {
       "platform": "Youtube",
-      "topicId": "ykEF7XkoZUY",
-      "title": "Spaceballs: The New One | Teaser Trailer",
-      "url": "https://www.youtube.com/watch?v=ykEF7XkoZUY",
+      "topicId": "2BzzL39yxYU",
+      "title": "THE GAME AWARDS 2026: Official Livestream (The Weeknd, The Witcher 4, Lady Gaga, BioShock)",
+      "url": "https://www.youtube.com/watch?v=2BzzL39yxYU",
       "metrics": {
-        "views": 18429031,
-        "likes": 86994,
-        "comments": 5548
+        "views": 20555072,
+        "likes": 315310,
+        "comments": 3157
       },
-      "category": "24",
+      "category": "20",
       "regionCode": "AU",
-      "timestamp": "2026-12-13T21:40:13.900Z",
-      "fetchedAt": "2026-12-13T21:40:13.900Z",
-      "views": 18429031
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "lbnbHkpQRPw",
-      "title": "Sonic the Hedgehog 4 | Official Trailer (2027 movie)",
-      "url": "https://www.youtube.com/watch?v=lbnbHkpQRPw",
-      "metrics": {
-        "views": 18323214,
-        "likes": 498395,
-        "comments": 55670
-      },
-      "category": "1",
-      "regionCode": "AU",
-      "timestamp": "2026-12-13T21:40:13.900Z",
-      "fetchedAt": "2026-12-13T21:40:13.900Z",
-      "views": 18323214
+      "timestamp": "2026-12-14T14:09:36.227Z",
+      "fetchedAt": "2026-12-14T14:09:36.227Z",
+      "views": 20555072
     },
     {
       "platform": "Youtube",
@@ -108,15 +76,47 @@
       "title": "Ruby and Rey Love Story! (Brawl Stars Animation)",
       "url": "https://www.youtube.com/watch?v=BQmJMrhHOK0",
       "metrics": {
-        "views": 17962976,
-        "likes": 476792,
-        "comments": 14006
+        "views": 19517574,
+        "likes": 499750,
+        "comments": 14474
       },
       "category": "20",
       "regionCode": "AU",
-      "timestamp": "2026-12-13T21:40:13.900Z",
-      "fetchedAt": "2026-12-13T21:40:13.900Z",
-      "views": 17962976
+      "timestamp": "2026-12-14T14:09:36.227Z",
+      "fetchedAt": "2026-12-14T14:09:36.227Z",
+      "views": 19517574
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "ykEF7XkoZUY",
+      "title": "Spaceballs: The New One | Teaser Trailer",
+      "url": "https://www.youtube.com/watch?v=ykEF7XkoZUY",
+      "metrics": {
+        "views": 19203385,
+        "likes": 87824,
+        "comments": 5610
+      },
+      "category": "24",
+      "regionCode": "AU",
+      "timestamp": "2026-12-14T14:09:36.227Z",
+      "fetchedAt": "2026-12-14T14:09:36.227Z",
+      "views": 19203385
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "lbnbHkpQRPw",
+      "title": "Sonic the Hedgehog 4 | Official Trailer (2027 movie)",
+      "url": "https://www.youtube.com/watch?v=lbnbHkpQRPw",
+      "metrics": {
+        "views": 18723920,
+        "likes": 501154,
+        "comments": 55894
+      },
+      "category": "1",
+      "regionCode": "AU",
+      "timestamp": "2026-12-14T14:09:36.227Z",
+      "fetchedAt": "2026-12-14T14:09:36.227Z",
+      "views": 18723920
     },
     {
       "platform": "Youtube",
@@ -124,31 +124,15 @@
       "title": "Avengers: Doomsday | Official Clip \"We've Got Trust Issues\"",
       "url": "https://www.youtube.com/watch?v=qfp8ZMglYvQ",
       "metrics": {
-        "views": 15820579,
-        "likes": 232143,
-        "comments": 11212
+        "views": 16375154,
+        "likes": 235814,
+        "comments": 11288
       },
       "category": "24",
       "regionCode": "AU",
-      "timestamp": "2026-12-13T21:40:13.900Z",
-      "fetchedAt": "2026-12-13T21:40:13.900Z",
-      "views": 15820579
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "FO7n-DOtRaQ",
-      "title": "A Knight of the Seven Kingdoms Season 2 | Official Teaser | HBO Max",
-      "url": "https://www.youtube.com/watch?v=FO7n-DOtRaQ",
-      "metrics": {
-        "views": 8214316,
-        "likes": 129902,
-        "comments": 5033
-      },
-      "category": "24",
-      "regionCode": "AU",
-      "timestamp": "2026-12-13T21:40:13.900Z",
-      "fetchedAt": "2026-12-13T21:40:13.900Z",
-      "views": 8214316
+      "timestamp": "2026-12-14T14:09:36.227Z",
+      "fetchedAt": "2026-12-14T14:09:36.227Z",
+      "views": 16375154
     },
     {
       "platform": "Youtube",
@@ -156,31 +140,31 @@
       "title": "STT- Navaan Sandhu | Bajwa | Rxtro ( Official Music Video )",
       "url": "https://www.youtube.com/watch?v=4ZZ5oRgF5qw",
       "metrics": {
-        "views": 7961613,
-        "likes": 130129,
-        "comments": 3489
+        "views": 8984555,
+        "likes": 145435,
+        "comments": 3563
       },
       "category": "10",
       "regionCode": "AU",
-      "timestamp": "2026-12-13T21:40:13.900Z",
-      "fetchedAt": "2026-12-13T21:40:13.900Z",
-      "views": 7961613
+      "timestamp": "2026-12-14T14:09:36.227Z",
+      "fetchedAt": "2026-12-14T14:09:36.227Z",
+      "views": 8984555
     },
     {
       "platform": "Youtube",
-      "topicId": "-98iY1V__Dk",
-      "title": "The Witcher 4 - Official Story Trailer | The Game Awards 2026",
-      "url": "https://www.youtube.com/watch?v=-98iY1V__Dk",
+      "topicId": "FO7n-DOtRaQ",
+      "title": "A Knight of the Seven Kingdoms Season 2 | Official Teaser | HBO Max",
+      "url": "https://www.youtube.com/watch?v=FO7n-DOtRaQ",
       "metrics": {
-        "views": 7896122,
-        "likes": 180728,
-        "comments": 12381
+        "views": 8477862,
+        "likes": 131588,
+        "comments": 5080
       },
-      "category": "20",
+      "category": "24",
       "regionCode": "AU",
-      "timestamp": "2026-12-13T21:40:13.900Z",
-      "fetchedAt": "2026-12-13T21:40:13.900Z",
-      "views": 7896122
+      "timestamp": "2026-12-14T14:09:36.227Z",
+      "fetchedAt": "2026-12-14T14:09:36.227Z",
+      "views": 8477862
     },
     {
       "platform": "Youtube",
@@ -188,15 +172,31 @@
       "title": "New Gotham Chess Bot (It's Terrifying)",
       "url": "https://www.youtube.com/watch?v=R_DbzVz_1bo",
       "metrics": {
-        "views": 7541064,
-        "likes": 161824,
-        "comments": 10610
+        "views": 8225024,
+        "likes": 170561,
+        "comments": 11017
       },
       "category": "24",
       "regionCode": "AU",
-      "timestamp": "2026-12-13T21:40:13.900Z",
-      "fetchedAt": "2026-12-13T21:40:13.900Z",
-      "views": 7541064
+      "timestamp": "2026-12-14T14:09:36.227Z",
+      "fetchedAt": "2026-12-14T14:09:36.227Z",
+      "views": 8225024
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "-98iY1V__Dk",
+      "title": "The Witcher 4 - Official Story Trailer | The Game Awards 2026",
+      "url": "https://www.youtube.com/watch?v=-98iY1V__Dk",
+      "metrics": {
+        "views": 8205783,
+        "likes": 183821,
+        "comments": 12504
+      },
+      "category": "20",
+      "regionCode": "AU",
+      "timestamp": "2026-12-14T14:09:36.227Z",
+      "fetchedAt": "2026-12-14T14:09:36.227Z",
+      "views": 8205783
     },
     {
       "platform": "Youtube",
@@ -204,15 +204,15 @@
       "title": "10,000 Minecraft Player War: END vs NETHER",
       "url": "https://www.youtube.com/watch?v=FZcTjE_PdBU",
       "metrics": {
-        "views": 6674672,
-        "likes": 149383,
-        "comments": 38019
+        "views": 7401537,
+        "likes": 153850,
+        "comments": 38882
       },
       "category": "20",
       "regionCode": "AU",
-      "timestamp": "2026-12-13T21:40:13.900Z",
-      "fetchedAt": "2026-12-13T21:40:13.900Z",
-      "views": 6674672
+      "timestamp": "2026-12-14T14:09:36.227Z",
+      "fetchedAt": "2026-12-14T14:09:36.227Z",
+      "views": 7401537
     },
     {
       "platform": "Youtube",
@@ -220,31 +220,15 @@
       "title": "Luxury (Official Video) Cheema Y | Gur Sidhu | Punjabi Song 2026",
       "url": "https://www.youtube.com/watch?v=214_iL5BQrI",
       "metrics": {
-        "views": 6328639,
-        "likes": 117184,
-        "comments": 1846
+        "views": 7330553,
+        "likes": 121528,
+        "comments": 1932
       },
       "category": "10",
       "regionCode": "AU",
-      "timestamp": "2026-12-13T21:40:13.900Z",
-      "fetchedAt": "2026-12-13T21:40:13.900Z",
-      "views": 6328639
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "46rF9XLm4N0",
-      "title": "PGL Major Singapore 2026 - Grand Final",
-      "url": "https://www.youtube.com/watch?v=46rF9XLm4N0",
-      "metrics": {
-        "views": 5234538,
-        "likes": 56136,
-        "comments": 168
-      },
-      "category": "20",
-      "regionCode": "AU",
-      "timestamp": "2026-12-13T21:40:13.900Z",
-      "fetchedAt": "2026-12-13T21:40:13.900Z",
-      "views": 5234538
+      "timestamp": "2026-12-14T14:09:36.227Z",
+      "fetchedAt": "2026-12-14T14:09:36.227Z",
+      "views": 7330553
     },
     {
       "platform": "Youtube",
@@ -252,15 +236,31 @@
       "title": "The Weeknd, Michael McDonald, Justice “My Only Vice” & “Starting From Zero” GTAVI - The Game Awards",
       "url": "https://www.youtube.com/watch?v=casgaAIJcSs",
       "metrics": {
-        "views": 4905756,
-        "likes": 64999,
-        "comments": 2252
+        "views": 6157970,
+        "likes": 69238,
+        "comments": 2327
       },
       "category": "10",
       "regionCode": "AU",
-      "timestamp": "2026-12-13T21:40:13.900Z",
-      "fetchedAt": "2026-12-13T21:40:13.900Z",
-      "views": 4905756
+      "timestamp": "2026-12-14T14:09:36.227Z",
+      "fetchedAt": "2026-12-14T14:09:36.227Z",
+      "views": 6157970
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "46rF9XLm4N0",
+      "title": "PGL Major Singapore 2026 - Grand Final",
+      "url": "https://www.youtube.com/watch?v=46rF9XLm4N0",
+      "metrics": {
+        "views": 5326993,
+        "likes": 56314,
+        "comments": 242
+      },
+      "category": "20",
+      "regionCode": "AU",
+      "timestamp": "2026-12-14T14:09:36.227Z",
+      "fetchedAt": "2026-12-14T14:09:36.227Z",
+      "views": 5326993
     },
     {
       "platform": "Youtube",
@@ -268,15 +268,15 @@
       "title": "TAAMA JAAMA (OFFICIAL VIDEO) - GIPPY GREWAL | SIKANDAR | MAD MIX | JP47 | NEW PUNJABI SONG 2026",
       "url": "https://www.youtube.com/watch?v=HuDVJ7HvXsY",
       "metrics": {
-        "views": 3847862,
-        "likes": 19999,
-        "comments": 1783
+        "views": 4181326,
+        "likes": 20870,
+        "comments": 1814
       },
       "category": "10",
       "regionCode": "AU",
-      "timestamp": "2026-12-13T21:40:13.900Z",
-      "fetchedAt": "2026-12-13T21:40:13.900Z",
-      "views": 3847862
+      "timestamp": "2026-12-14T14:09:36.227Z",
+      "fetchedAt": "2026-12-14T14:09:36.227Z",
+      "views": 4181326
     },
     {
       "platform": "Youtube",
@@ -284,31 +284,15 @@
       "title": "Resident Evil Veronica - 2nd Trailer",
       "url": "https://www.youtube.com/watch?v=6sOCTAhI3aM",
       "metrics": {
-        "views": 3226501,
-        "likes": 97351,
-        "comments": 4506
+        "views": 3462061,
+        "likes": 101108,
+        "comments": 4620
       },
       "category": "20",
       "regionCode": "AU",
-      "timestamp": "2026-12-13T21:40:13.900Z",
-      "fetchedAt": "2026-12-13T21:40:13.900Z",
-      "views": 3226501
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "5JzQstOY9vo",
-      "title": "We Played Hide and Seek… in Ghillie Suits",
-      "url": "https://www.youtube.com/watch?v=5JzQstOY9vo",
-      "metrics": {
-        "views": 3078766,
-        "likes": 82891,
-        "comments": 1198
-      },
-      "category": "20",
-      "regionCode": "AU",
-      "timestamp": "2026-12-13T21:40:13.900Z",
-      "fetchedAt": "2026-12-13T21:40:13.900Z",
-      "views": 3078766
+      "timestamp": "2026-12-14T14:09:36.227Z",
+      "fetchedAt": "2026-12-14T14:09:36.227Z",
+      "views": 3462061
     },
     {
       "platform": "Youtube",
@@ -316,31 +300,15 @@
       "title": "Astartes II Final Trailer | Warhammer+",
       "url": "https://www.youtube.com/watch?v=AEGP8Vi6_k4",
       "metrics": {
-        "views": 2912306,
-        "likes": 73585,
-        "comments": 3080
+        "views": 3279671,
+        "likes": 78334,
+        "comments": 3262
       },
       "category": "20",
       "regionCode": "AU",
-      "timestamp": "2026-12-13T21:40:13.900Z",
-      "fetchedAt": "2026-12-13T21:40:13.900Z",
-      "views": 2912306
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "NmhPnuzCcqk",
-      "title": "Knights of the Old Republic Remake™ | Announcement Trailer",
-      "url": "https://www.youtube.com/watch?v=NmhPnuzCcqk",
-      "metrics": {
-        "views": 2516301,
-        "likes": 93408,
-        "comments": 6115
-      },
-      "category": "24",
-      "regionCode": "AU",
-      "timestamp": "2026-12-13T21:40:13.900Z",
-      "fetchedAt": "2026-12-13T21:40:13.900Z",
-      "views": 2516301
+      "timestamp": "2026-12-14T14:09:36.227Z",
+      "fetchedAt": "2026-12-14T14:09:36.227Z",
+      "views": 3279671
     },
     {
       "platform": "Youtube",
@@ -348,15 +316,47 @@
       "title": "SIDEMEN AMONG US CHAOS VOTING",
       "url": "https://www.youtube.com/watch?v=9PbHCVmw7nE",
       "metrics": {
-        "views": 2358724,
-        "likes": 50617,
-        "comments": 2193
+        "views": 3054623,
+        "likes": 59780,
+        "comments": 2505
       },
       "category": "24",
       "regionCode": "AU",
-      "timestamp": "2026-12-13T21:40:13.900Z",
-      "fetchedAt": "2026-12-13T21:40:13.900Z",
-      "views": 2358724
+      "timestamp": "2026-12-14T14:09:36.227Z",
+      "fetchedAt": "2026-12-14T14:09:36.227Z",
+      "views": 3054623
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "wvAgDpJC_yM",
+      "title": "Iron Lung: EXPLAINED",
+      "url": "https://www.youtube.com/watch?v=wvAgDpJC_yM",
+      "metrics": {
+        "views": 2815597,
+        "likes": 61740,
+        "comments": 633
+      },
+      "category": "1",
+      "regionCode": "AU",
+      "timestamp": "2026-12-14T14:09:36.227Z",
+      "fetchedAt": "2026-12-14T14:09:36.227Z",
+      "views": 2815597
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "NmhPnuzCcqk",
+      "title": "Knights of the Old Republic Remake™ | Announcement Trailer",
+      "url": "https://www.youtube.com/watch?v=NmhPnuzCcqk",
+      "metrics": {
+        "views": 2652003,
+        "likes": 95708,
+        "comments": 6199
+      },
+      "category": "24",
+      "regionCode": "AU",
+      "timestamp": "2026-12-14T14:09:36.227Z",
+      "fetchedAt": "2026-12-14T14:09:36.227Z",
+      "views": 2652003
     },
     {
       "platform": "Youtube",
@@ -364,15 +364,31 @@
       "title": "Is GTA6's Airport Realistic?",
       "url": "https://www.youtube.com/watch?v=GC7B2ronOWE",
       "metrics": {
-        "views": 1914700,
-        "likes": 58363,
-        "comments": 3794
+        "views": 2441178,
+        "likes": 67812,
+        "comments": 4262
       },
       "category": "20",
       "regionCode": "AU",
-      "timestamp": "2026-12-13T21:40:13.900Z",
-      "fetchedAt": "2026-12-13T21:40:13.900Z",
-      "views": 1914700
+      "timestamp": "2026-12-14T14:09:36.227Z",
+      "fetchedAt": "2026-12-14T14:09:36.227Z",
+      "views": 2441178
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "SBy92myYJMg",
+      "title": "This Game WILL Destroy Friendships",
+      "url": "https://www.youtube.com/watch?v=SBy92myYJMg",
+      "metrics": {
+        "views": 2225686,
+        "likes": 68512,
+        "comments": 1438
+      },
+      "category": "20",
+      "regionCode": "AU",
+      "timestamp": "2026-12-14T14:09:36.227Z",
+      "fetchedAt": "2026-12-14T14:09:36.227Z",
+      "views": 2225686
     },
     {
       "platform": "Youtube",
@@ -380,79 +396,15 @@
       "title": "Final Life: Episode 7 - THE SIEGE!",
       "url": "https://www.youtube.com/watch?v=Y_H6mFDThCk",
       "metrics": {
-        "views": 1908128,
-        "likes": 53568,
-        "comments": 2313
+        "views": 2086681,
+        "likes": 55752,
+        "comments": 2373
       },
       "category": "20",
       "regionCode": "AU",
-      "timestamp": "2026-12-13T21:40:13.900Z",
-      "fetchedAt": "2026-12-13T21:40:13.900Z",
-      "views": 1908128
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "aW2UGe7GFe0",
-      "title": "SPACEBALLS 2: THE NEW ONE Official Trailer (2027) Mel Brooks",
-      "url": "https://www.youtube.com/watch?v=aW2UGe7GFe0",
-      "metrics": {
-        "views": 1869610,
-        "likes": 25436,
-        "comments": 2654
-      },
-      "category": "24",
-      "regionCode": "AU",
-      "timestamp": "2026-12-13T21:40:13.900Z",
-      "fetchedAt": "2026-12-13T21:40:13.900Z",
-      "views": 1869610
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "OtEpPJTBTVQ",
-      "title": "The Best Game Awards 2026 Trailers",
-      "url": "https://www.youtube.com/watch?v=OtEpPJTBTVQ",
-      "metrics": {
-        "views": 1866397,
-        "likes": 16003,
-        "comments": 1045
-      },
-      "category": "20",
-      "regionCode": "AU",
-      "timestamp": "2026-12-13T21:40:13.900Z",
-      "fetchedAt": "2026-12-13T21:40:13.900Z",
-      "views": 1866397
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "GleqB38b8YU",
-      "title": "Cynthia Erivo & Travis Barker Perform Phil Collins' \"In the Air Tonight\" | Rock Hall 2026 Induction",
-      "url": "https://www.youtube.com/watch?v=GleqB38b8YU",
-      "metrics": {
-        "views": 1813393,
-        "likes": 30499,
-        "comments": 2213
-      },
-      "category": "10",
-      "regionCode": "AU",
-      "timestamp": "2026-12-13T21:40:13.900Z",
-      "fetchedAt": "2026-12-13T21:40:13.900Z",
-      "views": 1813393
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "6wlj4Per8Jc",
-      "title": "Star Wars Knights Of The Old Republic Remake - Reveal Trailer (4K)",
-      "url": "https://www.youtube.com/watch?v=6wlj4Per8Jc",
-      "metrics": {
-        "views": 1799873,
-        "likes": 26899,
-        "comments": 2780
-      },
-      "category": "20",
-      "regionCode": "AU",
-      "timestamp": "2026-12-13T21:40:13.900Z",
-      "fetchedAt": "2026-12-13T21:40:13.900Z",
-      "views": 1799873
+      "timestamp": "2026-12-14T14:09:36.227Z",
+      "fetchedAt": "2026-12-14T14:09:36.227Z",
+      "views": 2086681
     },
     {
       "platform": "Youtube",
@@ -460,15 +412,31 @@
       "title": "JYT - Which One (Official Music Video)",
       "url": "https://www.youtube.com/watch?v=dfd7eeivxLE",
       "metrics": {
-        "views": 1689103,
-        "likes": 70115,
-        "comments": 6367
+        "views": 1967979,
+        "likes": 75894,
+        "comments": 6621
       },
       "category": "10",
       "regionCode": "AU",
-      "timestamp": "2026-12-13T21:40:13.900Z",
-      "fetchedAt": "2026-12-13T21:40:13.900Z",
-      "views": 1689103
+      "timestamp": "2026-12-14T14:09:36.227Z",
+      "fetchedAt": "2026-12-14T14:09:36.227Z",
+      "views": 1967979
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "OtEpPJTBTVQ",
+      "title": "The Best Game Awards 2026 Trailers",
+      "url": "https://www.youtube.com/watch?v=OtEpPJTBTVQ",
+      "metrics": {
+        "views": 1890079,
+        "likes": 16119,
+        "comments": 1016
+      },
+      "category": "20",
+      "regionCode": "AU",
+      "timestamp": "2026-12-14T14:09:36.227Z",
+      "fetchedAt": "2026-12-14T14:09:36.227Z",
+      "views": 1890079
     },
     {
       "platform": "Youtube",
@@ -476,15 +444,15 @@
       "title": "God of War Laufey - Story Trailer | PS5 Games",
       "url": "https://www.youtube.com/watch?v=wtjGNj3tBtg",
       "metrics": {
-        "views": 1582494,
-        "likes": 63276,
-        "comments": 3269
+        "views": 1680796,
+        "likes": 65545,
+        "comments": 3454
       },
       "category": "20",
       "regionCode": "AU",
-      "timestamp": "2026-12-13T21:40:13.900Z",
-      "fetchedAt": "2026-12-13T21:40:13.900Z",
-      "views": 1582494
+      "timestamp": "2026-12-14T14:09:36.227Z",
+      "fetchedAt": "2026-12-14T14:09:36.227Z",
+      "views": 1680796
     },
     {
       "platform": "Youtube",
@@ -492,47 +460,31 @@
       "title": "I Became a REALISTIC PUPPY to Troll My Friends!",
       "url": "https://www.youtube.com/watch?v=quFBehZSliQ",
       "metrics": {
-        "views": 1382800,
-        "likes": 9121,
-        "comments": 1171
+        "views": 1579814,
+        "likes": 10014,
+        "comments": 1304
       },
       "category": "24",
       "regionCode": "AU",
-      "timestamp": "2026-12-13T21:40:13.900Z",
-      "fetchedAt": "2026-12-13T21:40:13.900Z",
-      "views": 1382800
+      "timestamp": "2026-12-14T14:09:36.227Z",
+      "fetchedAt": "2026-12-14T14:09:36.227Z",
+      "views": 1579814
     },
     {
       "platform": "Youtube",
-      "topicId": "HcaX-an3lHQ",
-      "title": "WARNING SIGN (Official Music Video) - Armaan Gill, Arnaaz Gill, Tru-Skool | NOISE COMPLAINT",
-      "url": "https://www.youtube.com/watch?v=HcaX-an3lHQ",
+      "topicId": "hBdk1_PuC5w",
+      "title": "Doom Vs Magneto - Fight Scene | AVENGERS DOOMSDAY (2026) Movie CLIP 4K",
+      "url": "https://www.youtube.com/watch?v=hBdk1_PuC5w",
       "metrics": {
-        "views": 1239185,
-        "likes": 16732,
-        "comments": 261
+        "views": 1521436,
+        "likes": 13000,
+        "comments": 869
       },
-      "category": "22",
+      "category": "1",
       "regionCode": "AU",
-      "timestamp": "2026-12-13T21:40:13.900Z",
-      "fetchedAt": "2026-12-13T21:40:13.900Z",
-      "views": 1239185
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "brcznmhxzc4",
-      "title": "I Opened Another School in Gilla...",
-      "url": "https://www.youtube.com/watch?v=brcznmhxzc4",
-      "metrics": {
-        "views": 1205585,
-        "likes": 13429,
-        "comments": 1856
-      },
-      "category": "20",
-      "regionCode": "AU",
-      "timestamp": "2026-12-13T21:40:13.900Z",
-      "fetchedAt": "2026-12-13T21:40:13.900Z",
-      "views": 1205585
+      "timestamp": "2026-12-14T14:09:36.227Z",
+      "fetchedAt": "2026-12-14T14:09:36.227Z",
+      "views": 1521436
     },
     {
       "platform": "Youtube",
@@ -540,15 +492,47 @@
       "title": "Flower In A Hurricane (feat. Tame Impala, SZA, King Gizzard & The Lizard Wizard)",
       "url": "https://www.youtube.com/watch?v=-Hi8eywg9cE",
       "metrics": {
-        "views": 1112964,
-        "likes": 15337,
-        "comments": 129
+        "views": 1362672,
+        "likes": 18792,
+        "comments": 153
       },
       "category": "10",
       "regionCode": "AU",
-      "timestamp": "2026-12-13T21:40:13.900Z",
-      "fetchedAt": "2026-12-13T21:40:13.900Z",
-      "views": 1112964
+      "timestamp": "2026-12-14T14:09:36.227Z",
+      "fetchedAt": "2026-12-14T14:09:36.227Z",
+      "views": 1362672
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "HcaX-an3lHQ",
+      "title": "WARNING SIGN (Official Music Video) - Armaan Gill, Arnaaz Gill, Tru-Skool | NOISE COMPLAINT",
+      "url": "https://www.youtube.com/watch?v=HcaX-an3lHQ",
+      "metrics": {
+        "views": 1325370,
+        "likes": 17450,
+        "comments": 272
+      },
+      "category": "22",
+      "regionCode": "AU",
+      "timestamp": "2026-12-14T14:09:36.227Z",
+      "fetchedAt": "2026-12-14T14:09:36.227Z",
+      "views": 1325370
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "Xr1DXNN1YHY",
+      "title": "Avengers: Doomsday | New TV Spot \"Odinforce\"",
+      "url": "https://www.youtube.com/watch?v=Xr1DXNN1YHY",
+      "metrics": {
+        "views": 1192860,
+        "likes": 9023,
+        "comments": 380
+      },
+      "category": "24",
+      "regionCode": "AU",
+      "timestamp": "2026-12-14T14:09:36.227Z",
+      "fetchedAt": "2026-12-14T14:09:36.227Z",
+      "views": 1192860
     },
     {
       "platform": "Youtube",
@@ -556,95 +540,15 @@
       "title": "Go Easy",
       "url": "https://www.youtube.com/watch?v=oOkk8T1WoEk",
       "metrics": {
-        "views": 1101228,
-        "likes": 14126,
-        "comments": 70
+        "views": 1132517,
+        "likes": 14528,
+        "comments": 80
       },
       "category": "10",
       "regionCode": "AU",
-      "timestamp": "2026-12-13T21:40:13.900Z",
-      "fetchedAt": "2026-12-13T21:40:13.900Z",
-      "views": 1101228
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "FBlKkt0Vj3Y",
-      "title": "KINGDOM HEARTS IV - TGA 2026 Trailer",
-      "url": "https://www.youtube.com/watch?v=FBlKkt0Vj3Y",
-      "metrics": {
-        "views": 1041488,
-        "likes": 33129,
-        "comments": 3771
-      },
-      "category": "20",
-      "regionCode": "AU",
-      "timestamp": "2026-12-13T21:40:13.900Z",
-      "fetchedAt": "2026-12-13T21:40:13.900Z",
-      "views": 1041488
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "F5d_0lerlL8",
-      "title": "ARMORED CORE PRISONER'S VIGIL | Announcement Trailer",
-      "url": "https://www.youtube.com/watch?v=F5d_0lerlL8",
-      "metrics": {
-        "views": 978492,
-        "likes": 45298,
-        "comments": 4309
-      },
-      "category": "20",
-      "regionCode": "AU",
-      "timestamp": "2026-12-13T21:40:13.900Z",
-      "fetchedAt": "2026-12-13T21:40:13.900Z",
-      "views": 978492
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "3qeLl2uFasw",
-      "title": "I Gave Minecraft Animals My Voice",
-      "url": "https://www.youtube.com/watch?v=3qeLl2uFasw",
-      "metrics": {
-        "views": 723686,
-        "likes": 2012,
-        "comments": 168
-      },
-      "category": "20",
-      "regionCode": "AU",
-      "timestamp": "2026-12-13T21:40:13.900Z",
-      "fetchedAt": "2026-12-13T21:40:13.900Z",
-      "views": 723686
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "1Q5GFFlW6_U",
-      "title": "Blood In Your Eyes",
-      "url": "https://www.youtube.com/watch?v=1Q5GFFlW6_U",
-      "metrics": {
-        "views": 659902,
-        "likes": 10774,
-        "comments": 48
-      },
-      "category": "10",
-      "regionCode": "AU",
-      "timestamp": "2026-12-13T21:40:13.900Z",
-      "fetchedAt": "2026-12-13T21:40:13.900Z",
-      "views": 659902
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "NdJxse5_mtA",
-      "title": "I Hosted the Ultimate Pokemon Tournament",
-      "url": "https://www.youtube.com/watch?v=NdJxse5_mtA",
-      "metrics": {
-        "views": 644826,
-        "likes": 13437,
-        "comments": 624
-      },
-      "category": "20",
-      "regionCode": "AU",
-      "timestamp": "2026-12-13T21:40:13.900Z",
-      "fetchedAt": "2026-12-13T21:40:13.900Z",
-      "views": 644826
+      "timestamp": "2026-12-14T14:09:36.227Z",
+      "fetchedAt": "2026-12-14T14:09:36.227Z",
+      "views": 1132517
     },
     {
       "platform": "Youtube",
@@ -652,47 +556,63 @@
       "title": "It Just Works 2: IT WORKS NO MORE (Asha Sharma & Todd Howard XBOX Musical) ■ The Chalkeaters",
       "url": "https://www.youtube.com/watch?v=RNhY5XLDqZo",
       "metrics": {
-        "views": 632199,
-        "likes": 29132,
-        "comments": 2330
+        "views": 954295,
+        "likes": 35477,
+        "comments": 2890
       },
       "category": "20",
       "regionCode": "AU",
-      "timestamp": "2026-12-13T21:40:13.900Z",
-      "fetchedAt": "2026-12-13T21:40:13.900Z",
-      "views": 632199
+      "timestamp": "2026-12-14T14:09:36.227Z",
+      "fetchedAt": "2026-12-14T14:09:36.227Z",
+      "views": 954295
     },
     {
       "platform": "Youtube",
-      "topicId": "6L2dMhJ-G10",
-      "title": "From POOR to MILLIONAIRE Chunk In Minecraft!",
-      "url": "https://www.youtube.com/watch?v=6L2dMhJ-G10",
+      "topicId": "3qeLl2uFasw",
+      "title": "I Gave Minecraft Animals My Voice",
+      "url": "https://www.youtube.com/watch?v=3qeLl2uFasw",
       "metrics": {
-        "views": 553291,
-        "likes": 4302,
-        "comments": 220
+        "views": 950702,
+        "likes": 2066,
+        "comments": 172
       },
       "category": "20",
       "regionCode": "AU",
-      "timestamp": "2026-12-13T21:40:13.900Z",
-      "fetchedAt": "2026-12-13T21:40:13.900Z",
-      "views": 553291
+      "timestamp": "2026-12-14T14:09:36.227Z",
+      "fetchedAt": "2026-12-14T14:09:36.227Z",
+      "views": 950702
     },
     {
       "platform": "Youtube",
-      "topicId": "1a0IaIsguVM",
-      "title": "Sugar Sugar",
-      "url": "https://www.youtube.com/watch?v=1a0IaIsguVM",
+      "topicId": "NdJxse5_mtA",
+      "title": "I Hosted the Ultimate Pokemon Tournament",
+      "url": "https://www.youtube.com/watch?v=NdJxse5_mtA",
       "metrics": {
-        "views": 524025,
-        "likes": 4740,
-        "comments": 11
+        "views": 769566,
+        "likes": 15102,
+        "comments": 701
       },
-      "category": "10",
+      "category": "20",
       "regionCode": "AU",
-      "timestamp": "2026-12-13T21:40:13.900Z",
-      "fetchedAt": "2026-12-13T21:40:13.900Z",
-      "views": 524025
+      "timestamp": "2026-12-14T14:09:36.227Z",
+      "fetchedAt": "2026-12-14T14:09:36.227Z",
+      "views": 769566
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "sjFzNk_wbEM",
+      "title": "Character Trailer - \"Anastasya: Dawnbreak\" | Genshin Impact #Anastasya #TeyvatVSPhanes",
+      "url": "https://www.youtube.com/watch?v=sjFzNk_wbEM",
+      "metrics": {
+        "views": 679022,
+        "likes": 59046,
+        "comments": 3941
+      },
+      "category": "20",
+      "regionCode": "AU",
+      "timestamp": "2026-12-14T14:09:36.227Z",
+      "fetchedAt": "2026-12-14T14:09:36.227Z",
+      "views": 679022
     },
     {
       "platform": "Youtube",
@@ -700,15 +620,95 @@
       "title": "TRÁI TIM NÀY CŨNG ĐÃ LÀNH VẾT THƯƠNG - MAD LONG | Ca Sĩ Mặt Nạ - The Masked Singer Vietnam 2026",
       "url": "https://www.youtube.com/watch?v=lcvw75UjzDg",
       "metrics": {
-        "views": 367199,
-        "likes": 3821,
-        "comments": 282
+        "views": 639526,
+        "likes": 5479,
+        "comments": 389
       },
       "category": "10",
       "regionCode": "AU",
-      "timestamp": "2026-12-13T21:40:13.900Z",
-      "fetchedAt": "2026-12-13T21:40:13.900Z",
-      "views": 367199
+      "timestamp": "2026-12-14T14:09:36.227Z",
+      "fetchedAt": "2026-12-14T14:09:36.227Z",
+      "views": 639526
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "lcEBm74g4Sc",
+      "title": "Doctor Doom Destroys The Marvel Universe | Avengers Doomsday",
+      "url": "https://www.youtube.com/watch?v=lcEBm74g4Sc",
+      "metrics": {
+        "views": 575576,
+        "likes": 7321,
+        "comments": 1080
+      },
+      "category": "24",
+      "regionCode": "AU",
+      "timestamp": "2026-12-14T14:09:36.227Z",
+      "fetchedAt": "2026-12-14T14:09:36.227Z",
+      "views": 575576
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "WA680_At8NQ",
+      "title": "Disturbia x Where Them Girls At",
+      "url": "https://www.youtube.com/watch?v=WA680_At8NQ",
+      "metrics": {
+        "views": 388257,
+        "likes": 2200,
+        "comments": 7
+      },
+      "category": "10",
+      "regionCode": "AU",
+      "timestamp": "2026-12-14T14:09:36.227Z",
+      "fetchedAt": "2026-12-14T14:09:36.227Z",
+      "views": 388257
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "PVa_TevS2OY",
+      "title": "Why is a Big Bad Wolf With a BBL trying to break into my house?",
+      "url": "https://www.youtube.com/watch?v=PVa_TevS2OY",
+      "metrics": {
+        "views": 353016,
+        "likes": 14828,
+        "comments": 1052
+      },
+      "category": "20",
+      "regionCode": "AU",
+      "timestamp": "2026-12-14T14:09:36.227Z",
+      "fetchedAt": "2026-12-14T14:09:36.227Z",
+      "views": 353016
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "GmHDQBUt_J8",
+      "title": "Bruno Mars - Just the Way You Are (Lyrics)",
+      "url": "https://www.youtube.com/watch?v=GmHDQBUt_J8",
+      "metrics": {
+        "views": 330217,
+        "likes": 1559,
+        "comments": 6
+      },
+      "category": "22",
+      "regionCode": "AU",
+      "timestamp": "2026-12-14T14:09:36.227Z",
+      "fetchedAt": "2026-12-14T14:09:36.227Z",
+      "views": 330217
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "7GQkmbPGRbM",
+      "title": "i literally put out the sun",
+      "url": "https://www.youtube.com/watch?v=7GQkmbPGRbM",
+      "metrics": {
+        "views": 290722,
+        "likes": 5414,
+        "comments": 311
+      },
+      "category": "20",
+      "regionCode": "AU",
+      "timestamp": "2026-12-14T14:09:36.227Z",
+      "fetchedAt": "2026-12-14T14:09:36.227Z",
+      "views": 290722
     },
     {
       "platform": "Youtube",
@@ -716,15 +716,15 @@
       "title": "Last Thing You Need",
       "url": "https://www.youtube.com/watch?v=AORkaRqBtn4",
       "metrics": {
-        "views": 261697,
-        "likes": 3558,
-        "comments": 27
+        "views": 271947,
+        "likes": 3679,
+        "comments": 32
       },
       "category": "10",
       "regionCode": "AU",
-      "timestamp": "2026-12-13T21:40:13.900Z",
-      "fetchedAt": "2026-12-13T21:40:13.900Z",
-      "views": 261697
+      "timestamp": "2026-12-14T14:09:36.227Z",
+      "fetchedAt": "2026-12-14T14:09:36.227Z",
+      "views": 271947
     },
     {
       "platform": "Youtube",
@@ -732,31 +732,47 @@
       "title": "One Last Breath (Remastered 2026)",
       "url": "https://www.youtube.com/watch?v=KcXLhOIRtDo",
       "metrics": {
-        "views": 137665,
-        "likes": 993,
-        "comments": 14
+        "views": 217465,
+        "likes": 1524,
+        "comments": 16
       },
       "category": "10",
       "regionCode": "AU",
-      "timestamp": "2026-12-13T21:40:13.900Z",
-      "fetchedAt": "2026-12-13T21:40:13.900Z",
-      "views": 137665
+      "timestamp": "2026-12-14T14:09:36.227Z",
+      "fetchedAt": "2026-12-14T14:09:36.227Z",
+      "views": 217465
     },
     {
       "platform": "Youtube",
-      "topicId": "zaDst_qcmHc",
-      "title": "Best Christmas Songs of All Time 🎅 Top Christmas Hits Playlist 🎄 Merry Christmas Music",
-      "url": "https://www.youtube.com/watch?v=zaDst_qcmHc",
+      "topicId": "pLSl81fH4ZU",
+      "title": "Top 50 Christmas Songs of All Time 🎄 Best Christmas Songs Playlist 2027",
+      "url": "https://www.youtube.com/watch?v=pLSl81fH4ZU",
       "metrics": {
-        "views": 117509,
-        "likes": 143,
-        "comments": 2
+        "views": 203268,
+        "likes": 593,
+        "comments": 32
       },
       "category": "10",
       "regionCode": "AU",
-      "timestamp": "2026-12-13T21:40:13.900Z",
-      "fetchedAt": "2026-12-13T21:40:13.900Z",
-      "views": 117509
+      "timestamp": "2026-12-14T14:09:36.227Z",
+      "fetchedAt": "2026-12-14T14:09:36.227Z",
+      "views": 203268
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "2RIaUH7Fq10",
+      "title": "Who Would You Choose to Save You From a Fire  🔥",
+      "url": "https://www.youtube.com/watch?v=2RIaUH7Fq10",
+      "metrics": {
+        "views": 184447,
+        "likes": 18,
+        "comments": 1
+      },
+      "category": "20",
+      "regionCode": "AU",
+      "timestamp": "2026-12-14T14:09:36.227Z",
+      "fetchedAt": "2026-12-14T14:09:36.227Z",
+      "views": 184447
     },
     {
       "platform": "Youtube",
@@ -764,22 +780,38 @@
       "title": "Share Greftar",
       "url": "https://www.youtube.com/watch?v=zyRXPmGAmGY",
       "metrics": {
-        "views": 116258,
-        "likes": 1710,
+        "views": 133649,
+        "likes": 1838,
         "comments": 0
       },
       "category": "10",
       "regionCode": "AU",
-      "timestamp": "2026-12-13T21:40:13.900Z",
-      "fetchedAt": "2026-12-13T21:40:13.900Z",
-      "views": 116258
+      "timestamp": "2026-12-14T14:09:36.227Z",
+      "fetchedAt": "2026-12-14T14:09:36.227Z",
+      "views": 133649
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "zaDst_qcmHc",
+      "title": "Best Christmas Songs of All Time 🎅 Top Christmas Hits Playlist 🎄 Merry Christmas Music",
+      "url": "https://www.youtube.com/watch?v=zaDst_qcmHc",
+      "metrics": {
+        "views": 119026,
+        "likes": 143,
+        "comments": 2
+      },
+      "category": "10",
+      "regionCode": "AU",
+      "timestamp": "2026-12-14T14:09:36.227Z",
+      "fetchedAt": "2026-12-14T14:09:36.227Z",
+      "views": 119026
     }
   ],
   "meta": {
     "region": "AU",
-    "generatedAt": "2026-12-13T21:40:14.563Z",
-    "fetchedAt": "2026-12-13T21:40:13.900Z",
-    "videoCount": 48,
+    "generatedAt": "2026-12-14T14:09:36.884Z",
+    "fetchedAt": "2026-12-14T14:09:36.227Z",
+    "videoCount": 50,
     "cached": false,
     "source": "render-backend"
   }
