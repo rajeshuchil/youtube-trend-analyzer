@@ -8,83 +8,35 @@
   "data": [
     {
       "platform": "Youtube",
-      "topicId": "MjsZNCn89OA",
-      "title": "SixTONES – バディーズ –STory movie–",
-      "url": "https://www.youtube.com/watch?v=MjsZNCn89OA",
+      "topicId": "ICA0FzFn1eE",
+      "title": "KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth Anand | In cinemas 24.12.26",
+      "url": "https://www.youtube.com/watch?v=ICA0FzFn1eE",
       "metrics": {
-        "views": 1971064,
-        "likes": 63171,
-        "comments": 5736
+        "views": 28850146,
+        "likes": 458069,
+        "comments": 58864
+      },
+      "category": "24",
+      "regionCode": "JP",
+      "timestamp": "2026-12-15T13:57:53.001Z",
+      "fetchedAt": "2026-12-15T13:57:53.002Z",
+      "views": 28850146
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "khwBi-fJ1Wo",
+      "title": "米津玄師 - 春が灯り　Kenshi Yonezu - Harugatomori",
+      "url": "https://www.youtube.com/watch?v=khwBi-fJ1Wo",
+      "metrics": {
+        "views": 2238660,
+        "likes": 70600,
+        "comments": 2218
       },
       "category": "10",
       "regionCode": "JP",
-      "timestamp": "2026-12-14T14:09:32.152Z",
-      "fetchedAt": "2026-12-14T14:09:32.153Z",
-      "views": 1971064
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "b7bsBqCWZjQ",
-      "title": "【VCR STORY】新しい街きたあああああああああああ【ローレン・イロアス/にじさんじ】",
-      "url": "https://www.youtube.com/watch?v=b7bsBqCWZjQ",
-      "metrics": {
-        "views": 1351581,
-        "likes": 12351,
-        "comments": 99
-      },
-      "category": "20",
-      "regionCode": "JP",
-      "timestamp": "2026-12-14T14:09:32.152Z",
-      "fetchedAt": "2026-12-14T14:09:32.153Z",
-      "views": 1351581
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "o3HN5N8Td8I",
-      "title": "＃1 さてさて、今回の街では一体何を・・・？ | #VCRSTORY【にじさんじ/叶】",
-      "url": "https://www.youtube.com/watch?v=o3HN5N8Td8I",
-      "metrics": {
-        "views": 1226686,
-        "likes": 0,
-        "comments": 48
-      },
-      "category": "20",
-      "regionCode": "JP",
-      "timestamp": "2026-12-14T14:09:32.152Z",
-      "fetchedAt": "2026-12-14T14:09:32.153Z",
-      "views": 1226686
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "mZ1j_TiJ2lg",
-      "title": "新しいVCRGTAの街が来たぞ～！！『 Grand Theft Auto V 』【 エビオ/にじさんじ 】",
-      "url": "https://www.youtube.com/watch?v=mZ1j_TiJ2lg",
-      "metrics": {
-        "views": 923003,
-        "likes": 8007,
-        "comments": 130
-      },
-      "category": "20",
-      "regionCode": "JP",
-      "timestamp": "2026-12-14T14:09:32.152Z",
-      "fetchedAt": "2026-12-14T14:09:32.153Z",
-      "views": 923003
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "5neMnsU_4A4",
-      "title": "【VCR STORY】DAY.1 上陸",
-      "url": "https://www.youtube.com/watch?v=5neMnsU_4A4",
-      "metrics": {
-        "views": 915926,
-        "likes": 9961,
-        "comments": 67
-      },
-      "category": "20",
-      "regionCode": "JP",
-      "timestamp": "2026-12-14T14:09:32.152Z",
-      "fetchedAt": "2026-12-14T14:09:32.153Z",
-      "views": 915926
+      "timestamp": "2026-12-15T13:57:53.001Z",
+      "fetchedAt": "2026-12-15T13:57:53.002Z",
+      "views": 2238660
     },
     {
       "platform": "Youtube",
@@ -92,143 +44,31 @@
       "title": "『フジヤマBOY』予告編 - Netflix",
       "url": "https://www.youtube.com/watch?v=6phM3KiOOXA",
       "metrics": {
-        "views": 836053,
-        "likes": 3520,
-        "comments": 253
+        "views": 1350307,
+        "likes": 5075,
+        "comments": 316
       },
       "category": "24",
       "regionCode": "JP",
-      "timestamp": "2026-12-14T14:09:32.152Z",
-      "fetchedAt": "2026-12-14T14:09:32.153Z",
-      "views": 836053
+      "timestamp": "2026-12-15T13:57:53.002Z",
+      "fetchedAt": "2026-12-15T13:57:53.002Z",
+      "views": 1350307
     },
     {
       "platform": "Youtube",
-      "topicId": "yXIBdZ3cCeE",
-      "title": "【生配信】2日間負債額の27万円をウルティマ2発入れて大捲り神配信やる！！！！！【ソードアート・オンラインⅡ】#shorts",
-      "url": "https://www.youtube.com/watch?v=yXIBdZ3cCeE",
+      "topicId": "h8DyHoR6vFc",
+      "title": "【VCR STORY】アニキ大丈夫っすか俺アニキに一生ついていｋ【ローレン・イロアス/にじさんじ】",
+      "url": "https://www.youtube.com/watch?v=h8DyHoR6vFc",
       "metrics": {
-        "views": 733731,
-        "likes": 1487,
-        "comments": 1
-      },
-      "category": "24",
-      "regionCode": "JP",
-      "timestamp": "2026-12-14T14:09:32.152Z",
-      "fetchedAt": "2026-12-14T14:09:32.153Z",
-      "views": 733731
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "E4OM2WacaWY",
-      "title": "春が灯り - When Spring Glows",
-      "url": "https://www.youtube.com/watch?v=E4OM2WacaWY",
-      "metrics": {
-        "views": 732487,
-        "likes": 27564,
-        "comments": 1052
-      },
-      "category": "10",
-      "regionCode": "JP",
-      "timestamp": "2026-12-14T14:09:32.152Z",
-      "fetchedAt": "2026-12-14T14:09:32.153Z",
-      "views": 732487
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "ZiKayKXggHA",
-      "title": "B&ZAI【BLACK FIRE(NEWS)】LIVE TOUR 2026 -ROCK’N’DOL- in 日本武道館 より",
-      "url": "https://www.youtube.com/watch?v=ZiKayKXggHA",
-      "metrics": {
-        "views": 585292,
-        "likes": 14296,
-        "comments": 10303
-      },
-      "category": "24",
-      "regionCode": "JP",
-      "timestamp": "2026-12-14T14:09:32.152Z",
-      "fetchedAt": "2026-12-14T14:09:32.153Z",
-      "views": 585292
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "oUv2LnbWpI0",
-      "title": "初日からVCRの街で神楽めあと出会うSHAKA【VCR STORY】",
-      "url": "https://www.youtube.com/watch?v=oUv2LnbWpI0",
-      "metrics": {
-        "views": 444944,
-        "likes": 3689,
-        "comments": 170
+        "views": 1264336,
+        "likes": 9109,
+        "comments": 56
       },
       "category": "20",
       "regionCode": "JP",
-      "timestamp": "2026-12-14T14:09:32.152Z",
-      "fetchedAt": "2026-12-14T14:09:32.153Z",
-      "views": 444944
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "Hs0GFbvlE5k",
-      "title": "英語でレスバするサイネとrprに爆笑、牢屋内で言い合うめあとあかりんに動揺する関優太や爆笑するひなーの、のせさんのキャラクリをいじる釈迦にツッコむひなーのｗｗ【VCR STORY/橘ひなの/ぶいすぽ】",
-      "url": "https://www.youtube.com/watch?v=Hs0GFbvlE5k",
-      "metrics": {
-        "views": 401496,
-        "likes": 3070,
-        "comments": 111
-      },
-      "category": "20",
-      "regionCode": "JP",
-      "timestamp": "2026-12-14T14:09:32.152Z",
-      "fetchedAt": "2026-12-14T14:09:32.153Z",
-      "views": 401496
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "CdGqTnXlyi4",
-      "title": "加藤純一の進撃の巨人3 ダイジェスト【2026/12/13】",
-      "url": "https://www.youtube.com/watch?v=CdGqTnXlyi4",
-      "metrics": {
-        "views": 396262,
-        "likes": 2796,
-        "comments": 382
-      },
-      "category": "20",
-      "regionCode": "JP",
-      "timestamp": "2026-12-14T14:09:32.152Z",
-      "fetchedAt": "2026-12-14T14:09:32.153Z",
-      "views": 396262
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "nqu_-c9WubI",
-      "title": "【定点観測】ラブリーズン / #原因は自分にある 。",
-      "url": "https://www.youtube.com/watch?v=nqu_-c9WubI",
-      "metrics": {
-        "views": 395120,
-        "likes": 26190,
-        "comments": 1993
-      },
-      "category": "24",
-      "regionCode": "JP",
-      "timestamp": "2026-12-14T14:09:32.152Z",
-      "fetchedAt": "2026-12-14T14:09:32.153Z",
-      "views": 395120
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "NT8eX-EXRFU",
-      "title": "【まとめ】中村悠一を知らない２人に爆笑する叶と釈迦ｗｗｗ（叶のVCRSTORY初日）【にじさんじ切り抜き/叶/一ノ瀬うるは/白波らむね/釈迦/メロコ/VCRSTORY】",
-      "url": "https://www.youtube.com/watch?v=NT8eX-EXRFU",
-      "metrics": {
-        "views": 363914,
-        "likes": 2903,
-        "comments": 112
-      },
-      "category": "20",
-      "regionCode": "JP",
-      "timestamp": "2026-12-14T14:09:32.152Z",
-      "fetchedAt": "2026-12-14T14:09:32.153Z",
-      "views": 363914
+      "timestamp": "2026-12-15T13:57:53.002Z",
+      "fetchedAt": "2026-12-15T13:57:53.002Z",
+      "views": 1264336
     },
     {
       "platform": "Youtube",
@@ -236,415 +76,47 @@
       "title": "不気味な田舎のマンションが舞台のホラーゲーム『 ノロイズミ 』",
       "url": "https://www.youtube.com/watch?v=f24pnLlDBRw",
       "metrics": {
-        "views": 344135,
-        "likes": 12432,
-        "comments": 887
+        "views": 1108158,
+        "likes": 19970,
+        "comments": 1214
       },
       "category": "20",
       "regionCode": "JP",
-      "timestamp": "2026-12-14T14:09:32.152Z",
-      "fetchedAt": "2026-12-14T14:09:32.153Z",
-      "views": 344135
+      "timestamp": "2026-12-15T13:57:53.001Z",
+      "fetchedAt": "2026-12-15T13:57:53.002Z",
+      "views": 1108158
     },
     {
       "platform": "Youtube",
-      "topicId": "1OoAWDa15IQ",
-      "title": "【VCR STORY】パチスロVCR店長イブラヒム開店前準備/オリジナル台熱血コヴァ校を試打・ガチすぎる従業員面接【にじさんじ切り抜き/イブラヒム/わきを/千燈ゆうひ/歌衣メイカ/GTA】",
-      "url": "https://www.youtube.com/watch?v=1OoAWDa15IQ",
+      "topicId": "eSb7hJsLymg",
+      "title": "【VCR STORY】一年半ぶりGTA",
+      "url": "https://www.youtube.com/watch?v=eSb7hJsLymg",
       "metrics": {
-        "views": 312762,
-        "likes": 2352,
-        "comments": 120
-      },
-      "category": "20",
-      "regionCode": "JP",
-      "timestamp": "2026-12-14T14:09:32.152Z",
-      "fetchedAt": "2026-12-14T14:09:32.153Z",
-      "views": 312762
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "BYLdfchioQs",
-      "title": "『ONE PIECE バウンティラッシュ』8thアニバーサリー生放送",
-      "url": "https://www.youtube.com/watch?v=BYLdfchioQs",
-      "metrics": {
-        "views": 301584,
+        "views": 964467,
         "likes": 0,
-        "comments": 0
+        "comments": 305
       },
       "category": "20",
       "regionCode": "JP",
-      "timestamp": "2026-12-14T14:09:32.152Z",
-      "fetchedAt": "2026-12-14T14:09:32.153Z",
-      "views": 301584
+      "timestamp": "2026-12-15T13:57:53.002Z",
+      "fetchedAt": "2026-12-15T13:57:53.002Z",
+      "views": 964467
     },
     {
       "platform": "Youtube",
-      "topicId": "xuhOO9kWRFo",
-      "title": "【最後のエレベーター】乗せていいのは「人間」だけ",
-      "url": "https://www.youtube.com/watch?v=xuhOO9kWRFo",
+      "topicId": "DU3d3Murhlk",
+      "title": "【VCR STORY│GTA】様子見していこう②【イブラヒム/にじさんじ】",
+      "url": "https://www.youtube.com/watch?v=DU3d3Murhlk",
       "metrics": {
-        "views": 228315,
-        "likes": 4346,
-        "comments": 164
+        "views": 782203,
+        "likes": 5099,
+        "comments": 28
       },
       "category": "20",
       "regionCode": "JP",
-      "timestamp": "2026-12-14T14:09:32.152Z",
-      "fetchedAt": "2026-12-14T14:09:32.153Z",
-      "views": 228315
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "Tkb4c2gocxI",
-      "title": "【MV】僕らの平成大作戦／そらまふうらさか",
-      "url": "https://www.youtube.com/watch?v=Tkb4c2gocxI",
-      "metrics": {
-        "views": 227624,
-        "likes": 11798,
-        "comments": 573
-      },
-      "category": "10",
-      "regionCode": "JP",
-      "timestamp": "2026-12-14T14:09:32.152Z",
-      "fetchedAt": "2026-12-14T14:09:32.153Z",
-      "views": 227624
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "R7xuG7Ps_xk",
-      "title": "JO1 | 'MATCHA' PERFORMANCE VIDEO",
-      "url": "https://www.youtube.com/watch?v=R7xuG7Ps_xk",
-      "metrics": {
-        "views": 226740,
-        "likes": 15726,
-        "comments": 2162
-      },
-      "category": "10",
-      "regionCode": "JP",
-      "timestamp": "2026-12-14T14:09:32.152Z",
-      "fetchedAt": "2026-12-14T14:09:32.153Z",
-      "views": 226740
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "b5d6GgvRjVo",
-      "title": "【VCR STORY】初日から破壊力抜群の神楽めあに出会ってしまうLTKキッズのローレン【ローレン にじさんじ 切り抜き】",
-      "url": "https://www.youtube.com/watch?v=b5d6GgvRjVo",
-      "metrics": {
-        "views": 225591,
-        "likes": 1603,
-        "comments": 50
-      },
-      "category": "20",
-      "regionCode": "JP",
-      "timestamp": "2026-12-14T14:09:32.152Z",
-      "fetchedAt": "2026-12-14T14:09:32.153Z",
-      "views": 225591
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "LMOekImnhVE",
-      "title": "【Among Us】DRKS7人＋よしなま＆こく兄の『Among Us』全15試合【2026/12/13】",
-      "url": "https://www.youtube.com/watch?v=LMOekImnhVE",
-      "metrics": {
-        "views": 214861,
-        "likes": 1296,
-        "comments": 779
-      },
-      "category": "20",
-      "regionCode": "JP",
-      "timestamp": "2026-12-14T14:09:32.152Z",
-      "fetchedAt": "2026-12-14T14:09:32.153Z",
-      "views": 214861
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "sLL_-WwSlGA",
-      "title": "【原神】女皇ダニカガチャは引くべき？優先度を解説します。",
-      "url": "https://www.youtube.com/watch?v=sLL_-WwSlGA",
-      "metrics": {
-        "views": 180118,
-        "likes": 2716,
-        "comments": 416
-      },
-      "category": "20",
-      "regionCode": "JP",
-      "timestamp": "2026-12-14T14:09:32.152Z",
-      "fetchedAt": "2026-12-14T14:09:32.153Z",
-      "views": 180118
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "5pPYx6h2BcA",
-      "title": "【YouTube Music Nights】「SKY-HI Birthday Bash 2026 -X- \"SKY-HI X SKY-HI\"」SPECIAL LIVE STREAM",
-      "url": "https://www.youtube.com/watch?v=5pPYx6h2BcA",
-      "metrics": {
-        "views": 179328,
-        "likes": 6282,
-        "comments": 106
-      },
-      "category": "10",
-      "regionCode": "JP",
-      "timestamp": "2026-12-14T14:09:32.152Z",
-      "fetchedAt": "2026-12-14T14:09:32.153Z",
-      "views": 179328
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "LqCDfFvnyuw",
-      "title": "ドロップしたアイテムがウルトラレアになる世界【 マイクラ / マインクラフト 】",
-      "url": "https://www.youtube.com/watch?v=LqCDfFvnyuw",
-      "metrics": {
-        "views": 167575,
-        "likes": 1353,
-        "comments": 27
-      },
-      "category": "20",
-      "regionCode": "JP",
-      "timestamp": "2026-12-14T14:09:32.152Z",
-      "fetchedAt": "2026-12-14T14:09:32.153Z",
-      "views": 167575
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "56K0mC2Ujwo",
-      "title": "【推測せよ】たったひとつの「企画の終わらせ方」を見つけるまで終われません【マイクラ】",
-      "url": "https://www.youtube.com/watch?v=56K0mC2Ujwo",
-      "metrics": {
-        "views": 166197,
-        "likes": 5582,
-        "comments": 216
-      },
-      "category": "20",
-      "regionCode": "JP",
-      "timestamp": "2026-12-14T14:09:32.152Z",
-      "fetchedAt": "2026-12-14T14:09:32.153Z",
-      "views": 166197
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "iJt40DaS4BQ",
-      "title": "『同意する』ゲームの最新作が鬼畜すぎて血管が千切れました",
-      "url": "https://www.youtube.com/watch?v=iJt40DaS4BQ",
-      "metrics": {
-        "views": 164625,
-        "likes": 4596,
-        "comments": 314
-      },
-      "category": "20",
-      "regionCode": "JP",
-      "timestamp": "2026-12-14T14:09:32.152Z",
-      "fetchedAt": "2026-12-14T14:09:32.153Z",
-      "views": 164625
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "-cHVQtEZqeU",
-      "title": "【カバーLIVE映像】フルーツバスケット（FRUITS ZIPPERさん）📍有明アリーナ(2026/12/13)【CUTIE STREET】",
-      "url": "https://www.youtube.com/watch?v=-cHVQtEZqeU",
-      "metrics": {
-        "views": 159967,
-        "likes": 5205,
-        "comments": 288
-      },
-      "category": "24",
-      "regionCode": "JP",
-      "timestamp": "2026-12-14T14:09:32.152Z",
-      "fetchedAt": "2026-12-14T14:09:32.153Z",
-      "views": 159967
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "Dd3EeRkRd6o",
-      "title": "インポスター純一、低IQ達を騙して支配する【2026/12/13】",
-      "url": "https://www.youtube.com/watch?v=Dd3EeRkRd6o",
-      "metrics": {
-        "views": 143445,
-        "likes": 722,
-        "comments": 208
-      },
-      "category": "24",
-      "regionCode": "JP",
-      "timestamp": "2026-12-14T14:09:32.152Z",
-      "fetchedAt": "2026-12-14T14:09:32.153Z",
-      "views": 143445
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "MSP8lLG8iuE",
-      "title": "20 years #2 / GOICHI",
-      "url": "https://www.youtube.com/watch?v=MSP8lLG8iuE",
-      "metrics": {
-        "views": 138452,
-        "likes": 10631,
-        "comments": 842
-      },
-      "category": "22",
-      "regionCode": "JP",
-      "timestamp": "2026-12-14T14:09:32.152Z",
-      "fetchedAt": "2026-12-14T14:09:32.153Z",
-      "views": 138452
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "pUy_FgUwzFY",
-      "title": "全身肥料まみれで強盗した結果、とんでもない事になったw　　【GTA6】",
-      "url": "https://www.youtube.com/watch?v=pUy_FgUwzFY",
-      "metrics": {
-        "views": 129495,
-        "likes": 1537,
-        "comments": 240
-      },
-      "category": "20",
-      "regionCode": "JP",
-      "timestamp": "2026-12-14T14:09:32.152Z",
-      "fetchedAt": "2026-12-14T14:09:32.153Z",
-      "views": 129495
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "vJwc9YtktyE",
-      "title": "【1日目#4】ポンを連発しまくる天才りりむに振り回されるエビオ達、さっそく抱え込むことになりそうなエビオ【にじさんじ/切り抜き/エクス・アルビオ/ぺいんと/狂蘭メロコ/魔界ノりりむ/VCRGTA4】",
-      "url": "https://www.youtube.com/watch?v=vJwc9YtktyE",
-      "metrics": {
-        "views": 125429,
-        "likes": 1330,
-        "comments": 48
-      },
-      "category": "20",
-      "regionCode": "JP",
-      "timestamp": "2026-12-14T14:09:32.152Z",
-      "fetchedAt": "2026-12-14T14:09:32.153Z",
-      "views": 125429
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "X-ELaAYjLLc",
-      "title": "【カバーLIVE映像】CANDY TUNE「ホメマクリズム」at KAWAII LAB. Christmas SESSION 2026",
-      "url": "https://www.youtube.com/watch?v=X-ELaAYjLLc",
-      "metrics": {
-        "views": 106224,
-        "likes": 3464,
-        "comments": 274
-      },
-      "category": "24",
-      "regionCode": "JP",
-      "timestamp": "2026-12-14T14:09:32.152Z",
-      "fetchedAt": "2026-12-14T14:09:32.153Z",
-      "views": 106224
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "S5nnXw6ZA5s",
-      "title": "-真天地開闢集団- ジグザグ「BABY DRIVER」MV",
-      "url": "https://www.youtube.com/watch?v=S5nnXw6ZA5s",
-      "metrics": {
-        "views": 99317,
-        "likes": 6675,
-        "comments": 581
-      },
-      "category": "10",
-      "regionCode": "JP",
-      "timestamp": "2026-12-14T14:09:32.152Z",
-      "fetchedAt": "2026-12-14T14:09:32.153Z",
-      "views": 99317
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "pMUmdJYP3CU",
-      "title": "【カバーLIVE映像】FRUITS ZIPPER「ぴたぴたきゅん(MORE STAR)」📍有明アリーナ(2026/12/13)",
-      "url": "https://www.youtube.com/watch?v=pMUmdJYP3CU",
-      "metrics": {
-        "views": 76126,
-        "likes": 3084,
-        "comments": 243
-      },
-      "category": "24",
-      "regionCode": "JP",
-      "timestamp": "2026-12-14T14:09:32.152Z",
-      "fetchedAt": "2026-12-14T14:09:32.153Z",
-      "views": 76126
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "yJkOlb2qt4M",
-      "title": "#017『ドラゴンクエストスマッシュグロウ』の新情報を「マル」がお届け！「スマグロ マル秘 レポート」",
-      "url": "https://www.youtube.com/watch?v=yJkOlb2qt4M",
-      "metrics": {
-        "views": 74397,
-        "likes": 545,
-        "comments": 138
-      },
-      "category": "20",
-      "regionCode": "JP",
-      "timestamp": "2026-12-14T14:09:32.152Z",
-      "fetchedAt": "2026-12-14T14:09:32.153Z",
-      "views": 74397
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "czzhopLNZ1E",
-      "title": "【MV】ZOCX『歩いてる、ずっと』Music Video",
-      "url": "https://www.youtube.com/watch?v=czzhopLNZ1E",
-      "metrics": {
-        "views": 72855,
-        "likes": 2605,
-        "comments": 140
-      },
-      "category": "10",
-      "regionCode": "JP",
-      "timestamp": "2026-12-14T14:09:32.152Z",
-      "fetchedAt": "2026-12-14T14:09:32.153Z",
-      "views": 72855
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "b3wv5IVTUgw",
-      "title": "アローラのポケモン88匹、全部言えるまで帰らせないからね",
-      "url": "https://www.youtube.com/watch?v=b3wv5IVTUgw",
-      "metrics": {
-        "views": 71462,
-        "likes": 1602,
-        "comments": 185
-      },
-      "category": "22",
-      "regionCode": "JP",
-      "timestamp": "2026-12-14T14:09:32.152Z",
-      "fetchedAt": "2026-12-14T14:09:32.153Z",
-      "views": 71462
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "6O7-_Kse950",
-      "title": "SEKAI NO OWARI「silent」from「BLUE PLANET ORCHESTRA」",
-      "url": "https://www.youtube.com/watch?v=6O7-_Kse950",
-      "metrics": {
-        "views": 71056,
-        "likes": 2011,
-        "comments": 152
-      },
-      "category": "10",
-      "regionCode": "JP",
-      "timestamp": "2026-12-14T14:09:32.152Z",
-      "fetchedAt": "2026-12-14T14:09:32.153Z",
-      "views": 71056
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "qqzq7svqWCM",
-      "title": "HANA / Special Dance Break",
-      "url": "https://www.youtube.com/watch?v=qqzq7svqWCM",
-      "metrics": {
-        "views": 61360,
-        "likes": 10404,
-        "comments": 547
-      },
-      "category": "10",
-      "regionCode": "JP",
-      "timestamp": "2026-12-14T14:09:32.152Z",
-      "fetchedAt": "2026-12-14T14:09:32.153Z",
-      "views": 61360
+      "timestamp": "2026-12-15T13:57:53.002Z",
+      "fetchedAt": "2026-12-15T13:57:53.002Z",
+      "views": 782203
     },
     {
       "platform": "Youtube",
@@ -652,47 +124,207 @@
       "title": "KO1KEYZ (コイキーズ)｜'White Love' Official MV",
       "url": "https://www.youtube.com/watch?v=CPs1FSFN38E",
       "metrics": {
-        "views": 56481,
-        "likes": 12530,
-        "comments": 2099
+        "views": 764053,
+        "likes": 20523,
+        "comments": 3260
       },
       "category": "22",
       "regionCode": "JP",
-      "timestamp": "2026-12-14T14:09:32.152Z",
-      "fetchedAt": "2026-12-14T14:09:32.153Z",
-      "views": 56481
+      "timestamp": "2026-12-15T13:57:53.001Z",
+      "fetchedAt": "2026-12-15T13:57:53.002Z",
+      "views": 764053
     },
     {
       "platform": "Youtube",
-      "topicId": "PTAMkSJGzwk",
-      "title": "【カバーLIVE映像】SWEET STEADY「エトセトLOVE YOU(CANDY TUNE)」📍有明アリーナ(2026/12/12)",
-      "url": "https://www.youtube.com/watch?v=PTAMkSJGzwk",
+      "topicId": "VJwvbZaxQhU",
+      "title": "あの日を乗り越えてギャングになる覚悟が決まる日！！『 Grand Theft Auto V 』【 エビオ/にじさんじ 】",
+      "url": "https://www.youtube.com/watch?v=VJwvbZaxQhU",
       "metrics": {
-        "views": 50153,
-        "likes": 1888,
-        "comments": 91
+        "views": 652156,
+        "likes": 5315,
+        "comments": 89
       },
-      "category": "10",
+      "category": "20",
       "regionCode": "JP",
-      "timestamp": "2026-12-14T14:09:32.152Z",
-      "fetchedAt": "2026-12-14T14:09:32.153Z",
-      "views": 50153
+      "timestamp": "2026-12-15T13:57:53.002Z",
+      "fetchedAt": "2026-12-15T13:57:53.002Z",
+      "views": 652156
     },
     {
       "platform": "Youtube",
-      "topicId": "CRvgOnhUOz8",
-      "title": "SHO - ヤクブーツはやめろ(REMIX) Feat.佐田 正樹, UNOSHIN (SATAbuilder's)　薬物はやめろ/STOP DOING DRUGS",
-      "url": "https://www.youtube.com/watch?v=CRvgOnhUOz8",
+      "topicId": "qqzq7svqWCM",
+      "title": "HANA / Special Dance Break",
+      "url": "https://www.youtube.com/watch?v=qqzq7svqWCM",
       "metrics": {
-        "views": 42397,
-        "likes": 1547,
-        "comments": 125
+        "views": 578865,
+        "likes": 24831,
+        "comments": 905
       },
       "category": "10",
       "regionCode": "JP",
-      "timestamp": "2026-12-14T14:09:32.152Z",
-      "fetchedAt": "2026-12-14T14:09:32.153Z",
-      "views": 42397
+      "timestamp": "2026-12-15T13:57:53.002Z",
+      "fetchedAt": "2026-12-15T13:57:53.002Z",
+      "views": 578865
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "nqu_-c9WubI",
+      "title": "【定点観測】ラブリーズン / #原因は自分にある 。",
+      "url": "https://www.youtube.com/watch?v=nqu_-c9WubI",
+      "metrics": {
+        "views": 521206,
+        "likes": 28549,
+        "comments": 2053
+      },
+      "category": "24",
+      "regionCode": "JP",
+      "timestamp": "2026-12-15T13:57:53.002Z",
+      "fetchedAt": "2026-12-15T13:57:53.002Z",
+      "views": 521206
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "iJt40DaS4BQ",
+      "title": "『同意する』ゲームの最新作が鬼畜すぎて血管が千切れました",
+      "url": "https://www.youtube.com/watch?v=iJt40DaS4BQ",
+      "metrics": {
+        "views": 494579,
+        "likes": 8093,
+        "comments": 411
+      },
+      "category": "20",
+      "regionCode": "JP",
+      "timestamp": "2026-12-15T13:57:53.002Z",
+      "fetchedAt": "2026-12-15T13:57:53.002Z",
+      "views": 494579
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "iEURLiVGl9s",
+      "title": "【新企画】スカウトポケモンをオークションで競り落として対決！！←名試合が生まれまくりましたwww",
+      "url": "https://www.youtube.com/watch?v=iEURLiVGl9s",
+      "metrics": {
+        "views": 459367,
+        "likes": 4152,
+        "comments": 658
+      },
+      "category": "20",
+      "regionCode": "JP",
+      "timestamp": "2026-12-15T13:57:53.002Z",
+      "fetchedAt": "2026-12-15T13:57:53.002Z",
+      "views": 459367
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "NreoDTnBZvY",
+      "title": "IRIS OUT / 常闇トワ×ラプラス・ダークネス ｰ(cover)",
+      "url": "https://www.youtube.com/watch?v=NreoDTnBZvY",
+      "metrics": {
+        "views": 452071,
+        "likes": 20920,
+        "comments": 435
+      },
+      "category": "10",
+      "regionCode": "JP",
+      "timestamp": "2026-12-15T13:57:53.002Z",
+      "fetchedAt": "2026-12-15T13:57:53.002Z",
+      "views": 452071
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "56K0mC2Ujwo",
+      "title": "【推測せよ】たったひとつの「企画の終わらせ方」を見つけるまで終われません【マイクラ】",
+      "url": "https://www.youtube.com/watch?v=56K0mC2Ujwo",
+      "metrics": {
+        "views": 441916,
+        "likes": 9383,
+        "comments": 304
+      },
+      "category": "20",
+      "regionCode": "JP",
+      "timestamp": "2026-12-15T13:57:53.002Z",
+      "fetchedAt": "2026-12-15T13:57:53.002Z",
+      "views": 441916
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "BYLdfchioQs",
+      "title": "『ONE PIECE バウンティラッシュ』8thアニバーサリー生放送",
+      "url": "https://www.youtube.com/watch?v=BYLdfchioQs",
+      "metrics": {
+        "views": 376033,
+        "likes": 0,
+        "comments": 0
+      },
+      "category": "20",
+      "regionCode": "JP",
+      "timestamp": "2026-12-15T13:57:53.002Z",
+      "fetchedAt": "2026-12-15T13:57:53.002Z",
+      "views": 376033
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "OAJtwUIR-H4",
+      "title": "【VCR STORY】パチスロVCR大盛況の開店初日/民度が良すぎる開店列/痛客RPする蛇足さん関さん/ドパるローレン達ｗ【にじさんじ切り抜き/イブラヒム/わきを/千燈ゆうひ/歌衣メイカ】",
+      "url": "https://www.youtube.com/watch?v=OAJtwUIR-H4",
+      "metrics": {
+        "views": 326671,
+        "likes": 2299,
+        "comments": 85
+      },
+      "category": "20",
+      "regionCode": "JP",
+      "timestamp": "2026-12-15T13:57:53.002Z",
+      "fetchedAt": "2026-12-15T13:57:53.002Z",
+      "views": 326671
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "6O7-_Kse950",
+      "title": "SEKAI NO OWARI「silent」from「BLUE PLANET ORCHESTRA」",
+      "url": "https://www.youtube.com/watch?v=6O7-_Kse950",
+      "metrics": {
+        "views": 299288,
+        "likes": 3326,
+        "comments": 184
+      },
+      "category": "10",
+      "regionCode": "JP",
+      "timestamp": "2026-12-15T13:57:53.002Z",
+      "fetchedAt": "2026-12-15T13:57:53.002Z",
+      "views": 299288
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "R7xuG7Ps_xk",
+      "title": "JO1 | 'MATCHA' PERFORMANCE VIDEO",
+      "url": "https://www.youtube.com/watch?v=R7xuG7Ps_xk",
+      "metrics": {
+        "views": 294660,
+        "likes": 16679,
+        "comments": 2491
+      },
+      "category": "10",
+      "regionCode": "JP",
+      "timestamp": "2026-12-15T13:57:53.002Z",
+      "fetchedAt": "2026-12-15T13:57:53.002Z",
+      "views": 294660
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "BKXA1s0fmL0",
+      "title": "BE:FIRST / Dance on Christmas -from TBS系「CDTVライブ！ライブ！」-",
+      "url": "https://www.youtube.com/watch?v=BKXA1s0fmL0",
+      "metrics": {
+        "views": 275252,
+        "likes": 21943,
+        "comments": 726
+      },
+      "category": "22",
+      "regionCode": "JP",
+      "timestamp": "2026-12-15T13:57:53.002Z",
+      "fetchedAt": "2026-12-15T13:57:53.002Z",
+      "views": 275252
     },
     {
       "platform": "Youtube",
@@ -700,15 +332,143 @@
       "title": "Ryosuke Yamada & JEONGHAN - \"Afterglow\" [Official Music Video]",
       "url": "https://www.youtube.com/watch?v=DDuNMxDZ0l4",
       "metrics": {
-        "views": 42084,
-        "likes": 11732,
-        "comments": 697
+        "views": 255336,
+        "likes": 20359,
+        "comments": 1159
       },
       "category": "24",
       "regionCode": "JP",
-      "timestamp": "2026-12-14T14:09:32.152Z",
-      "fetchedAt": "2026-12-14T14:09:32.153Z",
-      "views": 42084
+      "timestamp": "2026-12-15T13:57:53.002Z",
+      "fetchedAt": "2026-12-15T13:57:53.002Z",
+      "views": 255336
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "lwAszsxhyMY",
+      "title": "めちゃくちゃ先輩風を吹かせてくる飛良ひかりと遭遇する新人警官・SHAKA【VCR STORY】",
+      "url": "https://www.youtube.com/watch?v=lwAszsxhyMY",
+      "metrics": {
+        "views": 245209,
+        "likes": 2360,
+        "comments": 86
+      },
+      "category": "20",
+      "regionCode": "JP",
+      "timestamp": "2026-12-15T13:57:53.002Z",
+      "fetchedAt": "2026-12-15T13:57:53.002Z",
+      "views": 245209
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "cocL0dSq5aU",
+      "title": "【原神】キャラクタートレーラー ダニカ（CV：原由実）「旋回する錨」",
+      "url": "https://www.youtube.com/watch?v=cocL0dSq5aU",
+      "metrics": {
+        "views": 218142,
+        "likes": 11825,
+        "comments": 419
+      },
+      "category": "20",
+      "regionCode": "JP",
+      "timestamp": "2026-12-15T13:57:53.002Z",
+      "fetchedAt": "2026-12-15T13:57:53.002Z",
+      "views": 218142
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "qF7lDJibr2Q",
+      "title": "『ロード・オブ・ザ・リング 失われたゴラム』 特報",
+      "url": "https://www.youtube.com/watch?v=qF7lDJibr2Q",
+      "metrics": {
+        "views": 211839,
+        "likes": 1662,
+        "comments": 245
+      },
+      "category": "1",
+      "regionCode": "JP",
+      "timestamp": "2026-12-15T13:57:53.002Z",
+      "fetchedAt": "2026-12-15T13:57:53.002Z",
+      "views": 211839
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "-cHVQtEZqeU",
+      "title": "【カバーLIVE映像】フルーツバスケット（FRUITS ZIPPERさん）📍有明アリーナ(2026/12/13)【CUTIE STREET】",
+      "url": "https://www.youtube.com/watch?v=-cHVQtEZqeU",
+      "metrics": {
+        "views": 207329,
+        "likes": 5739,
+        "comments": 304
+      },
+      "category": "24",
+      "regionCode": "JP",
+      "timestamp": "2026-12-15T13:57:53.002Z",
+      "fetchedAt": "2026-12-15T13:57:53.002Z",
+      "views": 207329
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "yDLwP7xfXsA",
+      "title": "ボドカをよいしょしながら裏では悪口を言いまくるローレン&ツルギで大爆笑【VCR STORY】",
+      "url": "https://www.youtube.com/watch?v=yDLwP7xfXsA",
+      "metrics": {
+        "views": 207097,
+        "likes": 2617,
+        "comments": 157
+      },
+      "category": "24",
+      "regionCode": "JP",
+      "timestamp": "2026-12-15T13:57:53.002Z",
+      "fetchedAt": "2026-12-15T13:57:53.002Z",
+      "views": 207097
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "ChAlCQrjJSQ",
+      "title": "サイネを返品要求するrprに爆笑、煽り性能が高すぎるローレンとツルギにキレるなずぴに爆笑、たかスペにヘラムーブするも結婚報告されそうになりツッコむひなーのｗｗ【VCR STORY/橘ひなの/ぶいすぽ】",
+      "url": "https://www.youtube.com/watch?v=ChAlCQrjJSQ",
+      "metrics": {
+        "views": 205748,
+        "likes": 1289,
+        "comments": 19
+      },
+      "category": "20",
+      "regionCode": "JP",
+      "timestamp": "2026-12-15T13:57:53.002Z",
+      "fetchedAt": "2026-12-15T13:57:53.002Z",
+      "views": 205748
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "9l-RCJ9isRI",
+      "title": "『映画 1リットルの涙』本予告【2027年2月26日公開】",
+      "url": "https://www.youtube.com/watch?v=9l-RCJ9isRI",
+      "metrics": {
+        "views": 196049,
+        "likes": 1050,
+        "comments": 59
+      },
+      "category": "24",
+      "regionCode": "JP",
+      "timestamp": "2026-12-15T13:57:53.001Z",
+      "fetchedAt": "2026-12-15T13:57:53.002Z",
+      "views": 196049
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "Cd2JPX0Rwds",
+      "title": "吉田仁人 - 東京 (from 2nd EP「東京」リリース記念パーティー)",
+      "url": "https://www.youtube.com/watch?v=Cd2JPX0Rwds",
+      "metrics": {
+        "views": 168158,
+        "likes": 21342,
+        "comments": 1606
+      },
+      "category": "10",
+      "regionCode": "JP",
+      "timestamp": "2026-12-15T13:57:53.002Z",
+      "fetchedAt": "2026-12-15T13:57:53.002Z",
+      "views": 168158
     },
     {
       "platform": "Youtube",
@@ -716,31 +476,159 @@
       "title": "Travis Japan - 'EGO' Dance Performance (One Take ver.)",
       "url": "https://www.youtube.com/watch?v=VP-Ski8fv7I",
       "metrics": {
-        "views": 37769,
-        "likes": 9387,
-        "comments": 1180
+        "views": 165641,
+        "likes": 15054,
+        "comments": 1677
       },
       "category": "10",
       "regionCode": "JP",
-      "timestamp": "2026-12-14T14:09:32.152Z",
-      "fetchedAt": "2026-12-14T14:09:32.153Z",
-      "views": 37769
+      "timestamp": "2026-12-15T13:57:53.002Z",
+      "fetchedAt": "2026-12-15T13:57:53.002Z",
+      "views": 165641
     },
     {
       "platform": "Youtube",
-      "topicId": "55DVj7M5hTY",
-      "title": "Afterglow",
-      "url": "https://www.youtube.com/watch?v=55DVj7M5hTY",
+      "topicId": "S5nnXw6ZA5s",
+      "title": "-真天地開闢集団- ジグザグ「BABY DRIVER」MV",
+      "url": "https://www.youtube.com/watch?v=S5nnXw6ZA5s",
       "metrics": {
-        "views": 31165,
-        "likes": 1856,
-        "comments": 0
+        "views": 156477,
+        "likes": 7597,
+        "comments": 652
       },
       "category": "10",
       "regionCode": "JP",
-      "timestamp": "2026-12-14T14:09:32.152Z",
-      "fetchedAt": "2026-12-14T14:09:32.153Z",
-      "views": 31165
+      "timestamp": "2026-12-15T13:57:53.002Z",
+      "fetchedAt": "2026-12-15T13:57:53.002Z",
+      "views": 156477
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "of_Ey_iEiAU",
+      "title": "REAL-T - ZENAKU",
+      "url": "https://www.youtube.com/watch?v=of_Ey_iEiAU",
+      "metrics": {
+        "views": 154062,
+        "likes": 2435,
+        "comments": 243
+      },
+      "category": "10",
+      "regionCode": "JP",
+      "timestamp": "2026-12-15T13:57:53.002Z",
+      "fetchedAt": "2026-12-15T13:57:53.002Z",
+      "views": 154062
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "MSeaQSDGSqE",
+      "title": "大阪でT1と一緒にLoLをするk4sen【T1 SAGA: OSAKA/League of Legends】",
+      "url": "https://www.youtube.com/watch?v=MSeaQSDGSqE",
+      "metrics": {
+        "views": 143384,
+        "likes": 2914,
+        "comments": 200
+      },
+      "category": "20",
+      "regionCode": "JP",
+      "timestamp": "2026-12-15T13:57:53.002Z",
+      "fetchedAt": "2026-12-15T13:57:53.002Z",
+      "views": 143384
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "Lm4TiXzKQFc",
+      "title": "【吹替】予告映像『スター・ウォーズ：アソーカ』シーズン2｜2027年1月20日(水) ディズニープラスで独占配信｜Star Wars(スター・ウォーズ)",
+      "url": "https://www.youtube.com/watch?v=Lm4TiXzKQFc",
+      "metrics": {
+        "views": 128370,
+        "likes": 1224,
+        "comments": 82
+      },
+      "category": "1",
+      "regionCode": "JP",
+      "timestamp": "2026-12-15T13:57:53.002Z",
+      "fetchedAt": "2026-12-15T13:57:53.002Z",
+      "views": 128370
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "N_rsGFFNXUo",
+      "title": "スナイパーで超激レア動物を狙撃するロブロックス.. (Roblox)",
+      "url": "https://www.youtube.com/watch?v=N_rsGFFNXUo",
+      "metrics": {
+        "views": 122159,
+        "likes": 2073,
+        "comments": 209
+      },
+      "category": "20",
+      "regionCode": "JP",
+      "timestamp": "2026-12-15T13:57:53.002Z",
+      "fetchedAt": "2026-12-15T13:57:53.002Z",
+      "views": 122159
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "FSLjA8GhSug",
+      "title": "加藤純一の進撃の巨人3 ダイジェスト【2026/12/14】(ネタバレあり)",
+      "url": "https://www.youtube.com/watch?v=FSLjA8GhSug",
+      "metrics": {
+        "views": 109047,
+        "likes": 834,
+        "comments": 183
+      },
+      "category": "20",
+      "regionCode": "JP",
+      "timestamp": "2026-12-15T13:57:53.002Z",
+      "fetchedAt": "2026-12-15T13:57:53.002Z",
+      "views": 109047
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "p4XW3cUE7jg",
+      "title": "【まとめ】ノリがよすぎるぺいんとｗｗｗ（VCRSTORY２日目）【にじさんじ切り抜き/叶/一ノ瀬うるは/白波らむね/ぺいんと/天鬼ぷるる/魔界ノりりむ/ローレン/塚原大地/VCRSTORY】",
+      "url": "https://www.youtube.com/watch?v=p4XW3cUE7jg",
+      "metrics": {
+        "views": 108792,
+        "likes": 1128,
+        "comments": 28
+      },
+      "category": "20",
+      "regionCode": "JP",
+      "timestamp": "2026-12-15T13:57:53.002Z",
+      "fetchedAt": "2026-12-15T13:57:53.002Z",
+      "views": 108792
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "AvnSNW-k-uE",
+      "title": "【VCR STORY】煽り性能◎ パトカー泥棒常習犯の\"れつげり兄弟\"を追う ひなーの＆なずぴ【ローレン にじさんじ 切り抜き】",
+      "url": "https://www.youtube.com/watch?v=AvnSNW-k-uE",
+      "metrics": {
+        "views": 108111,
+        "likes": 949,
+        "comments": 45
+      },
+      "category": "20",
+      "regionCode": "JP",
+      "timestamp": "2026-12-15T13:57:53.002Z",
+      "fetchedAt": "2026-12-15T13:57:53.002Z",
+      "views": 108111
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "EU6l5B7nmo8",
+      "title": "学校をズル休みするロブロックス...",
+      "url": "https://www.youtube.com/watch?v=EU6l5B7nmo8",
+      "metrics": {
+        "views": 86827,
+        "likes": 2370,
+        "comments": 67
+      },
+      "category": "20",
+      "regionCode": "JP",
+      "timestamp": "2026-12-15T13:57:53.002Z",
+      "fetchedAt": "2026-12-15T13:57:53.002Z",
+      "views": 86827
     },
     {
       "platform": "Youtube",
@@ -748,69 +636,181 @@
       "title": "【期間限定公開】『THE RAMPAGE LIMITED LIVE 2024 *p(R)ojectR® at TOKYO DOME』",
       "url": "https://www.youtube.com/watch?v=TasA-8UP0OM",
       "metrics": {
-        "views": 24179,
-        "likes": 1357,
-        "comments": 89
+        "views": 84256,
+        "likes": 2644,
+        "comments": 144
       },
       "category": "24",
       "regionCode": "JP",
-      "timestamp": "2026-12-14T14:09:32.152Z",
-      "fetchedAt": "2026-12-14T14:09:32.153Z",
-      "views": 24179
+      "timestamp": "2026-12-15T13:57:53.002Z",
+      "fetchedAt": "2026-12-15T13:57:53.002Z",
+      "views": 84256
     },
     {
       "platform": "Youtube",
-      "topicId": "of_Ey_iEiAU",
-      "title": "REAL-T - 善悪",
-      "url": "https://www.youtube.com/watch?v=of_Ey_iEiAU",
+      "topicId": "yMjxytGjvLE",
+      "title": "サカナクション /  グッドバイ from 「SAKANAQUARIUM 光 ONLINE」【期間限定公開】",
+      "url": "https://www.youtube.com/watch?v=yMjxytGjvLE",
       "metrics": {
-        "views": 20249,
-        "likes": 1028,
-        "comments": 115
+        "views": 83057,
+        "likes": 5694,
+        "comments": 210
       },
       "category": "10",
       "regionCode": "JP",
-      "timestamp": "2026-12-14T14:09:32.152Z",
-      "fetchedAt": "2026-12-14T14:09:32.153Z",
-      "views": 20249
+      "timestamp": "2026-12-15T13:57:53.002Z",
+      "fetchedAt": "2026-12-15T13:57:53.002Z",
+      "views": 83057
     },
     {
       "platform": "Youtube",
-      "topicId": "s-dAxyXP9hU",
-      "title": "トリックスター",
-      "url": "https://www.youtube.com/watch?v=s-dAxyXP9hU",
+      "topicId": "HX2Hzt69qho",
+      "title": "ゲームする前にゲームするゲーム",
+      "url": "https://www.youtube.com/watch?v=HX2Hzt69qho",
       "metrics": {
-        "views": 13745,
-        "likes": 960,
+        "views": 82480,
+        "likes": 3123,
+        "comments": 240
+      },
+      "category": "20",
+      "regionCode": "JP",
+      "timestamp": "2026-12-15T13:57:53.002Z",
+      "fetchedAt": "2026-12-15T13:57:53.002Z",
+      "views": 82480
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "fC1CL_gE-gM",
+      "title": "【スト6】このキャラ使い、モテる？モテない？またもやド偏見で語り合って『モテキャラランキング シーズン2』が完成しました【ぶいすぽっ！】",
+      "url": "https://www.youtube.com/watch?v=fC1CL_gE-gM",
+      "metrics": {
+        "views": 75394,
+        "likes": 1652,
+        "comments": 237
+      },
+      "category": "20",
+      "regionCode": "JP",
+      "timestamp": "2026-12-15T13:57:53.002Z",
+      "fetchedAt": "2026-12-15T13:57:53.002Z",
+      "views": 75394
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "812iIbmSffY",
+      "title": "『神隠し｜川崎鷹也』feat. 優里 acoustic ver.",
+      "url": "https://www.youtube.com/watch?v=812iIbmSffY",
+      "metrics": {
+        "views": 72021,
+        "likes": 5056,
+        "comments": 417
+      },
+      "category": "22",
+      "regionCode": "JP",
+      "timestamp": "2026-12-15T13:57:53.002Z",
+      "fetchedAt": "2026-12-15T13:57:53.002Z",
+      "views": 72021
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "Xvc4btNdHfY",
+      "title": "1/6の夢旅人2002/樋口了一 / 角巻わため(Cover)",
+      "url": "https://www.youtube.com/watch?v=Xvc4btNdHfY",
+      "metrics": {
+        "views": 58386,
+        "likes": 7989,
+        "comments": 475
+      },
+      "category": "10",
+      "regionCode": "JP",
+      "timestamp": "2026-12-15T13:57:53.002Z",
+      "fetchedAt": "2026-12-15T13:57:53.002Z",
+      "views": 58386
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "55DVj7M5hTY",
+      "title": "Afterglow",
+      "url": "https://www.youtube.com/watch?v=55DVj7M5hTY",
+      "metrics": {
+        "views": 57415,
+        "likes": 2198,
         "comments": 0
       },
       "category": "10",
       "regionCode": "JP",
-      "timestamp": "2026-12-14T14:09:32.152Z",
-      "fetchedAt": "2026-12-14T14:09:32.153Z",
-      "views": 13745
+      "timestamp": "2026-12-15T13:57:53.002Z",
+      "fetchedAt": "2026-12-15T13:57:53.002Z",
+      "views": 57415
     },
     {
       "platform": "Youtube",
-      "topicId": "woMN2RzkGTY",
-      "title": "Da-iCE /『Da-iCE BEST2』Disc1 Teaser Part.2【2027年1月15日(金)発売】",
-      "url": "https://www.youtube.com/watch?v=woMN2RzkGTY",
+      "topicId": "_Zxjth-M5JI",
+      "title": "Cover | Lifetime - SUNGHO (원곡 : Justin Bieber)",
+      "url": "https://www.youtube.com/watch?v=_Zxjth-M5JI",
       "metrics": {
-        "views": 9985,
-        "likes": 1147,
-        "comments": 26
+        "views": 39766,
+        "likes": 9812,
+        "comments": 1277
       },
       "category": "10",
       "regionCode": "JP",
-      "timestamp": "2026-12-14T14:09:32.152Z",
-      "fetchedAt": "2026-12-14T14:09:32.153Z",
-      "views": 9985
+      "timestamp": "2026-12-15T13:57:53.002Z",
+      "fetchedAt": "2026-12-15T13:57:53.002Z",
+      "views": 39766
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "TJ_RBH7z8vo",
+      "title": "【MV】東京しんどい/Filix王",
+      "url": "https://www.youtube.com/watch?v=TJ_RBH7z8vo",
+      "metrics": {
+        "views": 21896,
+        "likes": 2014,
+        "comments": 125
+      },
+      "category": "10",
+      "regionCode": "JP",
+      "timestamp": "2026-12-15T13:57:53.002Z",
+      "fetchedAt": "2026-12-15T13:57:53.002Z",
+      "views": 21896
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "VQdlFuQsAB8",
+      "title": "吉井和哉 - 明日のない女",
+      "url": "https://www.youtube.com/watch?v=VQdlFuQsAB8",
+      "metrics": {
+        "views": 10455,
+        "likes": 920,
+        "comments": 58
+      },
+      "category": "10",
+      "regionCode": "JP",
+      "timestamp": "2026-12-15T13:57:53.002Z",
+      "fetchedAt": "2026-12-15T13:57:53.002Z",
+      "views": 10455
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "lQUp5niLGiE",
+      "title": "GRe4N BOYZ /「愛唄」MV",
+      "url": "https://www.youtube.com/watch?v=lQUp5niLGiE",
+      "metrics": {
+        "views": 10199,
+        "likes": 1590,
+        "comments": 100
+      },
+      "category": "10",
+      "regionCode": "JP",
+      "timestamp": "2026-12-15T13:57:53.002Z",
+      "fetchedAt": "2026-12-15T13:57:53.002Z",
+      "views": 10199
     }
   ],
   "meta": {
     "region": "JP",
-    "generatedAt": "2026-12-14T14:09:32.784Z",
-    "fetchedAt": "2026-12-14T14:09:32.153Z",
+    "generatedAt": "2026-12-15T13:57:53.699Z",
+    "fetchedAt": "2026-12-15T13:57:53.002Z",
     "videoCount": 50,
     "cached": false,
     "source": "render-backend"
