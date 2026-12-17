@@ -4,7 +4,7 @@
   "refreshed": true,
   "page": 1,
   "limit": 50,
-  "count": 49,
+  "count": 50,
   "data": [
     {
       "platform": "Youtube",
@@ -12,15 +12,15 @@
       "title": "KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth Anand | In cinemas 24.12.26",
       "url": "https://www.youtube.com/watch?v=ICA0FzFn1eE",
       "metrics": {
-        "views": 87684342,
-        "likes": 707928,
-        "comments": 83383
+        "views": 89906179,
+        "likes": 720124,
+        "comments": 84193
       },
       "category": "24",
       "regionCode": "DE",
-      "timestamp": "2026-12-16T21:05:52.474Z",
-      "fetchedAt": "2026-12-16T21:05:52.474Z",
-      "views": 87684342
+      "timestamp": "2026-12-17T05:54:11.236Z",
+      "fetchedAt": "2026-12-17T05:54:11.236Z",
+      "views": 89906179
     },
     {
       "platform": "Youtube",
@@ -28,15 +28,15 @@
       "title": "NARNIA: THE MAGICIAN’S NEPHEW | Official New Trailer | Only in Theaters",
       "url": "https://www.youtube.com/watch?v=rUDxKRL2MPU",
       "metrics": {
-        "views": 24032362,
-        "likes": 16858,
-        "comments": 9778
+        "views": 29233078,
+        "likes": 17909,
+        "comments": 11943
       },
       "category": "24",
       "regionCode": "DE",
-      "timestamp": "2026-12-16T21:05:52.474Z",
-      "fetchedAt": "2026-12-16T21:05:52.474Z",
-      "views": 24032362
+      "timestamp": "2026-12-17T05:54:11.236Z",
+      "fetchedAt": "2026-12-17T05:54:11.236Z",
+      "views": 29233078
     },
     {
       "platform": "Youtube",
@@ -44,31 +44,15 @@
       "title": "The Lord of the Rings: The Hunt for Gollum | Official Teaser Trailer",
       "url": "https://www.youtube.com/watch?v=xzusELQ8lJU",
       "metrics": {
-        "views": 15208048,
-        "likes": 324531,
-        "comments": 22619
+        "views": 15740993,
+        "likes": 329147,
+        "comments": 22831
       },
       "category": "1",
       "regionCode": "DE",
-      "timestamp": "2026-12-16T21:05:52.474Z",
-      "fetchedAt": "2026-12-16T21:05:52.474Z",
-      "views": 15208048
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "hUYP14z7zOQ",
-      "title": "I Recreated Video Games in Real Life",
-      "url": "https://www.youtube.com/watch?v=hUYP14z7zOQ",
-      "metrics": {
-        "views": 5797297,
-        "likes": 194984,
-        "comments": 7905
-      },
-      "category": "24",
-      "regionCode": "DE",
-      "timestamp": "2026-12-16T21:05:52.474Z",
-      "fetchedAt": "2026-12-16T21:05:52.474Z",
-      "views": 5797297
+      "timestamp": "2026-12-17T05:54:11.236Z",
+      "fetchedAt": "2026-12-17T05:54:11.236Z",
+      "views": 15740993
     },
     {
       "platform": "Youtube",
@@ -76,31 +60,15 @@
       "title": "Dada Trailer | NBK | Kajal Aggarwal | Manchu Manoj | Gopichandh Malineni | Thaman",
       "url": "https://www.youtube.com/watch?v=xxscwO4JyFQ",
       "metrics": {
-        "views": 3741379,
-        "likes": 63614,
-        "comments": 3169
+        "views": 5684225,
+        "likes": 78939,
+        "comments": 3792
       },
       "category": "24",
       "regionCode": "DE",
-      "timestamp": "2026-12-16T21:05:52.474Z",
-      "fetchedAt": "2026-12-16T21:05:52.474Z",
-      "views": 3741379
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "aG158cco5Pg",
-      "title": "The Hunt For Gollum - Now You Have My Attention!",
-      "url": "https://www.youtube.com/watch?v=aG158cco5Pg",
-      "metrics": {
-        "views": 2267893,
-        "likes": 59181,
-        "comments": 4038
-      },
-      "category": "24",
-      "regionCode": "DE",
-      "timestamp": "2026-12-16T21:05:52.474Z",
-      "fetchedAt": "2026-12-16T21:05:52.474Z",
-      "views": 2267893
+      "timestamp": "2026-12-17T05:54:11.236Z",
+      "fetchedAt": "2026-12-17T05:54:11.236Z",
+      "views": 5684225
     },
     {
       "platform": "Youtube",
@@ -108,543 +76,31 @@
       "title": "Al Shami - Eja el Leil [Official Lyric Video] (2026) / الشامي - إجا الليل",
       "url": "https://www.youtube.com/watch?v=bjgcPUIGkes",
       "metrics": {
-        "views": 1384430,
-        "likes": 62390,
-        "comments": 11598
+        "views": 1583584,
+        "likes": 65160,
+        "comments": 11982
       },
       "category": "10",
       "regionCode": "DE",
-      "timestamp": "2026-12-16T21:05:52.474Z",
-      "fetchedAt": "2026-12-16T21:05:52.474Z",
-      "views": 1384430
+      "timestamp": "2026-12-17T05:54:11.236Z",
+      "fetchedAt": "2026-12-17T05:54:11.236Z",
+      "views": 1583584
     },
     {
       "platform": "Youtube",
-      "topicId": "xAzYdAqn9Zk",
-      "title": "DER HERR DER RINGE: Die Jagd nach Gollum Teaser Trailer German Deutsch (2027) Andy Serkis",
-      "url": "https://www.youtube.com/watch?v=xAzYdAqn9Zk",
+      "topicId": "mTolQeOISoA",
+      "title": "Was Rockstar Lying About GTA6's Rooftops and Alleys?",
+      "url": "https://www.youtube.com/watch?v=mTolQeOISoA",
       "metrics": {
-        "views": 1000954,
-        "likes": 12278,
-        "comments": 1342
-      },
-      "category": "24",
-      "regionCode": "DE",
-      "timestamp": "2026-12-16T21:05:52.474Z",
-      "fetchedAt": "2026-12-16T21:05:52.474Z",
-      "views": 1000954
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "p9RGUiO0q1I",
-      "title": "VIDA de GODZILLA no Minecraft!",
-      "url": "https://www.youtube.com/watch?v=p9RGUiO0q1I",
-      "metrics": {
-        "views": 975437,
-        "likes": 3273,
-        "comments": 41
+        "views": 1256533,
+        "likes": 35075,
+        "comments": 2964
       },
       "category": "20",
       "regionCode": "DE",
-      "timestamp": "2026-12-16T21:05:52.474Z",
-      "fetchedAt": "2026-12-16T21:05:52.474Z",
-      "views": 975437
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "9ZzusKXElTs",
-      "title": "KING Trailer Review: What NOBODY HAS THE BALLS To Tell You!",
-      "url": "https://www.youtube.com/watch?v=9ZzusKXElTs",
-      "metrics": {
-        "views": 853690,
-        "likes": 19781,
-        "comments": 3158
-      },
-      "category": "23",
-      "regionCode": "DE",
-      "timestamp": "2026-12-16T21:05:52.474Z",
-      "fetchedAt": "2026-12-16T21:05:52.474Z",
-      "views": 853690
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "3leLQPk6Z-8",
-      "title": "Jamaican (Bam Bam)",
-      "url": "https://www.youtube.com/watch?v=3leLQPk6Z-8",
-      "metrics": {
-        "views": 822353,
-        "likes": 3394,
-        "comments": 11
-      },
-      "category": "10",
-      "regionCode": "DE",
-      "timestamp": "2026-12-16T21:05:52.474Z",
-      "fetchedAt": "2026-12-16T21:05:52.474Z",
-      "views": 822353
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "v09xsw2LVCg",
-      "title": "The Lord of the Rings: The Hunt for Gollum - Teaser Trailer - Warner Bros. UK & Ireland",
-      "url": "https://www.youtube.com/watch?v=v09xsw2LVCg",
-      "metrics": {
-        "views": 633507,
-        "likes": 10043,
-        "comments": 1356
-      },
-      "category": "1",
-      "regionCode": "DE",
-      "timestamp": "2026-12-16T21:05:52.474Z",
-      "fetchedAt": "2026-12-16T21:05:52.474Z",
-      "views": 633507
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "lDVElf4-KjA",
-      "title": "2TON x FERO - PRIME TIME",
-      "url": "https://www.youtube.com/watch?v=lDVElf4-KjA",
-      "metrics": {
-        "views": 553989,
-        "likes": 5333,
-        "comments": 158
-      },
-      "category": "10",
-      "regionCode": "DE",
-      "timestamp": "2026-12-16T21:05:52.474Z",
-      "fetchedAt": "2026-12-16T21:05:52.474Z",
-      "views": 553989
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "sWjUyGqRWT0",
-      "title": "David Guetta, Bebe Rexha - I'm Good (Blue) (Lyrics)",
-      "url": "https://www.youtube.com/watch?v=sWjUyGqRWT0",
-      "metrics": {
-        "views": 547268,
-        "likes": 5078,
-        "comments": 30
-      },
-      "category": "22",
-      "regionCode": "DE",
-      "timestamp": "2026-12-16T21:05:52.474Z",
-      "fetchedAt": "2026-12-16T21:05:52.474Z",
-      "views": 547268
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "wrRHn0TOQUg",
-      "title": "Jumanji: Open World – Spot Drums Deutsch (Kinostart: 23.12.2026)",
-      "url": "https://www.youtube.com/watch?v=wrRHn0TOQUg",
-      "metrics": {
-        "views": 539476,
-        "likes": 11,
-        "comments": 2
-      },
-      "category": "1",
-      "regionCode": "DE",
-      "timestamp": "2026-12-16T21:05:52.474Z",
-      "fetchedAt": "2026-12-16T21:05:52.474Z",
-      "views": 539476
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "qQIkdIKgnLM",
-      "title": "2Pac - Gains (Pain Is the Price) (2026)",
-      "url": "https://www.youtube.com/watch?v=qQIkdIKgnLM",
-      "metrics": {
-        "views": 506299,
-        "likes": 5557,
-        "comments": 221
-      },
-      "category": "10",
-      "regionCode": "DE",
-      "timestamp": "2026-12-16T21:05:52.474Z",
-      "fetchedAt": "2026-12-16T21:05:52.474Z",
-      "views": 506299
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "JRA889jzvmI",
-      "title": "Miyagi - Туча (Official Audio)",
-      "url": "https://www.youtube.com/watch?v=JRA889jzvmI",
-      "metrics": {
-        "views": 427594,
-        "likes": 8039,
-        "comments": 343
-      },
-      "category": "10",
-      "regionCode": "DE",
-      "timestamp": "2026-12-16T21:05:52.474Z",
-      "fetchedAt": "2026-12-16T21:05:52.474Z",
-      "views": 427594
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "IqSU--ztZDI",
-      "title": "SONIC THE HEDGEHOG 4 - Official Trailer (2027) 4K",
-      "url": "https://www.youtube.com/watch?v=IqSU--ztZDI",
-      "metrics": {
-        "views": 400167,
-        "likes": 3326,
-        "comments": 449
-      },
-      "category": "1",
-      "regionCode": "DE",
-      "timestamp": "2026-12-16T21:05:52.474Z",
-      "fetchedAt": "2026-12-16T21:05:52.474Z",
-      "views": 400167
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "FT_OqVx01xE",
-      "title": "ZYARA – Don't Say Sorry (Original Mix)",
-      "url": "https://www.youtube.com/watch?v=FT_OqVx01xE",
-      "metrics": {
-        "views": 353630,
-        "likes": 318,
-        "comments": 9
-      },
-      "category": "10",
-      "regionCode": "DE",
-      "timestamp": "2026-12-16T21:05:52.474Z",
-      "fetchedAt": "2026-12-16T21:05:52.474Z",
-      "views": 353630
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "UFmWkxiZI1I",
-      "title": "Время лечит",
-      "url": "https://www.youtube.com/watch?v=UFmWkxiZI1I",
-      "metrics": {
-        "views": 321258,
-        "likes": 959,
-        "comments": 10
-      },
-      "category": "10",
-      "regionCode": "DE",
-      "timestamp": "2026-12-16T21:05:52.474Z",
-      "fetchedAt": "2026-12-16T21:05:52.474Z",
-      "views": 321258
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "7l124gWBMbU",
-      "title": "Dreamers – Floating Beyond the Edge of Time (Official Music Film)",
-      "url": "https://www.youtube.com/watch?v=7l124gWBMbU",
-      "metrics": {
-        "views": 211011,
-        "likes": 2585,
-        "comments": 128
-      },
-      "category": "1",
-      "regionCode": "DE",
-      "timestamp": "2026-12-16T21:05:52.474Z",
-      "fetchedAt": "2026-12-16T21:05:52.474Z",
-      "views": 211011
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "dv7JKbN4Ypc",
-      "title": "😂🤣 FLUCHT vor AUSBRECHENDEM VULKAN auf dem FLOẞ! NEUSTART der ARK VILLA!",
-      "url": "https://www.youtube.com/watch?v=dv7JKbN4Ypc",
-      "metrics": {
-        "views": 202825,
-        "likes": 6080,
-        "comments": 141
-      },
-      "category": "20",
-      "regionCode": "DE",
-      "timestamp": "2026-12-16T21:05:52.474Z",
-      "fetchedAt": "2026-12-16T21:05:52.474Z",
-      "views": 202825
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "D2PJzlonUYw",
-      "title": "Squadron 42 | Official Release Date Trailer",
-      "url": "https://www.youtube.com/watch?v=D2PJzlonUYw",
-      "metrics": {
-        "views": 184954,
-        "likes": 9241,
-        "comments": 1720
-      },
-      "category": "20",
-      "regionCode": "DE",
-      "timestamp": "2026-12-16T21:05:52.474Z",
-      "fetchedAt": "2026-12-16T21:05:52.474Z",
-      "views": 184954
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "r1ZX5aK4I9Y",
-      "title": "DER HERR DER RINGE: DIE JAGD NACH GOLLUM – Teaser Trailer Deutsch German (2027)",
-      "url": "https://www.youtube.com/watch?v=r1ZX5aK4I9Y",
-      "metrics": {
-        "views": 178503,
-        "likes": 1036,
-        "comments": 224
-      },
-      "category": "1",
-      "regionCode": "DE",
-      "timestamp": "2026-12-16T21:05:52.474Z",
-      "fetchedAt": "2026-12-16T21:05:52.474Z",
-      "views": 178503
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "2VapVPJyi_U",
-      "title": "Es war ein Fehler das beste Dinosaurierspiel zu zocken… ",
-      "url": "https://www.youtube.com/watch?v=2VapVPJyi_U",
-      "metrics": {
-        "views": 172370,
-        "likes": 3877,
-        "comments": 83
-      },
-      "category": "20",
-      "regionCode": "DE",
-      "timestamp": "2026-12-16T21:05:52.474Z",
-      "fetchedAt": "2026-12-16T21:05:52.474Z",
-      "views": 172370
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "00KJXc_3jbc",
-      "title": "Rezarta Hoxhaj x Fisnik Sulaj x DJ ILJANO - O syri që del në portë (Official Music Video 4K)",
-      "url": "https://www.youtube.com/watch?v=00KJXc_3jbc",
-      "metrics": {
-        "views": 167302,
-        "likes": 2107,
-        "comments": 142
-      },
-      "category": "10",
-      "regionCode": "DE",
-      "timestamp": "2026-12-16T21:05:52.474Z",
-      "fetchedAt": "2026-12-16T21:05:52.474Z",
-      "views": 167302
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "mPjIvYO-Zbg",
-      "title": "SILENCE",
-      "url": "https://www.youtube.com/watch?v=mPjIvYO-Zbg",
-      "metrics": {
-        "views": 154649,
-        "likes": 2798,
-        "comments": 23
-      },
-      "category": "10",
-      "regionCode": "DE",
-      "timestamp": "2026-12-16T21:05:52.474Z",
-      "fetchedAt": "2026-12-16T21:05:52.474Z",
-      "views": 154649
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "3gVI_eNrl50",
-      "title": "DIE ERSTE KRISE IN DER ARK STREAMING VILLA!😱 mit Papaplatte, Trymacs, HandOfBlood & Co.🔥",
-      "url": "https://www.youtube.com/watch?v=3gVI_eNrl50",
-      "metrics": {
-        "views": 151456,
-        "likes": 2597,
-        "comments": 36
-      },
-      "category": "20",
-      "regionCode": "DE",
-      "timestamp": "2026-12-16T21:05:52.474Z",
-      "fetchedAt": "2026-12-16T21:05:52.474Z",
-      "views": 151456
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "wGFvHm9iMWo",
-      "title": "DER HERR DER RINGE: DIE JAGD NACH GOLLUM Teaser Trailer German Deutsch (2027)",
-      "url": "https://www.youtube.com/watch?v=wGFvHm9iMWo",
-      "metrics": {
-        "views": 143534,
-        "likes": 2814,
-        "comments": 483
-      },
-      "category": "24",
-      "regionCode": "DE",
-      "timestamp": "2026-12-16T21:05:52.474Z",
-      "fetchedAt": "2026-12-16T21:05:52.474Z",
-      "views": 143534
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "LF8ma2hLhFM",
-      "title": "Meine NEUE 10.000.000$ VILLA in MINECRAFT! 😱 (YouTuber Insel)",
-      "url": "https://www.youtube.com/watch?v=LF8ma2hLhFM",
-      "metrics": {
-        "views": 134662,
-        "likes": 3382,
-        "comments": 625
-      },
-      "category": "20",
-      "regionCode": "DE",
-      "timestamp": "2026-12-16T21:05:52.474Z",
-      "fetchedAt": "2026-12-16T21:05:52.474Z",
-      "views": 134662
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "pu2GT85CH4A",
-      "title": "The Launch",
-      "url": "https://www.youtube.com/watch?v=pu2GT85CH4A",
-      "metrics": {
-        "views": 123978,
-        "likes": 2545,
-        "comments": 10
-      },
-      "category": "10",
-      "regionCode": "DE",
-      "timestamp": "2026-12-16T21:05:52.474Z",
-      "fetchedAt": "2026-12-16T21:05:52.474Z",
-      "views": 123978
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "ROt1pck3VVI",
-      "title": "Ich BEFREIE MEINEN FREUND aus dem GEFÄNGNIS !! (YouTuber Insel 4)",
-      "url": "https://www.youtube.com/watch?v=ROt1pck3VVI",
-      "metrics": {
-        "views": 75136,
-        "likes": 3490,
-        "comments": 208
-      },
-      "category": "20",
-      "regionCode": "DE",
-      "timestamp": "2026-12-16T21:05:52.474Z",
-      "fetchedAt": "2026-12-16T21:05:52.474Z",
-      "views": 75136
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "QjRKFSWAdN0",
-      "title": "ICH eröffne MEINEN EIGENEN SNEAKERSTORE 😳 | Mohi Plays",
-      "url": "https://www.youtube.com/watch?v=QjRKFSWAdN0",
-      "metrics": {
-        "views": 74881,
-        "likes": 1490,
-        "comments": 161
-      },
-      "category": "22",
-      "regionCode": "DE",
-      "timestamp": "2026-12-16T21:05:52.474Z",
-      "fetchedAt": "2026-12-16T21:05:52.474Z",
-      "views": 74881
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "7DezNGEijAo",
-      "title": "Ich habe die PERFEKTE Brücke gebaut in Roblox..",
-      "url": "https://www.youtube.com/watch?v=7DezNGEijAo",
-      "metrics": {
-        "views": 74354,
-        "likes": 948,
-        "comments": 32
-      },
-      "category": "20",
-      "regionCode": "DE",
-      "timestamp": "2026-12-16T21:05:52.474Z",
-      "fetchedAt": "2026-12-16T21:05:52.474Z",
-      "views": 74354
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "L0s05_ZBK4o",
-      "title": "ich DOMINIERE den GESAMTEN SERVER (YOUTUBER INSEL 4)",
-      "url": "https://www.youtube.com/watch?v=L0s05_ZBK4o",
-      "metrics": {
-        "views": 70786,
-        "likes": 2198,
-        "comments": 220
-      },
-      "category": "20",
-      "regionCode": "DE",
-      "timestamp": "2026-12-16T21:05:52.474Z",
-      "fetchedAt": "2026-12-16T21:05:52.474Z",
-      "views": 70786
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "Lnt20cI-A7g",
-      "title": "Dieser Traitor Tester war ein Fehler.. | TTT",
-      "url": "https://www.youtube.com/watch?v=Lnt20cI-A7g",
-      "metrics": {
-        "views": 65945,
-        "likes": 3183,
-        "comments": 82
-      },
-      "category": "24",
-      "regionCode": "DE",
-      "timestamp": "2026-12-16T21:05:52.474Z",
-      "fetchedAt": "2026-12-16T21:05:52.474Z",
-      "views": 65945
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "MmmJvhrk5x0",
-      "title": "in diesem SPIEL KOSTET das HAUSTIER 12.000 ROBUX!",
-      "url": "https://www.youtube.com/watch?v=MmmJvhrk5x0",
-      "metrics": {
-        "views": 61905,
-        "likes": 894,
-        "comments": 42
-      },
-      "category": "20",
-      "regionCode": "DE",
-      "timestamp": "2026-12-16T21:05:52.474Z",
-      "fetchedAt": "2026-12-16T21:05:52.474Z",
-      "views": 61905
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "klig57VrjW8",
-      "title": "LILLY FINDET DAS GEHEIME VERSTECK",
-      "url": "https://www.youtube.com/watch?v=klig57VrjW8",
-      "metrics": {
-        "views": 53531,
-        "likes": 3729,
-        "comments": 243
-      },
-      "category": "24",
-      "regionCode": "DE",
-      "timestamp": "2026-12-16T21:05:52.474Z",
-      "fetchedAt": "2026-12-16T21:05:52.474Z",
-      "views": 53531
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "MRTH695r_G0",
-      "title": "WER SIND DIE BESSEREN UNENDLICHEN? (CONTROLLER VS KEYBOARD)",
-      "url": "https://www.youtube.com/watch?v=MRTH695r_G0",
-      "metrics": {
-        "views": 49936,
-        "likes": 1336,
-        "comments": 196
-      },
-      "category": "20",
-      "regionCode": "DE",
-      "timestamp": "2026-12-16T21:05:52.474Z",
-      "fetchedAt": "2026-12-16T21:05:52.474Z",
-      "views": 49936
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "aouBHmlrFHQ",
-      "title": "ich FANGE ALS NOOB an und KAUFE ALLES im SPIEL!",
-      "url": "https://www.youtube.com/watch?v=aouBHmlrFHQ",
-      "metrics": {
-        "views": 44081,
-        "likes": 615,
-        "comments": 35
-      },
-      "category": "20",
-      "regionCode": "DE",
-      "timestamp": "2026-12-16T21:05:52.474Z",
-      "fetchedAt": "2026-12-16T21:05:52.474Z",
-      "views": 44081
+      "timestamp": "2026-12-17T05:54:11.236Z",
+      "fetchedAt": "2026-12-17T05:54:11.236Z",
+      "views": 1256533
     },
     {
       "platform": "Youtube",
@@ -652,15 +108,527 @@
       "title": "OFFICIAL TRAILER — The Rookie Season 9 | Premieres Jan 6 on ABC and Stream on Hulu",
       "url": "https://www.youtube.com/watch?v=p4SjKIOs9-Q",
       "metrics": {
-        "views": 42915,
-        "likes": 2213,
-        "comments": 140
+        "views": 1194426,
+        "likes": 5329,
+        "comments": 311
       },
       "category": "24",
       "regionCode": "DE",
-      "timestamp": "2026-12-16T21:05:52.474Z",
-      "fetchedAt": "2026-12-16T21:05:52.474Z",
-      "views": 42915
+      "timestamp": "2026-12-17T05:54:11.236Z",
+      "fetchedAt": "2026-12-17T05:54:11.236Z",
+      "views": 1194426
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "xAzYdAqn9Zk",
+      "title": "DER HERR DER RINGE: Die Jagd nach Gollum Teaser Trailer German Deutsch (2027) Andy Serkis",
+      "url": "https://www.youtube.com/watch?v=xAzYdAqn9Zk",
+      "metrics": {
+        "views": 1055599,
+        "likes": 12476,
+        "comments": 1357
+      },
+      "category": "24",
+      "regionCode": "DE",
+      "timestamp": "2026-12-17T05:54:11.236Z",
+      "fetchedAt": "2026-12-17T05:54:11.236Z",
+      "views": 1055599
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "3leLQPk6Z-8",
+      "title": "Jamaican (Bam Bam)",
+      "url": "https://www.youtube.com/watch?v=3leLQPk6Z-8",
+      "metrics": {
+        "views": 981533,
+        "likes": 4085,
+        "comments": 13
+      },
+      "category": "10",
+      "regionCode": "DE",
+      "timestamp": "2026-12-17T05:54:11.236Z",
+      "fetchedAt": "2026-12-17T05:54:11.236Z",
+      "views": 981533
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "RLFX7CncawA",
+      "title": "JYNXZI ROAD TO 1000 ELO ft. GOTHAMCHESS",
+      "url": "https://www.youtube.com/watch?v=RLFX7CncawA",
+      "metrics": {
+        "views": 969337,
+        "likes": 19506,
+        "comments": 1596
+      },
+      "category": "24",
+      "regionCode": "DE",
+      "timestamp": "2026-12-17T05:54:11.236Z",
+      "fetchedAt": "2026-12-17T05:54:11.236Z",
+      "views": 969337
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "9ZzusKXElTs",
+      "title": "KING Trailer Review: What NOBODY HAS THE BALLS To Tell You!",
+      "url": "https://www.youtube.com/watch?v=9ZzusKXElTs",
+      "metrics": {
+        "views": 936297,
+        "likes": 20908,
+        "comments": 3284
+      },
+      "category": "23",
+      "regionCode": "DE",
+      "timestamp": "2026-12-17T05:54:11.236Z",
+      "fetchedAt": "2026-12-17T05:54:11.236Z",
+      "views": 936297
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "lDVElf4-KjA",
+      "title": "2TON x FERO - PRIME TIME",
+      "url": "https://www.youtube.com/watch?v=lDVElf4-KjA",
+      "metrics": {
+        "views": 590367,
+        "likes": 5466,
+        "comments": 162
+      },
+      "category": "10",
+      "regionCode": "DE",
+      "timestamp": "2026-12-17T05:54:11.236Z",
+      "fetchedAt": "2026-12-17T05:54:11.236Z",
+      "views": 590367
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "sWjUyGqRWT0",
+      "title": "David Guetta, Bebe Rexha - I'm Good (Blue) (Lyrics)",
+      "url": "https://www.youtube.com/watch?v=sWjUyGqRWT0",
+      "metrics": {
+        "views": 583898,
+        "likes": 5251,
+        "comments": 32
+      },
+      "category": "22",
+      "regionCode": "DE",
+      "timestamp": "2026-12-17T05:54:11.236Z",
+      "fetchedAt": "2026-12-17T05:54:11.236Z",
+      "views": 583898
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "wrRHn0TOQUg",
+      "title": "Jumanji: Open World – Spot Drums Deutsch (Kinostart: 23.12.2026)",
+      "url": "https://www.youtube.com/watch?v=wrRHn0TOQUg",
+      "metrics": {
+        "views": 543065,
+        "likes": 12,
+        "comments": 2
+      },
+      "category": "1",
+      "regionCode": "DE",
+      "timestamp": "2026-12-17T05:54:11.236Z",
+      "fetchedAt": "2026-12-17T05:54:11.236Z",
+      "views": 543065
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "qQIkdIKgnLM",
+      "title": "2Pac - Gains (Pain Is the Price) (2026)",
+      "url": "https://www.youtube.com/watch?v=qQIkdIKgnLM",
+      "metrics": {
+        "views": 523063,
+        "likes": 5676,
+        "comments": 221
+      },
+      "category": "10",
+      "regionCode": "DE",
+      "timestamp": "2026-12-17T05:54:11.236Z",
+      "fetchedAt": "2026-12-17T05:54:11.236Z",
+      "views": 523063
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "IqSU--ztZDI",
+      "title": "SONIC THE HEDGEHOG 4 - Official Trailer (2027) 4K",
+      "url": "https://www.youtube.com/watch?v=IqSU--ztZDI",
+      "metrics": {
+        "views": 506148,
+        "likes": 3334,
+        "comments": 449
+      },
+      "category": "1",
+      "regionCode": "DE",
+      "timestamp": "2026-12-17T05:54:11.236Z",
+      "fetchedAt": "2026-12-17T05:54:11.236Z",
+      "views": 506148
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "JRA889jzvmI",
+      "title": "Miyagi - Туча (Official Audio)",
+      "url": "https://www.youtube.com/watch?v=JRA889jzvmI",
+      "metrics": {
+        "views": 457348,
+        "likes": 8181,
+        "comments": 344
+      },
+      "category": "10",
+      "regionCode": "DE",
+      "timestamp": "2026-12-17T05:54:11.236Z",
+      "fetchedAt": "2026-12-17T05:54:11.236Z",
+      "views": 457348
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "FT_OqVx01xE",
+      "title": "ZYARA – Don't Say Sorry (Original Mix)",
+      "url": "https://www.youtube.com/watch?v=FT_OqVx01xE",
+      "metrics": {
+        "views": 378918,
+        "likes": 342,
+        "comments": 10
+      },
+      "category": "10",
+      "regionCode": "DE",
+      "timestamp": "2026-12-17T05:54:11.236Z",
+      "fetchedAt": "2026-12-17T05:54:11.236Z",
+      "views": 378918
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "UFmWkxiZI1I",
+      "title": "Время лечит",
+      "url": "https://www.youtube.com/watch?v=UFmWkxiZI1I",
+      "metrics": {
+        "views": 340841,
+        "likes": 1047,
+        "comments": 10
+      },
+      "category": "10",
+      "regionCode": "DE",
+      "timestamp": "2026-12-17T05:54:11.236Z",
+      "fetchedAt": "2026-12-17T05:54:11.236Z",
+      "views": 340841
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "D2PJzlonUYw",
+      "title": "Squadron 42 | Official Release Date Trailer",
+      "url": "https://www.youtube.com/watch?v=D2PJzlonUYw",
+      "metrics": {
+        "views": 324283,
+        "likes": 12171,
+        "comments": 2203
+      },
+      "category": "20",
+      "regionCode": "DE",
+      "timestamp": "2026-12-17T05:54:11.236Z",
+      "fetchedAt": "2026-12-17T05:54:11.236Z",
+      "views": 324283
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "JhgWReBhT_0",
+      "title": "BioShock: Legacy Edition - Official Trailer | Available Now",
+      "url": "https://www.youtube.com/watch?v=JhgWReBhT_0",
+      "metrics": {
+        "views": 267407,
+        "likes": 5345,
+        "comments": 705
+      },
+      "category": "20",
+      "regionCode": "DE",
+      "timestamp": "2026-12-17T05:54:11.236Z",
+      "fetchedAt": "2026-12-17T05:54:11.236Z",
+      "views": 267407
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "7l124gWBMbU",
+      "title": "Dreamers – Floating Beyond the Edge of Time (Official Music Film)",
+      "url": "https://www.youtube.com/watch?v=7l124gWBMbU",
+      "metrics": {
+        "views": 241324,
+        "likes": 2860,
+        "comments": 129
+      },
+      "category": "1",
+      "regionCode": "DE",
+      "timestamp": "2026-12-17T05:54:11.236Z",
+      "fetchedAt": "2026-12-17T05:54:11.236Z",
+      "views": 241324
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "GL4YHdCSR7E",
+      "title": "My life, My rules",
+      "url": "https://www.youtube.com/watch?v=GL4YHdCSR7E",
+      "metrics": {
+        "views": 203007,
+        "likes": 3836,
+        "comments": 14
+      },
+      "category": "10",
+      "regionCode": "DE",
+      "timestamp": "2026-12-17T05:54:11.236Z",
+      "fetchedAt": "2026-12-17T05:54:11.236Z",
+      "views": 203007
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "2VapVPJyi_U",
+      "title": "Es war ein Fehler das beste Dinosaurierspiel zu zocken… ",
+      "url": "https://www.youtube.com/watch?v=2VapVPJyi_U",
+      "metrics": {
+        "views": 196127,
+        "likes": 4097,
+        "comments": 84
+      },
+      "category": "20",
+      "regionCode": "DE",
+      "timestamp": "2026-12-17T05:54:11.236Z",
+      "fetchedAt": "2026-12-17T05:54:11.236Z",
+      "views": 196127
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "r1ZX5aK4I9Y",
+      "title": "DER HERR DER RINGE: DIE JAGD NACH GOLLUM – Teaser Trailer Deutsch German (2027)",
+      "url": "https://www.youtube.com/watch?v=r1ZX5aK4I9Y",
+      "metrics": {
+        "views": 191562,
+        "likes": 1047,
+        "comments": 224
+      },
+      "category": "1",
+      "regionCode": "DE",
+      "timestamp": "2026-12-17T05:54:11.236Z",
+      "fetchedAt": "2026-12-17T05:54:11.236Z",
+      "views": 191562
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "3gVI_eNrl50",
+      "title": "DIE ERSTE KRISE IN DER ARK STREAMING VILLA!😱 mit Papaplatte, Trymacs, HandOfBlood & Co.🔥",
+      "url": "https://www.youtube.com/watch?v=3gVI_eNrl50",
+      "metrics": {
+        "views": 190490,
+        "likes": 2916,
+        "comments": 40
+      },
+      "category": "20",
+      "regionCode": "DE",
+      "timestamp": "2026-12-17T05:54:11.236Z",
+      "fetchedAt": "2026-12-17T05:54:11.236Z",
+      "views": 190490
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "NSR3RhdNN5Q",
+      "title": "🤬🤯Der XXL BEEF geht LOS in der ARK VILLA! - So gehts NICHT WEITER | Trymacs",
+      "url": "https://www.youtube.com/watch?v=NSR3RhdNN5Q",
+      "metrics": {
+        "views": 189374,
+        "likes": 4612,
+        "comments": 93
+      },
+      "category": "20",
+      "regionCode": "DE",
+      "timestamp": "2026-12-17T05:54:11.236Z",
+      "fetchedAt": "2026-12-17T05:54:11.236Z",
+      "views": 189374
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "00KJXc_3jbc",
+      "title": "Rezarta Hoxhaj x Fisnik Sulaj x DJ ILJANO - O syri që del në portë (Official Music Video 4K)",
+      "url": "https://www.youtube.com/watch?v=00KJXc_3jbc",
+      "metrics": {
+        "views": 183115,
+        "likes": 2183,
+        "comments": 145
+      },
+      "category": "10",
+      "regionCode": "DE",
+      "timestamp": "2026-12-17T05:54:11.236Z",
+      "fetchedAt": "2026-12-17T05:54:11.236Z",
+      "views": 183115
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "mPjIvYO-Zbg",
+      "title": "SILENCE",
+      "url": "https://www.youtube.com/watch?v=mPjIvYO-Zbg",
+      "metrics": {
+        "views": 166950,
+        "likes": 2921,
+        "comments": 23
+      },
+      "category": "10",
+      "regionCode": "DE",
+      "timestamp": "2026-12-17T05:54:11.236Z",
+      "fetchedAt": "2026-12-17T05:54:11.236Z",
+      "views": 166950
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "LF8ma2hLhFM",
+      "title": "Meine NEUE 10.000.000$ VILLA in MINECRAFT! 😱 (YouTuber Insel)",
+      "url": "https://www.youtube.com/watch?v=LF8ma2hLhFM",
+      "metrics": {
+        "views": 158933,
+        "likes": 3593,
+        "comments": 645
+      },
+      "category": "20",
+      "regionCode": "DE",
+      "timestamp": "2026-12-17T05:54:11.236Z",
+      "fetchedAt": "2026-12-17T05:54:11.236Z",
+      "views": 158933
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "pu2GT85CH4A",
+      "title": "The Launch",
+      "url": "https://www.youtube.com/watch?v=pu2GT85CH4A",
+      "metrics": {
+        "views": 147713,
+        "likes": 3022,
+        "comments": 10
+      },
+      "category": "10",
+      "regionCode": "DE",
+      "timestamp": "2026-12-17T05:54:11.236Z",
+      "fetchedAt": "2026-12-17T05:54:11.236Z",
+      "views": 147713
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "wGFvHm9iMWo",
+      "title": "DER HERR DER RINGE: DIE JAGD NACH GOLLUM Teaser Trailer German Deutsch (2027)",
+      "url": "https://www.youtube.com/watch?v=wGFvHm9iMWo",
+      "metrics": {
+        "views": 146028,
+        "likes": 2845,
+        "comments": 487
+      },
+      "category": "24",
+      "regionCode": "DE",
+      "timestamp": "2026-12-17T05:54:11.236Z",
+      "fetchedAt": "2026-12-17T05:54:11.236Z",
+      "views": 146028
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "Lnt20cI-A7g",
+      "title": "Dieser Traitor Tester war ein Fehler.. | TTT",
+      "url": "https://www.youtube.com/watch?v=Lnt20cI-A7g",
+      "metrics": {
+        "views": 121695,
+        "likes": 4406,
+        "comments": 99
+      },
+      "category": "24",
+      "regionCode": "DE",
+      "timestamp": "2026-12-17T05:54:11.236Z",
+      "fetchedAt": "2026-12-17T05:54:11.236Z",
+      "views": 121695
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "QjRKFSWAdN0",
+      "title": "ICH eröffne MEINEN EIGENEN SNEAKERSTORE 😳 | Mohi Plays",
+      "url": "https://www.youtube.com/watch?v=QjRKFSWAdN0",
+      "metrics": {
+        "views": 96678,
+        "likes": 1650,
+        "comments": 175
+      },
+      "category": "22",
+      "regionCode": "DE",
+      "timestamp": "2026-12-17T05:54:11.236Z",
+      "fetchedAt": "2026-12-17T05:54:11.236Z",
+      "views": 96678
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "ROt1pck3VVI",
+      "title": "Ich BEFREIE MEINEN FREUND aus dem GEFÄNGNIS !! (YouTuber Insel 4)",
+      "url": "https://www.youtube.com/watch?v=ROt1pck3VVI",
+      "metrics": {
+        "views": 92894,
+        "likes": 3751,
+        "comments": 218
+      },
+      "category": "20",
+      "regionCode": "DE",
+      "timestamp": "2026-12-17T05:54:11.236Z",
+      "fetchedAt": "2026-12-17T05:54:11.236Z",
+      "views": 92894
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "7DezNGEijAo",
+      "title": "Ich habe die PERFEKTE Brücke gebaut in Roblox..",
+      "url": "https://www.youtube.com/watch?v=7DezNGEijAo",
+      "metrics": {
+        "views": 84321,
+        "likes": 1006,
+        "comments": 33
+      },
+      "category": "20",
+      "regionCode": "DE",
+      "timestamp": "2026-12-17T05:54:11.236Z",
+      "fetchedAt": "2026-12-17T05:54:11.236Z",
+      "views": 84321
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "klig57VrjW8",
+      "title": "LILLY FINDET DAS GEHEIME VERSTECK",
+      "url": "https://www.youtube.com/watch?v=klig57VrjW8",
+      "metrics": {
+        "views": 83210,
+        "likes": 4250,
+        "comments": 260
+      },
+      "category": "24",
+      "regionCode": "DE",
+      "timestamp": "2026-12-17T05:54:11.236Z",
+      "fetchedAt": "2026-12-17T05:54:11.236Z",
+      "views": 83210
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "L0s05_ZBK4o",
+      "title": "ich DOMINIERE den GESAMTEN SERVER (YOUTUBER INSEL 4)",
+      "url": "https://www.youtube.com/watch?v=L0s05_ZBK4o",
+      "metrics": {
+        "views": 79292,
+        "likes": 2277,
+        "comments": 225
+      },
+      "category": "20",
+      "regionCode": "DE",
+      "timestamp": "2026-12-17T05:54:11.236Z",
+      "fetchedAt": "2026-12-17T05:54:11.236Z",
+      "views": 79292
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "MmmJvhrk5x0",
+      "title": "in diesem SPIEL KOSTET das HAUSTIER 12.000 ROBUX!",
+      "url": "https://www.youtube.com/watch?v=MmmJvhrk5x0",
+      "metrics": {
+        "views": 78380,
+        "likes": 1017,
+        "comments": 43
+      },
+      "category": "20",
+      "regionCode": "DE",
+      "timestamp": "2026-12-17T05:54:11.236Z",
+      "fetchedAt": "2026-12-17T05:54:11.236Z",
+      "views": 78380
     },
     {
       "platform": "Youtube",
@@ -668,63 +636,15 @@
       "title": "Der Herr der Ringe: Die Jagd nach Gollum - Meine Gedanken zum Trailer",
       "url": "https://www.youtube.com/watch?v=KtqVEenLS1o",
       "metrics": {
-        "views": 39182,
-        "likes": 1428,
-        "comments": 206
+        "views": 77869,
+        "likes": 1995,
+        "comments": 252
       },
       "category": "1",
       "regionCode": "DE",
-      "timestamp": "2026-12-16T21:05:52.474Z",
-      "fetchedAt": "2026-12-16T21:05:52.474Z",
-      "views": 39182
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "sxSWcYDOgaY",
-      "title": "VYRMA – Vargnótt | When the Wolves Call 🐺 Viking Music (LIVE)",
-      "url": "https://www.youtube.com/watch?v=sxSWcYDOgaY",
-      "metrics": {
-        "views": 32478,
-        "likes": 1258,
-        "comments": 103
-      },
-      "category": "10",
-      "regionCode": "DE",
-      "timestamp": "2026-12-16T21:05:52.474Z",
-      "fetchedAt": "2026-12-16T21:05:52.474Z",
-      "views": 32478
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "PmmpFP7dJo4",
-      "title": "Kontra K - Wölfe (Klassik Version) (Visualizer Video)",
-      "url": "https://www.youtube.com/watch?v=PmmpFP7dJo4",
-      "metrics": {
-        "views": 23110,
-        "likes": 1664,
-        "comments": 101
-      },
-      "category": "10",
-      "regionCode": "DE",
-      "timestamp": "2026-12-16T21:05:52.474Z",
-      "fetchedAt": "2026-12-16T21:05:52.474Z",
-      "views": 23110
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "hC6iUBN0V_E",
-      "title": "Tomb Raider: Legacy of Atlantis Trailer React!",
-      "url": "https://www.youtube.com/watch?v=hC6iUBN0V_E",
-      "metrics": {
-        "views": 16932,
-        "likes": 373,
-        "comments": 42
-      },
-      "category": "24",
-      "regionCode": "DE",
-      "timestamp": "2026-12-16T21:05:52.474Z",
-      "fetchedAt": "2026-12-16T21:05:52.474Z",
-      "views": 16932
+      "timestamp": "2026-12-17T05:54:11.236Z",
+      "fetchedAt": "2026-12-17T05:54:11.236Z",
+      "views": 77869
     },
     {
       "platform": "Youtube",
@@ -732,15 +652,79 @@
       "title": "GRAND THEFT AUTO VI #28 🌴 Vollpsychose // Ein neues Opfer",
       "url": "https://www.youtube.com/watch?v=nQ5IKGq2PMc",
       "metrics": {
-        "views": 16660,
-        "likes": 1493,
-        "comments": 159
+        "views": 64703,
+        "likes": 2317,
+        "comments": 285
       },
       "category": "20",
       "regionCode": "DE",
-      "timestamp": "2026-12-16T21:05:52.474Z",
-      "fetchedAt": "2026-12-16T21:05:52.474Z",
-      "views": 16660
+      "timestamp": "2026-12-17T05:54:11.236Z",
+      "fetchedAt": "2026-12-17T05:54:11.236Z",
+      "views": 64703
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "sxSWcYDOgaY",
+      "title": "VYRMA – Vargnótt | When the Wolves Call 🐺 Viking Music (LIVE)",
+      "url": "https://www.youtube.com/watch?v=sxSWcYDOgaY",
+      "metrics": {
+        "views": 60356,
+        "likes": 1805,
+        "comments": 129
+      },
+      "category": "10",
+      "regionCode": "DE",
+      "timestamp": "2026-12-17T05:54:11.236Z",
+      "fetchedAt": "2026-12-17T05:54:11.236Z",
+      "views": 60356
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "aouBHmlrFHQ",
+      "title": "ich FANGE ALS NOOB an und KAUFE ALLES im SPIEL!",
+      "url": "https://www.youtube.com/watch?v=aouBHmlrFHQ",
+      "metrics": {
+        "views": 55372,
+        "likes": 697,
+        "comments": 35
+      },
+      "category": "20",
+      "regionCode": "DE",
+      "timestamp": "2026-12-17T05:54:11.236Z",
+      "fetchedAt": "2026-12-17T05:54:11.236Z",
+      "views": 55372
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "MVTXZocokuI",
+      "title": "♫ In der Weihnachtsbäckerei, gibt's so manches Rumgeschrei ♫ | Last Bake",
+      "url": "https://www.youtube.com/watch?v=MVTXZocokuI",
+      "metrics": {
+        "views": 46917,
+        "likes": 1193,
+        "comments": 98
+      },
+      "category": "20",
+      "regionCode": "DE",
+      "timestamp": "2026-12-17T05:54:11.236Z",
+      "fetchedAt": "2026-12-17T05:54:11.236Z",
+      "views": 46917
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "PmmpFP7dJo4",
+      "title": "Kontra K - Wölfe (Klassik Version) (Visualizer Video)",
+      "url": "https://www.youtube.com/watch?v=PmmpFP7dJo4",
+      "metrics": {
+        "views": 39530,
+        "likes": 2073,
+        "comments": 115
+      },
+      "category": "10",
+      "regionCode": "DE",
+      "timestamp": "2026-12-17T05:54:11.236Z",
+      "fetchedAt": "2026-12-17T05:54:11.236Z",
+      "views": 39530
     },
     {
       "platform": "Youtube",
@@ -748,31 +732,47 @@
       "title": "Shaliani - Dija vleren Mergimtarit (Official Video)",
       "url": "https://www.youtube.com/watch?v=GHkFZWmD4aU",
       "metrics": {
-        "views": 11079,
-        "likes": 517,
-        "comments": 21
+        "views": 32005,
+        "likes": 682,
+        "comments": 33
       },
       "category": "24",
       "regionCode": "DE",
-      "timestamp": "2026-12-16T21:05:52.474Z",
-      "fetchedAt": "2026-12-16T21:05:52.474Z",
-      "views": 11079
+      "timestamp": "2026-12-17T05:54:11.236Z",
+      "fetchedAt": "2026-12-17T05:54:11.236Z",
+      "views": 32005
     },
     {
       "platform": "Youtube",
-      "topicId": "iod60piX2yc",
-      "title": "Hoffnung",
-      "url": "https://www.youtube.com/watch?v=iod60piX2yc",
+      "topicId": "hC6iUBN0V_E",
+      "title": "Tomb Raider: Legacy of Atlantis Trailer React!",
+      "url": "https://www.youtube.com/watch?v=hC6iUBN0V_E",
       "metrics": {
-        "views": 7379,
-        "likes": 165,
-        "comments": 0
+        "views": 20711,
+        "likes": 439,
+        "comments": 44
       },
-      "category": "10",
+      "category": "24",
       "regionCode": "DE",
-      "timestamp": "2026-12-16T21:05:52.474Z",
-      "fetchedAt": "2026-12-16T21:05:52.474Z",
-      "views": 7379
+      "timestamp": "2026-12-17T05:54:11.236Z",
+      "fetchedAt": "2026-12-17T05:54:11.236Z",
+      "views": 20711
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "8upaEiKWf84",
+      "title": "Der andere ist auch wieder da | Offizieller Trailer (4K)",
+      "url": "https://www.youtube.com/watch?v=8upaEiKWf84",
+      "metrics": {
+        "views": 15281,
+        "likes": 385,
+        "comments": 36
+      },
+      "category": "24",
+      "regionCode": "DE",
+      "timestamp": "2026-12-17T05:54:11.236Z",
+      "fetchedAt": "2026-12-17T05:54:11.236Z",
+      "views": 15281
     },
     {
       "platform": "Youtube",
@@ -780,22 +780,38 @@
       "title": "Temu-Leon auf Spencer-Jagd? | Resident Evil – Echoes of Spencer DLC | Trailer-Analyse",
       "url": "https://www.youtube.com/watch?v=Y1mTQSknOPU",
       "metrics": {
-        "views": 5844,
-        "likes": 302,
-        "comments": 98
+        "views": 12434,
+        "likes": 429,
+        "comments": 124
       },
       "category": "20",
       "regionCode": "DE",
-      "timestamp": "2026-12-16T21:05:52.474Z",
-      "fetchedAt": "2026-12-16T21:05:52.474Z",
-      "views": 5844
+      "timestamp": "2026-12-17T05:54:11.236Z",
+      "fetchedAt": "2026-12-17T05:54:11.236Z",
+      "views": 12434
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "iod60piX2yc",
+      "title": "Hoffnung",
+      "url": "https://www.youtube.com/watch?v=iod60piX2yc",
+      "metrics": {
+        "views": 8642,
+        "likes": 182,
+        "comments": 0
+      },
+      "category": "10",
+      "regionCode": "DE",
+      "timestamp": "2026-12-17T05:54:11.236Z",
+      "fetchedAt": "2026-12-17T05:54:11.236Z",
+      "views": 8642
     }
   ],
   "meta": {
     "region": "DE",
-    "generatedAt": "2026-12-16T21:05:52.994Z",
-    "fetchedAt": "2026-12-16T21:05:52.474Z",
-    "videoCount": 49,
+    "generatedAt": "2026-12-17T05:54:11.763Z",
+    "fetchedAt": "2026-12-17T05:54:11.236Z",
+    "videoCount": 50,
     "cached": false,
     "source": "render-backend"
   }
