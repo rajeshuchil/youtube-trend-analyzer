@@ -4,39 +4,23 @@
   "refreshed": true,
   "page": 1,
   "limit": 50,
-  "count": 50,
+  "count": 49,
   "data": [
-    {
-      "platform": "Youtube",
-      "topicId": "ICA0FzFn1eE",
-      "title": "KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth Anand | In cinemas 24.12.26",
-      "url": "https://www.youtube.com/watch?v=ICA0FzFn1eE",
-      "metrics": {
-        "views": 98160960,
-        "likes": 762061,
-        "comments": 86712
-      },
-      "category": "24",
-      "regionCode": "FR",
-      "timestamp": "2026-12-18T05:25:38.960Z",
-      "fetchedAt": "2026-12-18T05:25:38.961Z",
-      "views": 98160960
-    },
     {
       "platform": "Youtube",
       "topicId": "xzusELQ8lJU",
       "title": "The Lord of the Rings: The Hunt for Gollum | Official Teaser Trailer",
       "url": "https://www.youtube.com/watch?v=xzusELQ8lJU",
       "metrics": {
-        "views": 16793949,
-        "likes": 337981,
-        "comments": 23245
+        "views": 16967005,
+        "likes": 339530,
+        "comments": 23312
       },
       "category": "1",
       "regionCode": "FR",
-      "timestamp": "2026-12-18T05:25:38.960Z",
-      "fetchedAt": "2026-12-18T05:25:38.961Z",
-      "views": 16793949
+      "timestamp": "2026-12-18T12:47:54.293Z",
+      "fetchedAt": "2026-12-18T12:47:54.293Z",
+      "views": 16967005
     },
     {
       "platform": "Youtube",
@@ -44,15 +28,15 @@
       "title": "Stray Kids \"Irreplaceable\" M/V",
       "url": "https://www.youtube.com/watch?v=yiCVIT5q3Uw",
       "metrics": {
-        "views": 9905445,
-        "likes": 341974,
-        "comments": 18069
+        "views": 12641835,
+        "likes": 356950,
+        "comments": 18552
       },
       "category": "10",
       "regionCode": "FR",
-      "timestamp": "2026-12-18T05:25:38.960Z",
-      "fetchedAt": "2026-12-18T05:25:38.961Z",
-      "views": 9905445
+      "timestamp": "2026-12-18T12:47:54.293Z",
+      "fetchedAt": "2026-12-18T12:47:54.293Z",
+      "views": 12641835
     },
     {
       "platform": "Youtube",
@@ -60,15 +44,31 @@
       "title": "Athimanoharam - Official Trailer | Mohanlal | Tharun Moorthy | Ashiq Usman | Jakes Bejoy",
       "url": "https://www.youtube.com/watch?v=OE0tIlx6smE",
       "metrics": {
-        "views": 3909770,
-        "likes": 74288,
-        "comments": 4181
+        "views": 4702055,
+        "likes": 80535,
+        "comments": 4349
       },
       "category": "10",
       "regionCode": "FR",
-      "timestamp": "2026-12-18T05:25:38.960Z",
-      "fetchedAt": "2026-12-18T05:25:38.961Z",
-      "views": 3909770
+      "timestamp": "2026-12-18T12:47:54.293Z",
+      "fetchedAt": "2026-12-18T12:47:54.293Z",
+      "views": 4702055
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "Olfqn9XLvdI",
+      "title": "Golmaal 5 | Official Trailer | Releasing at PVR INOX on Jan 8, 2027.",
+      "url": "https://www.youtube.com/watch?v=Olfqn9XLvdI",
+      "metrics": {
+        "views": 3989766,
+        "likes": 118204,
+        "comments": 8925
+      },
+      "category": "24",
+      "regionCode": "FR",
+      "timestamp": "2026-12-18T12:47:54.292Z",
+      "fetchedAt": "2026-12-18T12:47:54.293Z",
+      "views": 3989766
     },
     {
       "platform": "Youtube",
@@ -76,143 +76,15 @@
       "title": "OFFICIAL TRAILER — The Rookie Season 9 | Premieres Jan 6 on ABC and Stream on Hulu",
       "url": "https://www.youtube.com/watch?v=p4SjKIOs9-Q",
       "metrics": {
-        "views": 3090326,
-        "likes": 9585,
-        "comments": 465
+        "views": 3488865,
+        "likes": 10049,
+        "comments": 478
       },
       "category": "24",
       "regionCode": "FR",
-      "timestamp": "2026-12-18T05:25:38.960Z",
-      "fetchedAt": "2026-12-18T05:25:38.961Z",
-      "views": 3090326
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "elf-RA_WuOM",
-      "title": "Irandu Vaanam - Official Trailer | Vishnu Vishal | Mamitha Baiju | Ramkumar | Dhibu Ninan Thomas",
-      "url": "https://www.youtube.com/watch?v=elf-RA_WuOM",
-      "metrics": {
-        "views": 1678488,
-        "likes": 33119,
-        "comments": 1400
-      },
-      "category": "24",
-      "regionCode": "FR",
-      "timestamp": "2026-12-18T05:25:38.960Z",
-      "fetchedAt": "2026-12-18T05:25:38.961Z",
-      "views": 1678488
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "lHX80nGT4EM",
-      "title": "CRUSH & EDIS - illüzyon | Official Music Video",
-      "url": "https://www.youtube.com/watch?v=lHX80nGT4EM",
-      "metrics": {
-        "views": 949365,
-        "likes": 145994,
-        "comments": 54663
-      },
-      "category": "10",
-      "regionCode": "FR",
-      "timestamp": "2026-12-18T05:25:38.960Z",
-      "fetchedAt": "2026-12-18T05:25:38.961Z",
-      "views": 949365
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "1E5Mo9rUfWI",
-      "title": "GIGA MEGA BEST OF DES 20 ANS DE WANKIL (Partie 3)",
-      "url": "https://www.youtube.com/watch?v=1E5Mo9rUfWI",
-      "metrics": {
-        "views": 576151,
-        "likes": 13476,
-        "comments": 351
-      },
-      "category": "20",
-      "regionCode": "FR",
-      "timestamp": "2026-12-18T05:25:38.960Z",
-      "fetchedAt": "2026-12-18T05:25:38.961Z",
-      "views": 576151
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "BebPcLANCgg",
-      "title": "PLAY HOUSE | Official Trailer",
-      "url": "https://www.youtube.com/watch?v=BebPcLANCgg",
-      "metrics": {
-        "views": 493602,
-        "likes": 0,
-        "comments": 684
-      },
-      "category": "1",
-      "regionCode": "FR",
-      "timestamp": "2026-12-18T05:25:38.960Z",
-      "fetchedAt": "2026-12-18T05:25:38.961Z",
-      "views": 493602
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "9_00Hs38C5c",
-      "title": "DON XHONI - HARAM",
-      "url": "https://www.youtube.com/watch?v=9_00Hs38C5c",
-      "metrics": {
-        "views": 428347,
-        "likes": 18391,
-        "comments": 386
-      },
-      "category": "24",
-      "regionCode": "FR",
-      "timestamp": "2026-12-18T05:25:38.960Z",
-      "fetchedAt": "2026-12-18T05:25:38.961Z",
-      "views": 428347
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "D2PJzlonUYw",
-      "title": "Squadron 42 | Official Release Date Trailer",
-      "url": "https://www.youtube.com/watch?v=D2PJzlonUYw",
-      "metrics": {
-        "views": 411797,
-        "likes": 14256,
-        "comments": 2478
-      },
-      "category": "20",
-      "regionCode": "FR",
-      "timestamp": "2026-12-18T05:25:38.960Z",
-      "fetchedAt": "2026-12-18T05:25:38.961Z",
-      "views": 411797
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "onRUVh8kC1g",
-      "title": "OrelSan - Yoroï (Feat. Thomas Bangalter) [CLIP OFFICIEL]",
-      "url": "https://www.youtube.com/watch?v=onRUVh8kC1g",
-      "metrics": {
-        "views": 346986,
-        "likes": 10465,
-        "comments": 539
-      },
-      "category": "10",
-      "regionCode": "FR",
-      "timestamp": "2026-12-18T05:25:38.960Z",
-      "fetchedAt": "2026-12-18T05:25:38.961Z",
-      "views": 346986
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "pQ9MtH26dx8",
-      "title": "J'ouvre TOUS les CADEAUX de Noël sur Fortnite ! (Fête hivernale 2026)",
-      "url": "https://www.youtube.com/watch?v=pQ9MtH26dx8",
-      "metrics": {
-        "views": 275655,
-        "likes": 6647,
-        "comments": 379
-      },
-      "category": "20",
-      "regionCode": "FR",
-      "timestamp": "2026-12-18T05:25:38.960Z",
-      "fetchedAt": "2026-12-18T05:25:38.961Z",
-      "views": 275655
+      "timestamp": "2026-12-18T12:47:54.293Z",
+      "fetchedAt": "2026-12-18T12:47:54.293Z",
+      "views": 3488865
     },
     {
       "platform": "Youtube",
@@ -220,15 +92,111 @@
       "title": "( SPOILER! ) Avengers Doomsday Post credit scene ",
       "url": "https://www.youtube.com/watch?v=jc7y6GUkT9k",
       "metrics": {
-        "views": 242521,
-        "likes": 2907,
-        "comments": 426
+        "views": 672701,
+        "likes": 6020,
+        "comments": 811
       },
       "category": "24",
       "regionCode": "FR",
-      "timestamp": "2026-12-18T05:25:38.960Z",
-      "fetchedAt": "2026-12-18T05:25:38.961Z",
-      "views": 242521
+      "timestamp": "2026-12-18T12:47:54.292Z",
+      "fetchedAt": "2026-12-18T12:47:54.293Z",
+      "views": 672701
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "BebPcLANCgg",
+      "title": "PLAY HOUSE | Official Trailer",
+      "url": "https://www.youtube.com/watch?v=BebPcLANCgg",
+      "metrics": {
+        "views": 612398,
+        "likes": 0,
+        "comments": 770
+      },
+      "category": "1",
+      "regionCode": "FR",
+      "timestamp": "2026-12-18T12:47:54.293Z",
+      "fetchedAt": "2026-12-18T12:47:54.293Z",
+      "views": 612398
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "1E5Mo9rUfWI",
+      "title": "GIGA MEGA BEST OF DES 20 ANS DE WANKIL (Partie 3)",
+      "url": "https://www.youtube.com/watch?v=1E5Mo9rUfWI",
+      "metrics": {
+        "views": 607182,
+        "likes": 13977,
+        "comments": 361
+      },
+      "category": "20",
+      "regionCode": "FR",
+      "timestamp": "2026-12-18T12:47:54.292Z",
+      "fetchedAt": "2026-12-18T12:47:54.293Z",
+      "views": 607182
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "9_00Hs38C5c",
+      "title": "DON XHONI - HARAM",
+      "url": "https://www.youtube.com/watch?v=9_00Hs38C5c",
+      "metrics": {
+        "views": 604525,
+        "likes": 20334,
+        "comments": 436
+      },
+      "category": "24",
+      "regionCode": "FR",
+      "timestamp": "2026-12-18T12:47:54.293Z",
+      "fetchedAt": "2026-12-18T12:47:54.293Z",
+      "views": 604525
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "lKMfTQupkoQ",
+      "title": "Je reste enfermé tant que je n'ai pas platine GTA VI",
+      "url": "https://www.youtube.com/watch?v=lKMfTQupkoQ",
+      "metrics": {
+        "views": 505507,
+        "likes": 4837,
+        "comments": 23
+      },
+      "category": "24",
+      "regionCode": "FR",
+      "timestamp": "2026-12-18T12:47:54.292Z",
+      "fetchedAt": "2026-12-18T12:47:54.293Z",
+      "views": 505507
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "D2PJzlonUYw",
+      "title": "Squadron 42 | Official Release Date Trailer",
+      "url": "https://www.youtube.com/watch?v=D2PJzlonUYw",
+      "metrics": {
+        "views": 417904,
+        "likes": 14409,
+        "comments": 2554
+      },
+      "category": "20",
+      "regionCode": "FR",
+      "timestamp": "2026-12-18T12:47:54.292Z",
+      "fetchedAt": "2026-12-18T12:47:54.293Z",
+      "views": 417904
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "pQ9MtH26dx8",
+      "title": "J'ouvre TOUS les CADEAUX de Noël sur Fortnite ! (Fête hivernale 2026)",
+      "url": "https://www.youtube.com/watch?v=pQ9MtH26dx8",
+      "metrics": {
+        "views": 350034,
+        "likes": 7976,
+        "comments": 425
+      },
+      "category": "20",
+      "regionCode": "FR",
+      "timestamp": "2026-12-18T12:47:54.292Z",
+      "fetchedAt": "2026-12-18T12:47:54.293Z",
+      "views": 350034
     },
     {
       "platform": "Youtube",
@@ -236,63 +204,15 @@
       "title": "BRAQUAGE DU GANG LE PLUS PUISSANT DE GTA 6",
       "url": "https://www.youtube.com/watch?v=rrHHgSifAHk",
       "metrics": {
-        "views": 237891,
-        "likes": 3343,
-        "comments": 145
+        "views": 268205,
+        "likes": 3722,
+        "comments": 143
       },
       "category": "20",
       "regionCode": "FR",
-      "timestamp": "2026-12-18T05:25:38.960Z",
-      "fetchedAt": "2026-12-18T05:25:38.961Z",
-      "views": 237891
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "dCmDsZLr8lY",
-      "title": "YOUPPI X YOUPPI - BACK",
-      "url": "https://www.youtube.com/watch?v=dCmDsZLr8lY",
-      "metrics": {
-        "views": 225648,
-        "likes": 30284,
-        "comments": 3846
-      },
-      "category": "10",
-      "regionCode": "FR",
-      "timestamp": "2026-12-18T05:25:38.960Z",
-      "fetchedAt": "2026-12-18T05:25:38.961Z",
-      "views": 225648
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "6MqI8v4zn54",
-      "title": "Le Seigneur des Anneaux : La Traque de Gollum | Teaser Officiel (VOST) | Andy Serkis, Ian McKellen",
-      "url": "https://www.youtube.com/watch?v=6MqI8v4zn54",
-      "metrics": {
-        "views": 183627,
-        "likes": 1561,
-        "comments": 187
-      },
-      "category": "1",
-      "regionCode": "FR",
-      "timestamp": "2026-12-18T05:25:38.960Z",
-      "fetchedAt": "2026-12-18T05:25:38.961Z",
-      "views": 183627
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "zidrCBHZPwQ",
-      "title": "J'ai ENCORE ajouté les CATASTROPHES NATURELLES les plus RÉALISTE de Minecraft.",
-      "url": "https://www.youtube.com/watch?v=zidrCBHZPwQ",
-      "metrics": {
-        "views": 139617,
-        "likes": 6689,
-        "comments": 309
-      },
-      "category": "20",
-      "regionCode": "FR",
-      "timestamp": "2026-12-18T05:25:38.960Z",
-      "fetchedAt": "2026-12-18T05:25:38.961Z",
-      "views": 139617
+      "timestamp": "2026-12-18T12:47:54.292Z",
+      "fetchedAt": "2026-12-18T12:47:54.293Z",
+      "views": 268205
     },
     {
       "platform": "Youtube",
@@ -300,15 +220,15 @@
       "title": "GLK - MURDER #213 Ft. SOFIANE, VEN1, TK, RK",
       "url": "https://www.youtube.com/watch?v=fjJhADM3y18",
       "metrics": {
-        "views": 136030,
-        "likes": 7127,
-        "comments": 846
+        "views": 193015,
+        "likes": 9249,
+        "comments": 941
       },
       "category": "10",
       "regionCode": "FR",
-      "timestamp": "2026-12-18T05:25:38.960Z",
-      "fetchedAt": "2026-12-18T05:25:38.960Z",
-      "views": 136030
+      "timestamp": "2026-12-18T12:47:54.292Z",
+      "fetchedAt": "2026-12-18T12:47:54.293Z",
+      "views": 193015
     },
     {
       "platform": "Youtube",
@@ -316,15 +236,15 @@
       "title": "LES TERMES #21 BILAN JV 2026 avec Conkerax et Benzaie",
       "url": "https://www.youtube.com/watch?v=yrD6Q5IH6P0",
       "metrics": {
-        "views": 135132,
-        "likes": 2460,
-        "comments": 298
+        "views": 182984,
+        "likes": 3279,
+        "comments": 449
       },
       "category": "20",
       "regionCode": "FR",
-      "timestamp": "2026-12-18T05:25:38.960Z",
-      "fetchedAt": "2026-12-18T05:25:38.961Z",
-      "views": 135132
+      "timestamp": "2026-12-18T12:47:54.292Z",
+      "fetchedAt": "2026-12-18T12:47:54.293Z",
+      "views": 182984
     },
     {
       "platform": "Youtube",
@@ -332,15 +252,31 @@
       "title": "EMP1RE – FARD SOUM (Official Visualiser)",
       "url": "https://www.youtube.com/watch?v=BNRT0b-xpzs",
       "metrics": {
-        "views": 128682,
-        "likes": 7201,
-        "comments": 287
+        "views": 167061,
+        "likes": 8850,
+        "comments": 348
       },
       "category": "10",
       "regionCode": "FR",
-      "timestamp": "2026-12-18T05:25:38.960Z",
-      "fetchedAt": "2026-12-18T05:25:38.961Z",
-      "views": 128682
+      "timestamp": "2026-12-18T12:47:54.293Z",
+      "fetchedAt": "2026-12-18T12:47:54.293Z",
+      "views": 167061
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "zidrCBHZPwQ",
+      "title": "J'ai ENCORE ajouté les CATASTROPHES NATURELLES les plus RÉALISTE de Minecraft.",
+      "url": "https://www.youtube.com/watch?v=zidrCBHZPwQ",
+      "metrics": {
+        "views": 161202,
+        "likes": 7611,
+        "comments": 345
+      },
+      "category": "20",
+      "regionCode": "FR",
+      "timestamp": "2026-12-18T12:47:54.292Z",
+      "fetchedAt": "2026-12-18T12:47:54.293Z",
+      "views": 161202
     },
     {
       "platform": "Youtube",
@@ -348,15 +284,31 @@
       "title": "On m'a dit ne ne pas aller là bas... Donc j'y suis allé... - Episode 5 | EarthNG S4",
       "url": "https://www.youtube.com/watch?v=OjtsEjGnVrE",
       "metrics": {
-        "views": 117849,
-        "likes": 5735,
-        "comments": 240
+        "views": 160763,
+        "likes": 7805,
+        "comments": 291
       },
       "category": "20",
       "regionCode": "FR",
-      "timestamp": "2026-12-18T05:25:38.960Z",
-      "fetchedAt": "2026-12-18T05:25:38.961Z",
-      "views": 117849
+      "timestamp": "2026-12-18T12:47:54.292Z",
+      "fetchedAt": "2026-12-18T12:47:54.293Z",
+      "views": 160763
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "1vq8MpMoGoo",
+      "title": "Vindictus: Defying Fate - Open Beta Test Trailer | PS5 Games",
+      "url": "https://www.youtube.com/watch?v=1vq8MpMoGoo",
+      "metrics": {
+        "views": 154628,
+        "likes": 3136,
+        "comments": 308
+      },
+      "category": "20",
+      "regionCode": "FR",
+      "timestamp": "2026-12-18T12:47:54.293Z",
+      "fetchedAt": "2026-12-18T12:47:54.293Z",
+      "views": 154628
     },
     {
       "platform": "Youtube",
@@ -364,31 +316,15 @@
       "title": "ROBLOX MAIS CHAQUE SECONDE JE RÉTRÉCIS !! (Incroyable)",
       "url": "https://www.youtube.com/watch?v=BZ8X4Ea8dKg",
       "metrics": {
-        "views": 107469,
-        "likes": 1613,
-        "comments": 99
+        "views": 132655,
+        "likes": 1926,
+        "comments": 111
       },
       "category": "20",
       "regionCode": "FR",
-      "timestamp": "2026-12-18T05:25:38.960Z",
-      "fetchedAt": "2026-12-18T05:25:38.961Z",
-      "views": 107469
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "K1I1E3zBFGM",
-      "title": "Don't Let the Sun Go Down on Me (Live) (Remastered)",
-      "url": "https://www.youtube.com/watch?v=K1I1E3zBFGM",
-      "metrics": {
-        "views": 105123,
-        "likes": 1107,
-        "comments": 6
-      },
-      "category": "10",
-      "regionCode": "FR",
-      "timestamp": "2026-12-18T05:25:38.960Z",
-      "fetchedAt": "2026-12-18T05:25:38.961Z",
-      "views": 105123
+      "timestamp": "2026-12-18T12:47:54.292Z",
+      "fetchedAt": "2026-12-18T12:47:54.293Z",
+      "views": 132655
     },
     {
       "platform": "Youtube",
@@ -396,223 +332,15 @@
       "title": "100H POUR PASSER MASTER ! (ft. Kameto)",
       "url": "https://www.youtube.com/watch?v=SeRJAwiyu9c",
       "metrics": {
-        "views": 94348,
-        "likes": 1273,
-        "comments": 28
+        "views": 126347,
+        "likes": 1794,
+        "comments": 49
       },
       "category": "24",
       "regionCode": "FR",
-      "timestamp": "2026-12-18T05:25:38.960Z",
-      "fetchedAt": "2026-12-18T05:25:38.961Z",
-      "views": 94348
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "iByVeQhBmYk",
-      "title": "SKIN BIZZARE vs CHASSEURS sur Minecraft !",
-      "url": "https://www.youtube.com/watch?v=iByVeQhBmYk",
-      "metrics": {
-        "views": 80442,
-        "likes": 1040,
-        "comments": 71
-      },
-      "category": "20",
-      "regionCode": "FR",
-      "timestamp": "2026-12-18T05:25:38.960Z",
-      "fetchedAt": "2026-12-18T05:25:38.961Z",
-      "views": 80442
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "pUvAbFzTUg0",
-      "title": "Guy2Bezbar - TODAY (ft. Mauvais djo) (Clip Officiel)",
-      "url": "https://www.youtube.com/watch?v=pUvAbFzTUg0",
-      "metrics": {
-        "views": 75258,
-        "likes": 3597,
-        "comments": 124
-      },
-      "category": "10",
-      "regionCode": "FR",
-      "timestamp": "2026-12-18T05:25:38.960Z",
-      "fetchedAt": "2026-12-18T05:25:38.961Z",
-      "views": 75258
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "8Z3NGn_nay4",
-      "title": "🔥LE GAREN PROXY CHINOIS mais ça fail.. il est en 0/14, Comment il Carry ?!",
-      "url": "https://www.youtube.com/watch?v=8Z3NGn_nay4",
-      "metrics": {
-        "views": 72214,
-        "likes": 718,
-        "comments": 75
-      },
-      "category": "20",
-      "regionCode": "FR",
-      "timestamp": "2026-12-18T05:25:38.960Z",
-      "fetchedAt": "2026-12-18T05:25:38.961Z",
-      "views": 72214
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "Z7T7viMApic",
-      "title": "Je découvre la NOUVELLE MAP en RELOAD.. (et la nouvelle meta)",
-      "url": "https://www.youtube.com/watch?v=Z7T7viMApic",
-      "metrics": {
-        "views": 69978,
-        "likes": 1963,
-        "comments": 80
-      },
-      "category": "20",
-      "regionCode": "FR",
-      "timestamp": "2026-12-18T05:25:38.960Z",
-      "fetchedAt": "2026-12-18T05:25:38.961Z",
-      "views": 69978
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "qEZa_a-r-Ts",
-      "title": "ON CHOISIT nos STARTER à L'AVEUGLE avec des MUSIQUES de JEUX VIDÉOS ! (c'est incroyable)",
-      "url": "https://www.youtube.com/watch?v=qEZa_a-r-Ts",
-      "metrics": {
-        "views": 67415,
-        "likes": 2687,
-        "comments": 202
-      },
-      "category": "20",
-      "regionCode": "FR",
-      "timestamp": "2026-12-18T05:25:38.960Z",
-      "fetchedAt": "2026-12-18T05:25:38.961Z",
-      "views": 67415
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "C46DfNALf5U",
-      "title": "FANTÔMAS : LE NOUVEAU MONDE Bande Annonce (2027) Romain Duris, Guillaume Canet",
-      "url": "https://www.youtube.com/watch?v=C46DfNALf5U",
-      "metrics": {
-        "views": 62834,
-        "likes": 733,
-        "comments": 173
-      },
-      "category": "1",
-      "regionCode": "FR",
-      "timestamp": "2026-12-18T05:25:38.960Z",
-      "fetchedAt": "2026-12-18T05:25:38.961Z",
-      "views": 62834
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "vUXt5ibtTis",
-      "title": "Les Profs 3 - Teaser officiel - UGC Distribution",
-      "url": "https://www.youtube.com/watch?v=vUXt5ibtTis",
-      "metrics": {
-        "views": 62160,
-        "likes": 123,
-        "comments": 0
-      },
-      "category": "1",
-      "regionCode": "FR",
-      "timestamp": "2026-12-18T05:25:38.960Z",
-      "fetchedAt": "2026-12-18T05:25:38.961Z",
-      "views": 62160
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "dJtVCUuWmUA",
-      "title": "Vous l'avez fait ...",
-      "url": "https://www.youtube.com/watch?v=dJtVCUuWmUA",
-      "metrics": {
-        "views": 61948,
-        "likes": 5096,
-        "comments": 214
-      },
-      "category": "20",
-      "regionCode": "FR",
-      "timestamp": "2026-12-18T05:25:38.960Z",
-      "fetchedAt": "2026-12-18T05:25:38.961Z",
-      "views": 61948
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "_kljpee7Ra0",
-      "title": "NARNIA : LE NEVEU DU MAGICIEN Bande Annonce VF (2027) Daniel Craig, Nouvelle",
-      "url": "https://www.youtube.com/watch?v=_kljpee7Ra0",
-      "metrics": {
-        "views": 59883,
-        "likes": 710,
-        "comments": 160
-      },
-      "category": "1",
-      "regionCode": "FR",
-      "timestamp": "2026-12-18T05:25:38.960Z",
-      "fetchedAt": "2026-12-18T05:25:38.961Z",
-      "views": 59883
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "oyM6EqwIbYU",
-      "title": "J'ai atteint le Top Mondial sur Tire sur les Animaux..",
-      "url": "https://www.youtube.com/watch?v=oyM6EqwIbYU",
-      "metrics": {
-        "views": 55987,
-        "likes": 886,
-        "comments": 51
-      },
-      "category": "20",
-      "regionCode": "FR",
-      "timestamp": "2026-12-18T05:25:38.960Z",
-      "fetchedAt": "2026-12-18T05:25:38.961Z",
-      "views": 55987
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "F2mhF3IJb-s",
-      "title": "Je dois DÉTERRER une PYRAMIDE ENTIÈRE (50 Trillion Grains Of Sand)",
-      "url": "https://www.youtube.com/watch?v=F2mhF3IJb-s",
-      "metrics": {
-        "views": 55442,
-        "likes": 832,
-        "comments": 37
-      },
-      "category": "20",
-      "regionCode": "FR",
-      "timestamp": "2026-12-18T05:25:38.960Z",
-      "fetchedAt": "2026-12-18T05:25:38.961Z",
-      "views": 55442
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "88NpHXY0toM",
-      "title": "J'ai braqué le plus grand gang de GTA 6 (la méga plantation)",
-      "url": "https://www.youtube.com/watch?v=88NpHXY0toM",
-      "metrics": {
-        "views": 46590,
-        "likes": 1006,
-        "comments": 66
-      },
-      "category": "20",
-      "regionCode": "FR",
-      "timestamp": "2026-12-18T05:25:38.960Z",
-      "fetchedAt": "2026-12-18T05:25:38.961Z",
-      "views": 46590
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "UlX6ATtNawk",
-      "title": "FERRE GOLA - Amour amor (Official Audio)",
-      "url": "https://www.youtube.com/watch?v=UlX6ATtNawk",
-      "metrics": {
-        "views": 39741,
-        "likes": 5463,
-        "comments": 1471
-      },
-      "category": "10",
-      "regionCode": "FR",
-      "timestamp": "2026-12-18T05:25:38.960Z",
-      "fetchedAt": "2026-12-18T05:25:38.961Z",
-      "views": 39741
+      "timestamp": "2026-12-18T12:47:54.293Z",
+      "fetchedAt": "2026-12-18T12:47:54.293Z",
+      "views": 126347
     },
     {
       "platform": "Youtube",
@@ -620,31 +348,207 @@
       "title": "Le Crime & Gims - Red flag (Clip Officiel)",
       "url": "https://www.youtube.com/watch?v=jpRRoMJcQek",
       "metrics": {
-        "views": 38622,
-        "likes": 1675,
-        "comments": 159
+        "views": 109015,
+        "likes": 3399,
+        "comments": 261
       },
       "category": "10",
       "regionCode": "FR",
-      "timestamp": "2026-12-18T05:25:38.960Z",
-      "fetchedAt": "2026-12-18T05:25:38.961Z",
-      "views": 38622
+      "timestamp": "2026-12-18T12:47:54.292Z",
+      "fetchedAt": "2026-12-18T12:47:54.293Z",
+      "views": 109015
     },
     {
       "platform": "Youtube",
-      "topicId": "kTIw0wrSMII",
-      "title": "Nos parents retourne à l'école sur Minecraft !",
-      "url": "https://www.youtube.com/watch?v=kTIw0wrSMII",
+      "topicId": "pUvAbFzTUg0",
+      "title": "Guy2Bezbar - TODAY (ft. Mauvais djo) (Clip Officiel)",
+      "url": "https://www.youtube.com/watch?v=pUvAbFzTUg0",
       "metrics": {
-        "views": 34927,
-        "likes": 793,
-        "comments": 63
+        "views": 101729,
+        "likes": 4595,
+        "comments": 147
+      },
+      "category": "10",
+      "regionCode": "FR",
+      "timestamp": "2026-12-18T12:47:54.292Z",
+      "fetchedAt": "2026-12-18T12:47:54.293Z",
+      "views": 101729
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "vUXt5ibtTis",
+      "title": "Les Profs 3 - Teaser officiel - UGC Distribution",
+      "url": "https://www.youtube.com/watch?v=vUXt5ibtTis",
+      "metrics": {
+        "views": 100374,
+        "likes": 131,
+        "comments": 0
+      },
+      "category": "1",
+      "regionCode": "FR",
+      "timestamp": "2026-12-18T12:47:54.293Z",
+      "fetchedAt": "2026-12-18T12:47:54.293Z",
+      "views": 100374
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "iByVeQhBmYk",
+      "title": "SKIN BIZZARE vs CHASSEURS sur Minecraft !",
+      "url": "https://www.youtube.com/watch?v=iByVeQhBmYk",
+      "metrics": {
+        "views": 95894,
+        "likes": 1176,
+        "comments": 76
       },
       "category": "20",
       "regionCode": "FR",
-      "timestamp": "2026-12-18T05:25:38.960Z",
-      "fetchedAt": "2026-12-18T05:25:38.961Z",
-      "views": 34927
+      "timestamp": "2026-12-18T12:47:54.293Z",
+      "fetchedAt": "2026-12-18T12:47:54.293Z",
+      "views": 95894
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "UlX6ATtNawk",
+      "title": "FERRE GOLA - Amour amor (Official Audio)",
+      "url": "https://www.youtube.com/watch?v=UlX6ATtNawk",
+      "metrics": {
+        "views": 92865,
+        "likes": 9786,
+        "comments": 2200
+      },
+      "category": "10",
+      "regionCode": "FR",
+      "timestamp": "2026-12-18T12:47:54.293Z",
+      "fetchedAt": "2026-12-18T12:47:54.293Z",
+      "views": 92865
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "8Z3NGn_nay4",
+      "title": "🔥LE GAREN PROXY CHINOIS mais ça fail.. il est en 0/14, Comment il Carry ?!",
+      "url": "https://www.youtube.com/watch?v=8Z3NGn_nay4",
+      "metrics": {
+        "views": 90014,
+        "likes": 958,
+        "comments": 97
+      },
+      "category": "20",
+      "regionCode": "FR",
+      "timestamp": "2026-12-18T12:47:54.293Z",
+      "fetchedAt": "2026-12-18T12:47:54.293Z",
+      "views": 90014
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "Z7T7viMApic",
+      "title": "Je découvre la NOUVELLE MAP en RELOAD.. (et la nouvelle meta)",
+      "url": "https://www.youtube.com/watch?v=Z7T7viMApic",
+      "metrics": {
+        "views": 85661,
+        "likes": 2339,
+        "comments": 88
+      },
+      "category": "20",
+      "regionCode": "FR",
+      "timestamp": "2026-12-18T12:47:54.293Z",
+      "fetchedAt": "2026-12-18T12:47:54.293Z",
+      "views": 85661
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "qEZa_a-r-Ts",
+      "title": "ON CHOISIT nos STARTER à L'AVEUGLE avec des MUSIQUES de JEUX VIDÉOS ! (c'est incroyable)",
+      "url": "https://www.youtube.com/watch?v=qEZa_a-r-Ts",
+      "metrics": {
+        "views": 83246,
+        "likes": 3345,
+        "comments": 252
+      },
+      "category": "20",
+      "regionCode": "FR",
+      "timestamp": "2026-12-18T12:47:54.293Z",
+      "fetchedAt": "2026-12-18T12:47:54.293Z",
+      "views": 83246
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "dJtVCUuWmUA",
+      "title": "Vous l'avez fait ...",
+      "url": "https://www.youtube.com/watch?v=dJtVCUuWmUA",
+      "metrics": {
+        "views": 81380,
+        "likes": 6459,
+        "comments": 229
+      },
+      "category": "20",
+      "regionCode": "FR",
+      "timestamp": "2026-12-18T12:47:54.293Z",
+      "fetchedAt": "2026-12-18T12:47:54.293Z",
+      "views": 81380
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "C46DfNALf5U",
+      "title": "FANTÔMAS : LE NOUVEAU MONDE Bande Annonce (2027) Romain Duris, Guillaume Canet",
+      "url": "https://www.youtube.com/watch?v=C46DfNALf5U",
+      "metrics": {
+        "views": 72807,
+        "likes": 826,
+        "comments": 185
+      },
+      "category": "1",
+      "regionCode": "FR",
+      "timestamp": "2026-12-18T12:47:54.292Z",
+      "fetchedAt": "2026-12-18T12:47:54.293Z",
+      "views": 72807
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "oyM6EqwIbYU",
+      "title": "J'ai atteint le Top Mondial sur Tire sur les Animaux..",
+      "url": "https://www.youtube.com/watch?v=oyM6EqwIbYU",
+      "metrics": {
+        "views": 70701,
+        "likes": 1061,
+        "comments": 56
+      },
+      "category": "20",
+      "regionCode": "FR",
+      "timestamp": "2026-12-18T12:47:54.293Z",
+      "fetchedAt": "2026-12-18T12:47:54.293Z",
+      "views": 70701
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "88NpHXY0toM",
+      "title": "J'ai braqué le plus grand gang de GTA 6 (la méga plantation)",
+      "url": "https://www.youtube.com/watch?v=88NpHXY0toM",
+      "metrics": {
+        "views": 64425,
+        "likes": 1315,
+        "comments": 73
+      },
+      "category": "20",
+      "regionCode": "FR",
+      "timestamp": "2026-12-18T12:47:54.293Z",
+      "fetchedAt": "2026-12-18T12:47:54.293Z",
+      "views": 64425
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "F2mhF3IJb-s",
+      "title": "Je dois DÉTERRER une PYRAMIDE ENTIÈRE (50 Trillion Grains Of Sand)",
+      "url": "https://www.youtube.com/watch?v=F2mhF3IJb-s",
+      "metrics": {
+        "views": 64015,
+        "likes": 947,
+        "comments": 39
+      },
+      "category": "20",
+      "regionCode": "FR",
+      "timestamp": "2026-12-18T12:47:54.293Z",
+      "fetchedAt": "2026-12-18T12:47:54.293Z",
+      "views": 64015
     },
     {
       "platform": "Youtube",
@@ -652,31 +556,47 @@
       "title": "Lara Fabian - AU-DELÀ  feat. Ibrahim Maalouf",
       "url": "https://www.youtube.com/watch?v=69D40OV_a8U",
       "metrics": {
-        "views": 30769,
-        "likes": 1407,
-        "comments": 145
+        "views": 43051,
+        "likes": 1739,
+        "comments": 155
       },
       "category": "10",
       "regionCode": "FR",
-      "timestamp": "2026-12-18T05:25:38.960Z",
-      "fetchedAt": "2026-12-18T05:25:38.961Z",
-      "views": 30769
+      "timestamp": "2026-12-18T12:47:54.293Z",
+      "fetchedAt": "2026-12-18T12:47:54.293Z",
+      "views": 43051
     },
     {
       "platform": "Youtube",
-      "topicId": "Sk85C7d7jAg",
-      "title": "Luther - fongicide",
-      "url": "https://www.youtube.com/watch?v=Sk85C7d7jAg",
+      "topicId": "w8VZIm29tRA",
+      "title": "le Vrai Oli",
+      "url": "https://www.youtube.com/watch?v=w8VZIm29tRA",
       "metrics": {
-        "views": 25167,
-        "likes": 1783,
-        "comments": 85
+        "views": 39671,
+        "likes": 1966,
+        "comments": 122
       },
       "category": "10",
       "regionCode": "FR",
-      "timestamp": "2026-12-18T05:25:38.960Z",
-      "fetchedAt": "2026-12-18T05:25:38.961Z",
-      "views": 25167
+      "timestamp": "2026-12-18T12:47:54.292Z",
+      "fetchedAt": "2026-12-18T12:47:54.293Z",
+      "views": 39671
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "GYplOmcoxhQ",
+      "title": "Fin Décembre",
+      "url": "https://www.youtube.com/watch?v=GYplOmcoxhQ",
+      "metrics": {
+        "views": 32251,
+        "likes": 2944,
+        "comments": 214
+      },
+      "category": "10",
+      "regionCode": "FR",
+      "timestamp": "2026-12-18T12:47:54.292Z",
+      "fetchedAt": "2026-12-18T12:47:54.293Z",
+      "views": 32251
     },
     {
       "platform": "Youtube",
@@ -684,15 +604,15 @@
       "title": "Batbat - SUV (Clip Officiel)",
       "url": "https://www.youtube.com/watch?v=33wfsFAfY1I",
       "metrics": {
-        "views": 24203,
-        "likes": 1530,
-        "comments": 84
+        "views": 28519,
+        "likes": 1698,
+        "comments": 90
       },
       "category": "10",
       "regionCode": "FR",
-      "timestamp": "2026-12-18T05:25:38.960Z",
-      "fetchedAt": "2026-12-18T05:25:38.961Z",
-      "views": 24203
+      "timestamp": "2026-12-18T12:47:54.293Z",
+      "fetchedAt": "2026-12-18T12:47:54.293Z",
+      "views": 28519
     },
     {
       "platform": "Youtube",
@@ -700,15 +620,15 @@
       "title": "FANTOMAS, LE NOUVEAU MONDE - Bande-annonce",
       "url": "https://www.youtube.com/watch?v=5PnSvZmWrM4",
       "metrics": {
-        "views": 20498,
-        "likes": 200,
-        "comments": 51
+        "views": 23131,
+        "likes": 229,
+        "comments": 65
       },
       "category": "1",
       "regionCode": "FR",
-      "timestamp": "2026-12-18T05:25:38.960Z",
-      "fetchedAt": "2026-12-18T05:25:38.961Z",
-      "views": 20498
+      "timestamp": "2026-12-18T12:47:54.292Z",
+      "fetchedAt": "2026-12-18T12:47:54.293Z",
+      "views": 23131
     },
     {
       "platform": "Youtube",
@@ -716,15 +636,15 @@
       "title": "Grand Corps Malade \"Puissance 4\" (Clip officiel)",
       "url": "https://www.youtube.com/watch?v=T1mxR_ipDd4",
       "metrics": {
-        "views": 15470,
-        "likes": 688,
-        "comments": 47
+        "views": 21301,
+        "likes": 822,
+        "comments": 52
       },
       "category": "10",
       "regionCode": "FR",
-      "timestamp": "2026-12-18T05:25:38.960Z",
-      "fetchedAt": "2026-12-18T05:25:38.961Z",
-      "views": 15470
+      "timestamp": "2026-12-18T12:47:54.293Z",
+      "fetchedAt": "2026-12-18T12:47:54.293Z",
+      "views": 21301
     },
     {
       "platform": "Youtube",
@@ -732,15 +652,47 @@
       "title": "LES PROFS 3 Bande Annonce (2027) Christian Clavier, Comédie Française",
       "url": "https://www.youtube.com/watch?v=QKB9DnD7jNw",
       "metrics": {
-        "views": 12131,
-        "likes": 88,
+        "views": 16095,
+        "likes": 120,
         "comments": 9
       },
       "category": "1",
       "regionCode": "FR",
-      "timestamp": "2026-12-18T05:25:38.960Z",
-      "fetchedAt": "2026-12-18T05:25:38.961Z",
-      "views": 12131
+      "timestamp": "2026-12-18T12:47:54.292Z",
+      "fetchedAt": "2026-12-18T12:47:54.293Z",
+      "views": 16095
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "pJm8rryJ7sc",
+      "title": "2FIK",
+      "url": "https://www.youtube.com/watch?v=pJm8rryJ7sc",
+      "metrics": {
+        "views": 15207,
+        "likes": 669,
+        "comments": 30
+      },
+      "category": "10",
+      "regionCode": "FR",
+      "timestamp": "2026-12-18T12:47:54.292Z",
+      "fetchedAt": "2026-12-18T12:47:54.293Z",
+      "views": 15207
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "uK1b5-aBKYg",
+      "title": "The Salingers - Victoria 2",
+      "url": "https://www.youtube.com/watch?v=uK1b5-aBKYg",
+      "metrics": {
+        "views": 13737,
+        "likes": 720,
+        "comments": 74
+      },
+      "category": "10",
+      "regionCode": "FR",
+      "timestamp": "2026-12-18T12:47:54.293Z",
+      "fetchedAt": "2026-12-18T12:47:54.293Z",
+      "views": 13737
     },
     {
       "platform": "Youtube",
@@ -748,47 +700,31 @@
       "title": "LES PROFS 3 Bande Annonce (2027) Christian Clavier",
       "url": "https://www.youtube.com/watch?v=ZuwaSks8bNI",
       "metrics": {
-        "views": 10743,
-        "likes": 74,
-        "comments": 6
+        "views": 12995,
+        "likes": 91,
+        "comments": 7
       },
       "category": "1",
       "regionCode": "FR",
-      "timestamp": "2026-12-18T05:25:38.960Z",
-      "fetchedAt": "2026-12-18T05:25:38.961Z",
-      "views": 10743
+      "timestamp": "2026-12-18T12:47:54.292Z",
+      "fetchedAt": "2026-12-18T12:47:54.293Z",
+      "views": 12995
     },
     {
       "platform": "Youtube",
-      "topicId": "vCp39WXYn0k",
-      "title": "Femmes",
-      "url": "https://www.youtube.com/watch?v=vCp39WXYn0k",
+      "topicId": "WE0BNhX3Myk",
+      "title": "DA Uzi - L'HUMAIN (Visualizer)",
+      "url": "https://www.youtube.com/watch?v=WE0BNhX3Myk",
       "metrics": {
-        "views": 9770,
-        "likes": 232,
-        "comments": 0
+        "views": 12840,
+        "likes": 856,
+        "comments": 49
       },
       "category": "10",
       "regionCode": "FR",
-      "timestamp": "2026-12-18T05:25:38.960Z",
-      "fetchedAt": "2026-12-18T05:25:38.961Z",
-      "views": 9770
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "JEGaevc3BGs",
-      "title": "Fortnite : Fête hivernale 2026 | Bande-annonce de gameplay",
-      "url": "https://www.youtube.com/watch?v=JEGaevc3BGs",
-      "metrics": {
-        "views": 7509,
-        "likes": 300,
-        "comments": 15
-      },
-      "category": "20",
-      "regionCode": "FR",
-      "timestamp": "2026-12-18T05:25:38.960Z",
-      "fetchedAt": "2026-12-18T05:25:38.961Z",
-      "views": 7509
+      "timestamp": "2026-12-18T12:47:54.293Z",
+      "fetchedAt": "2026-12-18T12:47:54.293Z",
+      "views": 12840
     },
     {
       "platform": "Youtube",
@@ -796,22 +732,70 @@
       "title": "München",
       "url": "https://www.youtube.com/watch?v=bYb4LWxR6nk",
       "metrics": {
-        "views": 2564,
-        "likes": 153,
-        "comments": 6
+        "views": 8403,
+        "likes": 411,
+        "comments": 10
       },
       "category": "10",
       "regionCode": "FR",
-      "timestamp": "2026-12-18T05:25:38.960Z",
-      "fetchedAt": "2026-12-18T05:25:38.961Z",
-      "views": 2564
+      "timestamp": "2026-12-18T12:47:54.292Z",
+      "fetchedAt": "2026-12-18T12:47:54.293Z",
+      "views": 8403
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "JEGaevc3BGs",
+      "title": "Fortnite : Fête hivernale 2026 | Bande-annonce de gameplay",
+      "url": "https://www.youtube.com/watch?v=JEGaevc3BGs",
+      "metrics": {
+        "views": 8022,
+        "likes": 306,
+        "comments": 15
+      },
+      "category": "20",
+      "regionCode": "FR",
+      "timestamp": "2026-12-18T12:47:54.292Z",
+      "fetchedAt": "2026-12-18T12:47:54.293Z",
+      "views": 8022
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "KmgyVY4AtEU",
+      "title": "Coeur de Porcelaine",
+      "url": "https://www.youtube.com/watch?v=KmgyVY4AtEU",
+      "metrics": {
+        "views": 6696,
+        "likes": 946,
+        "comments": 24
+      },
+      "category": "10",
+      "regionCode": "FR",
+      "timestamp": "2026-12-18T12:47:54.292Z",
+      "fetchedAt": "2026-12-18T12:47:54.293Z",
+      "views": 6696
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "zhtb6G5j_Gk",
+      "title": "où aller ?",
+      "url": "https://www.youtube.com/watch?v=zhtb6G5j_Gk",
+      "metrics": {
+        "views": 4526,
+        "likes": 395,
+        "comments": 33
+      },
+      "category": "10",
+      "regionCode": "FR",
+      "timestamp": "2026-12-18T12:47:54.293Z",
+      "fetchedAt": "2026-12-18T12:47:54.293Z",
+      "views": 4526
     }
   ],
   "meta": {
     "region": "FR",
-    "generatedAt": "2026-12-18T05:25:39.575Z",
-    "fetchedAt": "2026-12-18T05:25:38.961Z",
-    "videoCount": 50,
+    "generatedAt": "2026-12-18T12:47:54.815Z",
+    "fetchedAt": "2026-12-18T12:47:54.293Z",
+    "videoCount": 49,
     "cached": false,
     "source": "render-backend"
   }
