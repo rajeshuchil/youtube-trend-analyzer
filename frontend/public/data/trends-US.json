@@ -4,7 +4,7 @@
   "refreshed": true,
   "page": 1,
   "limit": 50,
-  "count": 48,
+  "count": 49,
   "data": [
     {
       "platform": "Youtube",
@@ -12,15 +12,15 @@
       "title": "Golmaal 5 | Official Trailer | Releasing at PVR INOX on Jan 8, 2027.",
       "url": "https://www.youtube.com/watch?v=Olfqn9XLvdI",
       "metrics": {
-        "views": 10341489,
-        "likes": 199373,
-        "comments": 14007
+        "views": 11900809,
+        "likes": 214899,
+        "comments": 14714
       },
       "category": "24",
       "regionCode": "US",
-      "timestamp": "2026-12-19T05:14:33.543Z",
-      "fetchedAt": "2026-12-19T05:14:33.544Z",
-      "views": 10341489
+      "timestamp": "2026-12-19T12:10:51.428Z",
+      "fetchedAt": "2026-12-19T12:10:51.428Z",
+      "views": 11900809
     },
     {
       "platform": "Youtube",
@@ -28,15 +28,15 @@
       "title": "PLAY HOUSE - Official Trailer [HD] - Only In Theaters April 2",
       "url": "https://www.youtube.com/watch?v=UYVF-4ZTXFw",
       "metrics": {
-        "views": 7661630,
-        "likes": 3007,
-        "comments": 252
+        "views": 8905491,
+        "likes": 3166,
+        "comments": 260
       },
       "category": "1",
       "regionCode": "US",
-      "timestamp": "2026-12-19T05:14:33.543Z",
-      "fetchedAt": "2026-12-19T05:14:33.544Z",
-      "views": 7661630
+      "timestamp": "2026-12-19T12:10:51.428Z",
+      "fetchedAt": "2026-12-19T12:10:51.428Z",
+      "views": 8905491
     },
     {
       "platform": "Youtube",
@@ -44,15 +44,15 @@
       "title": "I Secretly Made a Viral Game",
       "url": "https://www.youtube.com/watch?v=-sGBeJfB8MU",
       "metrics": {
-        "views": 4665262,
-        "likes": 436605,
-        "comments": 56617
+        "views": 6066234,
+        "likes": 497540,
+        "comments": 61396
       },
       "category": "24",
       "regionCode": "US",
-      "timestamp": "2026-12-19T05:14:33.543Z",
-      "fetchedAt": "2026-12-19T05:14:33.544Z",
-      "views": 4665262
+      "timestamp": "2026-12-19T12:10:51.428Z",
+      "fetchedAt": "2026-12-19T12:10:51.428Z",
+      "views": 6066234
     },
     {
       "platform": "Youtube",
@@ -60,31 +60,15 @@
       "title": "skibidi toilet 83 (full episode)",
       "url": "https://www.youtube.com/watch?v=VPlMOXbyJ5c",
       "metrics": {
-        "views": 3743376,
-        "likes": 135588,
-        "comments": 19310
+        "views": 4462946,
+        "likes": 146688,
+        "comments": 20102
       },
       "category": "24",
       "regionCode": "US",
-      "timestamp": "2026-12-19T05:14:33.543Z",
-      "fetchedAt": "2026-12-19T05:14:33.544Z",
-      "views": 3743376
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "YtQfjSscRZA",
-      "title": "Natanael Cano x Tito Double P x Victor Mendivil x Ovi - DMX (OLIVIA LA FLAKA 2) [Official Video]",
-      "url": "https://www.youtube.com/watch?v=YtQfjSscRZA",
-      "metrics": {
-        "views": 3512985,
-        "likes": 157053,
-        "comments": 7782
-      },
-      "category": "10",
-      "regionCode": "US",
-      "timestamp": "2026-12-19T05:14:33.543Z",
-      "fetchedAt": "2026-12-19T05:14:33.544Z",
-      "views": 3512985
+      "timestamp": "2026-12-19T12:10:51.428Z",
+      "fetchedAt": "2026-12-19T12:10:51.428Z",
+      "views": 4462946
     },
     {
       "platform": "Youtube",
@@ -92,15 +76,31 @@
       "title": "100,000 Player Minecraft War: Nether VS Overworld",
       "url": "https://www.youtube.com/watch?v=y8ZDtmZK56M",
       "metrics": {
-        "views": 1980559,
-        "likes": 106245,
-        "comments": 38035
+        "views": 4158095,
+        "likes": 151858,
+        "comments": 48008
       },
       "category": "20",
       "regionCode": "US",
-      "timestamp": "2026-12-19T05:14:33.543Z",
-      "fetchedAt": "2026-12-19T05:14:33.544Z",
-      "views": 1980559
+      "timestamp": "2026-12-19T12:10:51.428Z",
+      "fetchedAt": "2026-12-19T12:10:51.428Z",
+      "views": 4158095
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "YtQfjSscRZA",
+      "title": "Natanael Cano x Tito Double P x Victor Mendivil x Ovi - DMX (OLIVIA LA FLAKA 2) [Official Video]",
+      "url": "https://www.youtube.com/watch?v=YtQfjSscRZA",
+      "metrics": {
+        "views": 3910855,
+        "likes": 161057,
+        "comments": 7903
+      },
+      "category": "10",
+      "regionCode": "US",
+      "timestamp": "2026-12-19T12:10:51.428Z",
+      "fetchedAt": "2026-12-19T12:10:51.428Z",
+      "views": 3910855
     },
     {
       "platform": "Youtube",
@@ -108,15 +108,15 @@
       "title": "FIRST CHESS UPDATE IN 2000 YEARS",
       "url": "https://www.youtube.com/watch?v=hO22ksNdfmg",
       "metrics": {
-        "views": 1703369,
-        "likes": 38768,
-        "comments": 3328
+        "views": 2432044,
+        "likes": 50835,
+        "comments": 3944
       },
       "category": "24",
       "regionCode": "US",
-      "timestamp": "2026-12-19T05:14:33.543Z",
-      "fetchedAt": "2026-12-19T05:14:33.544Z",
-      "views": 1703369
+      "timestamp": "2026-12-19T12:10:51.428Z",
+      "fetchedAt": "2026-12-19T12:10:51.428Z",
+      "views": 2432044
     },
     {
       "platform": "Youtube",
@@ -124,15 +124,15 @@
       "title": "Anuel AA - MARC ANTHONY ( Video Oficial ) | R.H.L.M 2",
       "url": "https://www.youtube.com/watch?v=dNPkIUj1NDE",
       "metrics": {
-        "views": 1344926,
-        "likes": 104091,
-        "comments": 4225
+        "views": 1720022,
+        "likes": 116051,
+        "comments": 4656
       },
       "category": "10",
       "regionCode": "US",
-      "timestamp": "2026-12-19T05:14:33.543Z",
-      "fetchedAt": "2026-12-19T05:14:33.544Z",
-      "views": 1344926
+      "timestamp": "2026-12-19T12:10:51.428Z",
+      "fetchedAt": "2026-12-19T12:10:51.428Z",
+      "views": 1720022
     },
     {
       "platform": "Youtube",
@@ -140,47 +140,15 @@
       "title": "Kodak Black - Picture Me [Official Music Video]",
       "url": "https://www.youtube.com/watch?v=NtvF_KPUU-Y",
       "metrics": {
-        "views": 1342387,
-        "likes": 68042,
-        "comments": 3962
+        "views": 1482942,
+        "likes": 72904,
+        "comments": 4180
       },
       "category": "10",
       "regionCode": "US",
-      "timestamp": "2026-12-19T05:14:33.543Z",
-      "fetchedAt": "2026-12-19T05:14:33.544Z",
-      "views": 1342387
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "orEaBAoZoTk",
-      "title": "Romeo Santos, Prince Royce - La Última Bachata (Official Video)",
-      "url": "https://www.youtube.com/watch?v=orEaBAoZoTk",
-      "metrics": {
-        "views": 1326981,
-        "likes": 37000,
-        "comments": 1990
-      },
-      "category": "10",
-      "regionCode": "US",
-      "timestamp": "2026-12-19T05:14:33.543Z",
-      "fetchedAt": "2026-12-19T05:14:33.544Z",
-      "views": 1326981
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "ZNvD-7LDyg8",
-      "title": "🔴LIVE | THURSDAY PARTY GAMES | GOOSE GOOSE DUCK | w/ HUTCHMF | THICC MEN THURSDAY | #BUNGULATE",
-      "url": "https://www.youtube.com/watch?v=ZNvD-7LDyg8",
-      "metrics": {
-        "views": 1256733,
-        "likes": 9902,
-        "comments": 91
-      },
-      "category": "20",
-      "regionCode": "US",
-      "timestamp": "2026-12-19T05:14:33.543Z",
-      "fetchedAt": "2026-12-19T05:14:33.544Z",
-      "views": 1256733
+      "timestamp": "2026-12-19T12:10:51.428Z",
+      "fetchedAt": "2026-12-19T12:10:51.428Z",
+      "views": 1482942
     },
     {
       "platform": "Youtube",
@@ -188,95 +156,47 @@
       "title": "Digging a Hole Until This Server Bans Me",
       "url": "https://www.youtube.com/watch?v=n3e_q-K8FXk",
       "metrics": {
-        "views": 1015020,
-        "likes": 25571,
-        "comments": 2129
+        "views": 1473516,
+        "likes": 32639,
+        "comments": 2476
       },
       "category": "20",
       "regionCode": "US",
-      "timestamp": "2026-12-19T05:14:33.543Z",
-      "fetchedAt": "2026-12-19T05:14:33.544Z",
-      "views": 1015020
+      "timestamp": "2026-12-19T12:10:51.428Z",
+      "fetchedAt": "2026-12-19T12:10:51.428Z",
+      "views": 1473516
     },
     {
       "platform": "Youtube",
-      "topicId": "M2wxzsMf7Fw",
-      "title": "Adhure Hum Adhure Tum | Official Trailer | Imran Khan, Bhumi Satish Pednekkar, Gurfateh Pirzada",
-      "url": "https://www.youtube.com/watch?v=M2wxzsMf7Fw",
+      "topicId": "gvCqhnb3nMk",
+      "title": "🔴LIVE | MECCHA CHAMELEON | FRIDAY PARTY GAMES | #BUNGULATE",
+      "url": "https://www.youtube.com/watch?v=gvCqhnb3nMk",
       "metrics": {
-        "views": 946703,
-        "likes": 8515,
-        "comments": 516
-      },
-      "category": "24",
-      "regionCode": "US",
-      "timestamp": "2026-12-19T05:14:33.543Z",
-      "fetchedAt": "2026-12-19T05:14:33.544Z",
-      "views": 946703
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "Z3qC5jLnVIw",
-      "title": "Final Life: Episode 8 - THE FINALE!",
-      "url": "https://www.youtube.com/watch?v=Z3qC5jLnVIw",
-      "metrics": {
-        "views": 836302,
-        "likes": 72025,
-        "comments": 7518
+        "views": 1446645,
+        "likes": 10416,
+        "comments": 34
       },
       "category": "20",
       "regionCode": "US",
-      "timestamp": "2026-12-19T05:14:33.543Z",
-      "fetchedAt": "2026-12-19T05:14:33.544Z",
-      "views": 836302
+      "timestamp": "2026-12-19T12:10:51.428Z",
+      "fetchedAt": "2026-12-19T12:10:51.428Z",
+      "views": 1446645
     },
     {
       "platform": "Youtube",
-      "topicId": "BebPcLANCgg",
-      "title": "PLAY HOUSE | Official Trailer",
-      "url": "https://www.youtube.com/watch?v=BebPcLANCgg",
+      "topicId": "orEaBAoZoTk",
+      "title": "Romeo Santos, Prince Royce - La Última Bachata (Official Video)",
+      "url": "https://www.youtube.com/watch?v=orEaBAoZoTk",
       "metrics": {
-        "views": 833236,
-        "likes": 0,
-        "comments": 939
+        "views": 1415304,
+        "likes": 38126,
+        "comments": 2016
       },
-      "category": "1",
+      "category": "10",
       "regionCode": "US",
-      "timestamp": "2026-12-19T05:14:33.543Z",
-      "fetchedAt": "2026-12-19T05:14:33.544Z",
-      "views": 833236
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "OG0eYkKI7hY",
-      "title": "How the f*ck is this only day two??",
-      "url": "https://www.youtube.com/watch?v=OG0eYkKI7hY",
-      "metrics": {
-        "views": 762109,
-        "likes": 34162,
-        "comments": 2325
-      },
-      "category": "20",
-      "regionCode": "US",
-      "timestamp": "2026-12-19T05:14:33.543Z",
-      "fetchedAt": "2026-12-19T05:14:33.544Z",
-      "views": 762109
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "a3lXvIakqsQ",
-      "title": "I Have Big News",
-      "url": "https://www.youtube.com/watch?v=a3lXvIakqsQ",
-      "metrics": {
-        "views": 758887,
-        "likes": 6332,
-        "comments": 86
-      },
-      "category": "24",
-      "regionCode": "US",
-      "timestamp": "2026-12-19T05:14:33.543Z",
-      "fetchedAt": "2026-12-19T05:14:33.544Z",
-      "views": 758887
+      "timestamp": "2026-12-19T12:10:51.428Z",
+      "fetchedAt": "2026-12-19T12:10:51.428Z",
+      "views": 1415304
     },
     {
       "platform": "Youtube",
@@ -284,31 +204,79 @@
       "title": "ROBLOX THE HOB!",
       "url": "https://www.youtube.com/watch?v=9wOPdhsRvsA",
       "metrics": {
-        "views": 608060,
-        "likes": 9121,
-        "comments": 1638
+        "views": 1125029,
+        "likes": 15667,
+        "comments": 2330
       },
       "category": "20",
       "regionCode": "US",
-      "timestamp": "2026-12-19T05:14:33.543Z",
-      "fetchedAt": "2026-12-19T05:14:33.544Z",
-      "views": 608060
+      "timestamp": "2026-12-19T12:10:51.428Z",
+      "fetchedAt": "2026-12-19T12:10:51.428Z",
+      "views": 1125029
     },
     {
       "platform": "Youtube",
-      "topicId": "OZPo0WFrxk4",
-      "title": "PAYDAY",
-      "url": "https://www.youtube.com/watch?v=OZPo0WFrxk4",
+      "topicId": "Z3qC5jLnVIw",
+      "title": "Final Life: Episode 8 - THE FINALE!",
+      "url": "https://www.youtube.com/watch?v=Z3qC5jLnVIw",
       "metrics": {
-        "views": 600601,
-        "likes": 18878,
-        "comments": 0
+        "views": 1067524,
+        "likes": 81278,
+        "comments": 8278
       },
-      "category": "10",
+      "category": "20",
       "regionCode": "US",
-      "timestamp": "2026-12-19T05:14:33.543Z",
-      "fetchedAt": "2026-12-19T05:14:33.544Z",
-      "views": 600601
+      "timestamp": "2026-12-19T12:10:51.428Z",
+      "fetchedAt": "2026-12-19T12:10:51.428Z",
+      "views": 1067524
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "OG0eYkKI7hY",
+      "title": "How the f*ck is this only day two??",
+      "url": "https://www.youtube.com/watch?v=OG0eYkKI7hY",
+      "metrics": {
+        "views": 984179,
+        "likes": 36023,
+        "comments": 2617
+      },
+      "category": "20",
+      "regionCode": "US",
+      "timestamp": "2026-12-19T12:10:51.428Z",
+      "fetchedAt": "2026-12-19T12:10:51.428Z",
+      "views": 984179
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "BebPcLANCgg",
+      "title": "PLAY HOUSE | Official Trailer",
+      "url": "https://www.youtube.com/watch?v=BebPcLANCgg",
+      "metrics": {
+        "views": 892709,
+        "likes": 0,
+        "comments": 969
+      },
+      "category": "1",
+      "regionCode": "US",
+      "timestamp": "2026-12-19T12:10:51.428Z",
+      "fetchedAt": "2026-12-19T12:10:51.428Z",
+      "views": 892709
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "a3lXvIakqsQ",
+      "title": "I Have Big News",
+      "url": "https://www.youtube.com/watch?v=a3lXvIakqsQ",
+      "metrics": {
+        "views": 804101,
+        "likes": 6684,
+        "comments": 133
+      },
+      "category": "24",
+      "regionCode": "US",
+      "timestamp": "2026-12-19T12:10:51.428Z",
+      "fetchedAt": "2026-12-19T12:10:51.428Z",
+      "views": 804101
     },
     {
       "platform": "Youtube",
@@ -316,15 +284,15 @@
       "title": "Using //GOOGLE to Cheat in a Build Competition! (Minecraft)",
       "url": "https://www.youtube.com/watch?v=bScdGqqfHuM",
       "metrics": {
-        "views": 538969,
-        "likes": 3891,
-        "comments": 575
+        "views": 710914,
+        "likes": 4621,
+        "comments": 680
       },
       "category": "24",
       "regionCode": "US",
-      "timestamp": "2026-12-19T05:14:33.543Z",
-      "fetchedAt": "2026-12-19T05:14:33.544Z",
-      "views": 538969
+      "timestamp": "2026-12-19T12:10:51.428Z",
+      "fetchedAt": "2026-12-19T12:10:51.428Z",
+      "views": 710914
     },
     {
       "platform": "Youtube",
@@ -332,95 +300,15 @@
       "title": "Top 50 Christmas Songs of All Time 🎅 Best Christmas Music Playlist 🎄 Best Holiday Songs",
       "url": "https://www.youtube.com/watch?v=fOZqppr_dnY",
       "metrics": {
-        "views": 535917,
-        "likes": 889,
-        "comments": 30
+        "views": 612493,
+        "likes": 989,
+        "comments": 33
       },
       "category": "22",
       "regionCode": "US",
-      "timestamp": "2026-12-19T05:14:33.543Z",
-      "fetchedAt": "2026-12-19T05:14:33.544Z",
-      "views": 535917
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "GBfZabLT1I8",
-      "title": "SPACEBALLS 2: THE NEW ONE Official New Teaser Trailer (2027)",
-      "url": "https://www.youtube.com/watch?v=GBfZabLT1I8",
-      "metrics": {
-        "views": 437683,
-        "likes": 4599,
-        "comments": 421
-      },
-      "category": "24",
-      "regionCode": "US",
-      "timestamp": "2026-12-19T05:14:33.543Z",
-      "fetchedAt": "2026-12-19T05:14:33.544Z",
-      "views": 437683
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "U5C6_AITC8I",
-      "title": "AMP 7 DAYS OF CHRISTMAS | Official Trailer",
-      "url": "https://www.youtube.com/watch?v=U5C6_AITC8I",
-      "metrics": {
-        "views": 408807,
-        "likes": 13222,
-        "comments": 961
-      },
-      "category": "22",
-      "regionCode": "US",
-      "timestamp": "2026-12-19T05:14:33.543Z",
-      "fetchedAt": "2026-12-19T05:14:33.544Z",
-      "views": 408807
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "WaRaeA7RlGg",
-      "title": "La Noche Perfecta",
-      "url": "https://www.youtube.com/watch?v=WaRaeA7RlGg",
-      "metrics": {
-        "views": 404173,
-        "likes": 5002,
-        "comments": 12
-      },
-      "category": "10",
-      "regionCode": "US",
-      "timestamp": "2026-12-19T05:14:33.543Z",
-      "fetchedAt": "2026-12-19T05:14:33.544Z",
-      "views": 404173
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "u_GLOHNE0O8",
-      "title": "Rony Alca - Desahogo La Casa Alofoke 3",
-      "url": "https://www.youtube.com/watch?v=u_GLOHNE0O8",
-      "metrics": {
-        "views": 396370,
-        "likes": 39495,
-        "comments": 1805
-      },
-      "category": "10",
-      "regionCode": "US",
-      "timestamp": "2026-12-19T05:14:33.543Z",
-      "fetchedAt": "2026-12-19T05:14:33.544Z",
-      "views": 396370
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "W_C7UJoYPGU",
-      "title": "FINAL LIFE: End of an era",
-      "url": "https://www.youtube.com/watch?v=W_C7UJoYPGU",
-      "metrics": {
-        "views": 381526,
-        "likes": 21012,
-        "comments": 1519
-      },
-      "category": "20",
-      "regionCode": "US",
-      "timestamp": "2026-12-19T05:14:33.543Z",
-      "fetchedAt": "2026-12-19T05:14:33.544Z",
-      "views": 381526
+      "timestamp": "2026-12-19T12:10:51.428Z",
+      "fetchedAt": "2026-12-19T12:10:51.428Z",
+      "views": 612493
     },
     {
       "platform": "Youtube",
@@ -428,95 +316,31 @@
       "title": "We Played Beerio Kart... It Got Out Of Hand.",
       "url": "https://www.youtube.com/watch?v=S8uSxARUZd8",
       "metrics": {
-        "views": 376437,
-        "likes": 5773,
-        "comments": 248
+        "views": 607189,
+        "likes": 7346,
+        "comments": 287
       },
       "category": "20",
       "regionCode": "US",
-      "timestamp": "2026-12-19T05:14:33.543Z",
-      "fetchedAt": "2026-12-19T05:14:33.544Z",
-      "views": 376437
+      "timestamp": "2026-12-19T12:10:51.428Z",
+      "fetchedAt": "2026-12-19T12:10:51.428Z",
+      "views": 607189
     },
     {
       "platform": "Youtube",
-      "topicId": "Z1jtavBTw7U",
-      "title": "Sean Rii - Meme Tonight (Official Music Video)",
-      "url": "https://www.youtube.com/watch?v=Z1jtavBTw7U",
+      "topicId": "GBfZabLT1I8",
+      "title": "SPACEBALLS 2: THE NEW ONE Official New Teaser Trailer (2027)",
+      "url": "https://www.youtube.com/watch?v=GBfZabLT1I8",
       "metrics": {
-        "views": 300448,
-        "likes": 6659,
-        "comments": 255
+        "views": 526960,
+        "likes": 5161,
+        "comments": 453
       },
-      "category": "10",
+      "category": "24",
       "regionCode": "US",
-      "timestamp": "2026-12-19T05:14:33.543Z",
-      "fetchedAt": "2026-12-19T05:14:33.544Z",
-      "views": 300448
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "aqc7Le9biKA",
-      "title": "Y No Es Mentira",
-      "url": "https://www.youtube.com/watch?v=aqc7Le9biKA",
-      "metrics": {
-        "views": 299318,
-        "likes": 9512,
-        "comments": 118
-      },
-      "category": "10",
-      "regionCode": "US",
-      "timestamp": "2026-12-19T05:14:33.543Z",
-      "fetchedAt": "2026-12-19T05:14:33.544Z",
-      "views": 299318
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "v_J1i9PC65k",
-      "title": "Raft: The Deep - Expansion Reveal Trailer",
-      "url": "https://www.youtube.com/watch?v=v_J1i9PC65k",
-      "metrics": {
-        "views": 298057,
-        "likes": 7441,
-        "comments": 618
-      },
-      "category": "20",
-      "regionCode": "US",
-      "timestamp": "2026-12-19T05:14:33.543Z",
-      "fetchedAt": "2026-12-19T05:14:33.544Z",
-      "views": 298057
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "yvyK7NRCRAg",
-      "title": "Good Game - FINAL LIFE #8",
-      "url": "https://www.youtube.com/watch?v=yvyK7NRCRAg",
-      "metrics": {
-        "views": 271749,
-        "likes": 22681,
-        "comments": 2522
-      },
-      "category": "20",
-      "regionCode": "US",
-      "timestamp": "2026-12-19T05:14:33.543Z",
-      "fetchedAt": "2026-12-19T05:14:33.544Z",
-      "views": 271749
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "Qximn2NsxzI",
-      "title": "Escaping My Own Minecraft Prison",
-      "url": "https://www.youtube.com/watch?v=Qximn2NsxzI",
-      "metrics": {
-        "views": 266595,
-        "likes": 12881,
-        "comments": 1093
-      },
-      "category": "20",
-      "regionCode": "US",
-      "timestamp": "2026-12-19T05:14:33.543Z",
-      "fetchedAt": "2026-12-19T05:14:33.544Z",
-      "views": 266595
+      "timestamp": "2026-12-19T12:10:51.428Z",
+      "fetchedAt": "2026-12-19T12:10:51.428Z",
+      "views": 526960
     },
     {
       "platform": "Youtube",
@@ -524,239 +348,175 @@
       "title": "This Might Be Game Of The Year…",
       "url": "https://www.youtube.com/watch?v=cft-Z1WzoW0",
       "metrics": {
-        "views": 250637,
-        "likes": 7372,
-        "comments": 591
+        "views": 520602,
+        "likes": 10927,
+        "comments": 760
       },
       "category": "20",
       "regionCode": "US",
-      "timestamp": "2026-12-19T05:14:33.543Z",
-      "fetchedAt": "2026-12-19T05:14:33.544Z",
-      "views": 250637
+      "timestamp": "2026-12-19T12:10:51.428Z",
+      "fetchedAt": "2026-12-19T12:10:51.428Z",
+      "views": 520602
     },
     {
       "platform": "Youtube",
-      "topicId": "aOy2eaALf9M",
-      "title": "YTB Fatt - Zai On Da OtherLine (Official Music Video)",
-      "url": "https://www.youtube.com/watch?v=aOy2eaALf9M",
+      "topicId": "W_C7UJoYPGU",
+      "title": "FINAL LIFE: End of an era",
+      "url": "https://www.youtube.com/watch?v=W_C7UJoYPGU",
       "metrics": {
-        "views": 205642,
-        "likes": 10724,
-        "comments": 367
-      },
-      "category": "10",
-      "regionCode": "US",
-      "timestamp": "2026-12-19T05:14:33.543Z",
-      "fetchedAt": "2026-12-19T05:14:33.544Z",
-      "views": 205642
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "pquxFA0gqUQ",
-      "title": "En Tu Mente",
-      "url": "https://www.youtube.com/watch?v=pquxFA0gqUQ",
-      "metrics": {
-        "views": 181857,
-        "likes": 5015,
-        "comments": 0
-      },
-      "category": "10",
-      "regionCode": "US",
-      "timestamp": "2026-12-19T05:14:33.543Z",
-      "fetchedAt": "2026-12-19T05:14:33.544Z",
-      "views": 181857
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "9YgGqc325RE",
-      "title": "Tyler Perry's Zatima | Season 5 Official Trailer | Paramount+",
-      "url": "https://www.youtube.com/watch?v=9YgGqc325RE",
-      "metrics": {
-        "views": 180270,
-        "likes": 1302,
-        "comments": 100
-      },
-      "category": "24",
-      "regionCode": "US",
-      "timestamp": "2026-12-19T05:14:33.543Z",
-      "fetchedAt": "2026-12-19T05:14:33.544Z",
-      "views": 180270
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "ukC2dTCOH-E",
-      "title": "Attempting EVERY Mega Pokémon",
-      "url": "https://www.youtube.com/watch?v=ukC2dTCOH-E",
-      "metrics": {
-        "views": 172881,
-        "likes": 5993,
-        "comments": 280
+        "views": 515976,
+        "likes": 25282,
+        "comments": 1690
       },
       "category": "20",
       "regionCode": "US",
-      "timestamp": "2026-12-19T05:14:33.543Z",
-      "fetchedAt": "2026-12-19T05:14:33.544Z",
-      "views": 172881
+      "timestamp": "2026-12-19T12:10:51.428Z",
+      "fetchedAt": "2026-12-19T12:10:51.428Z",
+      "views": 515976
     },
     {
       "platform": "Youtube",
-      "topicId": "Gn87IQvlQ6Y",
-      "title": "Christmas Songs Playlist🎄Top 2 Hours Christmas Songs 🎅 Best Christmas Music 2026",
-      "url": "https://www.youtube.com/watch?v=Gn87IQvlQ6Y",
+      "topicId": "h3oz5l1aq2I",
+      "title": "Kagurabachi | Official Trailer | Crunchyroll",
+      "url": "https://www.youtube.com/watch?v=h3oz5l1aq2I",
       "metrics": {
-        "views": 126082,
-        "likes": 400,
-        "comments": 24
-      },
-      "category": "10",
-      "regionCode": "US",
-      "timestamp": "2026-12-19T05:14:33.543Z",
-      "fetchedAt": "2026-12-19T05:14:33.544Z",
-      "views": 126082
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "Hc4TxNAjoQM",
-      "title": "Avengers Doomsday SPOILER DISCUSSION - Were we wrong?",
-      "url": "https://www.youtube.com/watch?v=Hc4TxNAjoQM",
-      "metrics": {
-        "views": 108055,
-        "likes": 1638,
-        "comments": 603
+        "views": 480120,
+        "likes": 24111,
+        "comments": 1086
       },
       "category": "1",
       "regionCode": "US",
-      "timestamp": "2026-12-19T05:14:33.543Z",
-      "fetchedAt": "2026-12-19T05:14:33.544Z",
-      "views": 108055
+      "timestamp": "2026-12-19T12:10:51.428Z",
+      "fetchedAt": "2026-12-19T12:10:51.428Z",
+      "views": 480120
     },
     {
       "platform": "Youtube",
-      "topicId": "bRd5TCKJFFQ",
-      "title": "Hunter Root - Racin' to the Grave (Official Audio)",
-      "url": "https://www.youtube.com/watch?v=bRd5TCKJFFQ",
+      "topicId": "u_GLOHNE0O8",
+      "title": "Rony Alca - Desahogo La Casa Alofoke 3",
+      "url": "https://www.youtube.com/watch?v=u_GLOHNE0O8",
       "metrics": {
-        "views": 103361,
-        "likes": 8822,
-        "comments": 675
+        "views": 467081,
+        "likes": 42372,
+        "comments": 1918
       },
       "category": "10",
       "regionCode": "US",
-      "timestamp": "2026-12-19T05:14:33.543Z",
-      "fetchedAt": "2026-12-19T05:14:33.544Z",
-      "views": 103361
+      "timestamp": "2026-12-19T12:10:51.428Z",
+      "fetchedAt": "2026-12-19T12:10:51.428Z",
+      "views": 467081
     },
     {
       "platform": "Youtube",
-      "topicId": "I4lgL7W_NNA",
-      "title": "Jeezy - Al Pacino (Official Music Video)",
-      "url": "https://www.youtube.com/watch?v=I4lgL7W_NNA",
+      "topicId": "WaRaeA7RlGg",
+      "title": "La Noche Perfecta",
+      "url": "https://www.youtube.com/watch?v=WaRaeA7RlGg",
       "metrics": {
-        "views": 91162,
-        "likes": 5444,
-        "comments": 443
+        "views": 457322,
+        "likes": 5470,
+        "comments": 16
       },
       "category": "10",
       "regionCode": "US",
-      "timestamp": "2026-12-19T05:14:33.543Z",
-      "fetchedAt": "2026-12-19T05:14:33.544Z",
-      "views": 91162
+      "timestamp": "2026-12-19T12:10:51.428Z",
+      "fetchedAt": "2026-12-19T12:10:51.428Z",
+      "views": 457322
     },
     {
       "platform": "Youtube",
-      "topicId": "y_B0hPFloM0",
-      "title": "Spaceballs: The New One - Official 'The Format Awakens' Trailer (2027) Rick Moranis",
-      "url": "https://www.youtube.com/watch?v=y_B0hPFloM0",
+      "topicId": "v_J1i9PC65k",
+      "title": "Raft: The Deep - Expansion Reveal Trailer",
+      "url": "https://www.youtube.com/watch?v=v_J1i9PC65k",
       "metrics": {
-        "views": 78614,
-        "likes": 876,
-        "comments": 44
+        "views": 454551,
+        "likes": 10494,
+        "comments": 796
       },
-      "category": "24",
+      "category": "20",
       "regionCode": "US",
-      "timestamp": "2026-12-19T05:14:33.543Z",
-      "fetchedAt": "2026-12-19T05:14:33.544Z",
-      "views": 78614
+      "timestamp": "2026-12-19T12:10:51.428Z",
+      "fetchedAt": "2026-12-19T12:10:51.428Z",
+      "views": 454551
     },
     {
       "platform": "Youtube",
-      "topicId": "5hHkXg6Dysw",
-      "title": "Yungeen Ace - Bounce Out (Official Video)",
-      "url": "https://www.youtube.com/watch?v=5hHkXg6Dysw",
+      "topicId": "U5C6_AITC8I",
+      "title": "AMP 7 DAYS OF CHRISTMAS | Official Trailer",
+      "url": "https://www.youtube.com/watch?v=U5C6_AITC8I",
       "metrics": {
-        "views": 75472,
-        "likes": 4430,
-        "comments": 285
+        "views": 417927,
+        "likes": 13355,
+        "comments": 960
+      },
+      "category": "22",
+      "regionCode": "US",
+      "timestamp": "2026-12-19T12:10:51.428Z",
+      "fetchedAt": "2026-12-19T12:10:51.428Z",
+      "views": 417927
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "EOlsbrUDExY",
+      "title": "GOLMAAL 5 Trailer Review: WTF Is This CRAP?!",
+      "url": "https://www.youtube.com/watch?v=EOlsbrUDExY",
+      "metrics": {
+        "views": 354292,
+        "likes": 10107,
+        "comments": 992
+      },
+      "category": "23",
+      "regionCode": "US",
+      "timestamp": "2026-12-19T12:10:51.428Z",
+      "fetchedAt": "2026-12-19T12:10:51.428Z",
+      "views": 354292
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "yvyK7NRCRAg",
+      "title": "Good Game - FINAL LIFE #8",
+      "url": "https://www.youtube.com/watch?v=yvyK7NRCRAg",
+      "metrics": {
+        "views": 346962,
+        "likes": 25568,
+        "comments": 2738
+      },
+      "category": "20",
+      "regionCode": "US",
+      "timestamp": "2026-12-19T12:10:51.428Z",
+      "fetchedAt": "2026-12-19T12:10:51.428Z",
+      "views": 346962
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "aqc7Le9biKA",
+      "title": "Y No Es Mentira",
+      "url": "https://www.youtube.com/watch?v=aqc7Le9biKA",
+      "metrics": {
+        "views": 330273,
+        "likes": 9929,
+        "comments": 119
       },
       "category": "10",
       "regionCode": "US",
-      "timestamp": "2026-12-19T05:14:33.543Z",
-      "fetchedAt": "2026-12-19T05:14:33.544Z",
-      "views": 75472
+      "timestamp": "2026-12-19T12:10:51.428Z",
+      "fetchedAt": "2026-12-19T12:10:51.428Z",
+      "views": 330273
     },
     {
       "platform": "Youtube",
-      "topicId": "uVJbAiQjSbs",
-      "title": "Fredo Bang - Blame Fredo (Official Video)",
-      "url": "https://www.youtube.com/watch?v=uVJbAiQjSbs",
+      "topicId": "Z1jtavBTw7U",
+      "title": "Sean Rii - Meme Tonight (Official Music Video)",
+      "url": "https://www.youtube.com/watch?v=Z1jtavBTw7U",
       "metrics": {
-        "views": 66442,
-        "likes": 5186,
-        "comments": 438
+        "views": 319194,
+        "likes": 6797,
+        "comments": 260
       },
       "category": "10",
       "regionCode": "US",
-      "timestamp": "2026-12-19T05:14:33.543Z",
-      "fetchedAt": "2026-12-19T05:14:33.544Z",
-      "views": 66442
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "4te6s0FuVtU",
-      "title": "Pledge Allegiance",
-      "url": "https://www.youtube.com/watch?v=4te6s0FuVtU",
-      "metrics": {
-        "views": 65738,
-        "likes": 3141,
-        "comments": 8
-      },
-      "category": "10",
-      "regionCode": "US",
-      "timestamp": "2026-12-19T05:14:33.543Z",
-      "fetchedAt": "2026-12-19T05:14:33.544Z",
-      "views": 65738
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "C0wD-cPkOjo",
-      "title": "Racin' to the Grave",
-      "url": "https://www.youtube.com/watch?v=C0wD-cPkOjo",
-      "metrics": {
-        "views": 57556,
-        "likes": 4316,
-        "comments": 0
-      },
-      "category": "10",
-      "regionCode": "US",
-      "timestamp": "2026-12-19T05:14:33.543Z",
-      "fetchedAt": "2026-12-19T05:14:33.544Z",
-      "views": 57556
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "QBN7gUlIuZo",
-      "title": "Bears-Bills hype trailer | Bears Buzz | Chicago Bears",
-      "url": "https://www.youtube.com/watch?v=QBN7gUlIuZo",
-      "metrics": {
-        "views": 45841,
-        "likes": 1367,
-        "comments": 102
-      },
-      "category": "17",
-      "regionCode": "US",
-      "timestamp": "2026-12-19T05:14:33.543Z",
-      "fetchedAt": "2026-12-19T05:14:33.544Z",
-      "views": 45841
+      "timestamp": "2026-12-19T12:10:51.428Z",
+      "fetchedAt": "2026-12-19T12:10:51.428Z",
+      "views": 319194
     },
     {
       "platform": "Youtube",
@@ -764,22 +524,278 @@
       "title": "KAGURABACHI｜Official First Trailer - Anime Coming April 3, 2027",
       "url": "https://www.youtube.com/watch?v=WKxTx5WL7nA",
       "metrics": {
-        "views": 6995,
-        "likes": 6833,
-        "comments": 59
+        "views": 275002,
+        "likes": 11413,
+        "comments": 91
       },
       "category": "1",
       "regionCode": "US",
-      "timestamp": "2026-12-19T05:14:33.543Z",
-      "fetchedAt": "2026-12-19T05:14:33.544Z",
-      "views": 6995
+      "timestamp": "2026-12-19T12:10:51.428Z",
+      "fetchedAt": "2026-12-19T12:10:51.428Z",
+      "views": 275002
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "ukC2dTCOH-E",
+      "title": "Attempting EVERY Mega Pokémon",
+      "url": "https://www.youtube.com/watch?v=ukC2dTCOH-E",
+      "metrics": {
+        "views": 248955,
+        "likes": 7485,
+        "comments": 314
+      },
+      "category": "20",
+      "regionCode": "US",
+      "timestamp": "2026-12-19T12:10:51.428Z",
+      "fetchedAt": "2026-12-19T12:10:51.428Z",
+      "views": 248955
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "aOy2eaALf9M",
+      "title": "YTB Fatt - Zai On Da OtherLine (Official Music Video)",
+      "url": "https://www.youtube.com/watch?v=aOy2eaALf9M",
+      "metrics": {
+        "views": 247287,
+        "likes": 11537,
+        "comments": 386
+      },
+      "category": "10",
+      "regionCode": "US",
+      "timestamp": "2026-12-19T12:10:51.428Z",
+      "fetchedAt": "2026-12-19T12:10:51.428Z",
+      "views": 247287
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "pquxFA0gqUQ",
+      "title": "En Tu Mente",
+      "url": "https://www.youtube.com/watch?v=pquxFA0gqUQ",
+      "metrics": {
+        "views": 213948,
+        "likes": 5398,
+        "comments": 0
+      },
+      "category": "10",
+      "regionCode": "US",
+      "timestamp": "2026-12-19T12:10:51.428Z",
+      "fetchedAt": "2026-12-19T12:10:51.428Z",
+      "views": 213948
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "Gn87IQvlQ6Y",
+      "title": "Christmas Songs Playlist🎄Top 2 Hours Christmas Songs 🎅 Best Christmas Music 2026",
+      "url": "https://www.youtube.com/watch?v=Gn87IQvlQ6Y",
+      "metrics": {
+        "views": 212158,
+        "likes": 618,
+        "comments": 29
+      },
+      "category": "10",
+      "regionCode": "US",
+      "timestamp": "2026-12-19T12:10:51.428Z",
+      "fetchedAt": "2026-12-19T12:10:51.428Z",
+      "views": 212158
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "Cls-wB8-6rE",
+      "title": "HAMLET Teaser Trailer (2026)",
+      "url": "https://www.youtube.com/watch?v=Cls-wB8-6rE",
+      "metrics": {
+        "views": 210273,
+        "likes": 12179,
+        "comments": 663
+      },
+      "category": "1",
+      "regionCode": "US",
+      "timestamp": "2026-12-19T12:10:51.428Z",
+      "fetchedAt": "2026-12-19T12:10:51.428Z",
+      "views": 210273
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "9YgGqc325RE",
+      "title": "Tyler Perry's Zatima | Season 5 Official Trailer | Paramount+",
+      "url": "https://www.youtube.com/watch?v=9YgGqc325RE",
+      "metrics": {
+        "views": 195909,
+        "likes": 1360,
+        "comments": 103
+      },
+      "category": "24",
+      "regionCode": "US",
+      "timestamp": "2026-12-19T12:10:51.428Z",
+      "fetchedAt": "2026-12-19T12:10:51.428Z",
+      "views": 195909
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "I4lgL7W_NNA",
+      "title": "Jeezy - Al Pacino (Official Music Video)",
+      "url": "https://www.youtube.com/watch?v=I4lgL7W_NNA",
+      "metrics": {
+        "views": 148596,
+        "likes": 7135,
+        "comments": 549
+      },
+      "category": "10",
+      "regionCode": "US",
+      "timestamp": "2026-12-19T12:10:51.428Z",
+      "fetchedAt": "2026-12-19T12:10:51.428Z",
+      "views": 148596
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "Hc4TxNAjoQM",
+      "title": "Avengers Doomsday SPOILER DISCUSSION - Were we wrong?",
+      "url": "https://www.youtube.com/watch?v=Hc4TxNAjoQM",
+      "metrics": {
+        "views": 124253,
+        "likes": 1836,
+        "comments": 672
+      },
+      "category": "1",
+      "regionCode": "US",
+      "timestamp": "2026-12-19T12:10:51.428Z",
+      "fetchedAt": "2026-12-19T12:10:51.428Z",
+      "views": 124253
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "bRd5TCKJFFQ",
+      "title": "Hunter Root - Racin' to the Grave (Official Audio)",
+      "url": "https://www.youtube.com/watch?v=bRd5TCKJFFQ",
+      "metrics": {
+        "views": 121687,
+        "likes": 9569,
+        "comments": 728
+      },
+      "category": "10",
+      "regionCode": "US",
+      "timestamp": "2026-12-19T12:10:51.428Z",
+      "fetchedAt": "2026-12-19T12:10:51.428Z",
+      "views": 121687
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "uVJbAiQjSbs",
+      "title": "Fredo Bang - Blame Fredo (Official Video)",
+      "url": "https://www.youtube.com/watch?v=uVJbAiQjSbs",
+      "metrics": {
+        "views": 113523,
+        "likes": 6687,
+        "comments": 552
+      },
+      "category": "10",
+      "regionCode": "US",
+      "timestamp": "2026-12-19T12:10:51.428Z",
+      "fetchedAt": "2026-12-19T12:10:51.428Z",
+      "views": 113523
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "9Nb3hEiIxv4",
+      "title": "New DELETED SCENE In Avengers Doomsday Revealed - Doctor Doom Footage",
+      "url": "https://www.youtube.com/watch?v=9Nb3hEiIxv4",
+      "metrics": {
+        "views": 109332,
+        "likes": 1014,
+        "comments": 69
+      },
+      "category": "24",
+      "regionCode": "US",
+      "timestamp": "2026-12-19T12:10:51.428Z",
+      "fetchedAt": "2026-12-19T12:10:51.428Z",
+      "views": 109332
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "5hHkXg6Dysw",
+      "title": "Yungeen Ace - Bounce Out (Official Video)",
+      "url": "https://www.youtube.com/watch?v=5hHkXg6Dysw",
+      "metrics": {
+        "views": 98903,
+        "likes": 5366,
+        "comments": 329
+      },
+      "category": "10",
+      "regionCode": "US",
+      "timestamp": "2026-12-19T12:10:51.428Z",
+      "fetchedAt": "2026-12-19T12:10:51.428Z",
+      "views": 98903
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "y_B0hPFloM0",
+      "title": "Spaceballs: The New One - Official 'The Format Awakens' Trailer (2027) Rick Moranis",
+      "url": "https://www.youtube.com/watch?v=y_B0hPFloM0",
+      "metrics": {
+        "views": 98414,
+        "likes": 1030,
+        "comments": 51
+      },
+      "category": "24",
+      "regionCode": "US",
+      "timestamp": "2026-12-19T12:10:51.428Z",
+      "fetchedAt": "2026-12-19T12:10:51.428Z",
+      "views": 98414
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "4te6s0FuVtU",
+      "title": "Pledge Allegiance",
+      "url": "https://www.youtube.com/watch?v=4te6s0FuVtU",
+      "metrics": {
+        "views": 75573,
+        "likes": 3508,
+        "comments": 8
+      },
+      "category": "10",
+      "regionCode": "US",
+      "timestamp": "2026-12-19T12:10:51.428Z",
+      "fetchedAt": "2026-12-19T12:10:51.428Z",
+      "views": 75573
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "C0wD-cPkOjo",
+      "title": "Racin' to the Grave",
+      "url": "https://www.youtube.com/watch?v=C0wD-cPkOjo",
+      "metrics": {
+        "views": 68041,
+        "likes": 4752,
+        "comments": 0
+      },
+      "category": "10",
+      "regionCode": "US",
+      "timestamp": "2026-12-19T12:10:51.428Z",
+      "fetchedAt": "2026-12-19T12:10:51.428Z",
+      "views": 68041
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "QBN7gUlIuZo",
+      "title": "Bears-Bills hype trailer | Bears Buzz | Chicago Bears",
+      "url": "https://www.youtube.com/watch?v=QBN7gUlIuZo",
+      "metrics": {
+        "views": 54824,
+        "likes": 1472,
+        "comments": 105
+      },
+      "category": "17",
+      "regionCode": "US",
+      "timestamp": "2026-12-19T12:10:51.428Z",
+      "fetchedAt": "2026-12-19T12:10:51.428Z",
+      "views": 54824
     }
   ],
   "meta": {
     "region": "US",
-    "generatedAt": "2026-12-19T05:14:34.261Z",
-    "fetchedAt": "2026-12-19T05:14:33.544Z",
-    "videoCount": 48,
+    "generatedAt": "2026-12-19T12:10:52.162Z",
+    "fetchedAt": "2026-12-19T12:10:51.428Z",
+    "videoCount": 49,
     "cached": false,
     "source": "render-backend"
   }
