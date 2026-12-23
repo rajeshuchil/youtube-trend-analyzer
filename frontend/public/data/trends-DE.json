@@ -8,35 +8,19 @@
   "data": [
     {
       "platform": "Youtube",
-      "topicId": "vKhEwAI9WzY",
-      "title": "VENOM REWORK TRAILER + SHOWCASE | Blox Fruits",
-      "url": "https://www.youtube.com/watch?v=vKhEwAI9WzY",
-      "metrics": {
-        "views": 5336025,
-        "likes": 201276,
-        "comments": 42628
-      },
-      "category": "20",
-      "regionCode": "DE",
-      "timestamp": "2026-12-22T23:08:46.608Z",
-      "fetchedAt": "2026-12-22T23:08:46.608Z",
-      "views": 5336025
-    },
-    {
-      "platform": "Youtube",
       "topicId": "vCSXGgZgC1g",
       "title": "The Legend of Zelda (Movie) Direct 12.22.2026",
       "url": "https://www.youtube.com/watch?v=vCSXGgZgC1g",
       "metrics": {
-        "views": 3582818,
-        "likes": 118687,
-        "comments": 8165
+        "views": 4034593,
+        "likes": 126909,
+        "comments": 8822
       },
       "category": "1",
       "regionCode": "DE",
-      "timestamp": "2026-12-22T23:08:46.608Z",
-      "fetchedAt": "2026-12-22T23:08:46.608Z",
-      "views": 3582818
+      "timestamp": "2026-12-23T06:02:20.189Z",
+      "fetchedAt": "2026-12-23T06:02:20.189Z",
+      "views": 4034593
     },
     {
       "platform": "Youtube",
@@ -44,15 +28,15 @@
       "title": "ILLIT (아일릿) 'Pop (Holiday Ver.)' Special Film",
       "url": "https://www.youtube.com/watch?v=9kWvsMCzyCU",
       "metrics": {
-        "views": 1865249,
-        "likes": 157833,
-        "comments": 15062
+        "views": 2667051,
+        "likes": 193917,
+        "comments": 17289
       },
       "category": "10",
       "regionCode": "DE",
-      "timestamp": "2026-12-22T23:08:46.608Z",
-      "fetchedAt": "2026-12-22T23:08:46.608Z",
-      "views": 1865249
+      "timestamp": "2026-12-23T06:02:20.189Z",
+      "fetchedAt": "2026-12-23T06:02:20.189Z",
+      "views": 2667051
     },
     {
       "platform": "Youtube",
@@ -60,15 +44,15 @@
       "title": "The Pitt Season 3 | Official Trailer | HBO Max",
       "url": "https://www.youtube.com/watch?v=uGHNo4WRhe8",
       "metrics": {
-        "views": 1678382,
-        "likes": 24074,
-        "comments": 983
+        "views": 1860464,
+        "likes": 25282,
+        "comments": 1019
       },
       "category": "24",
       "regionCode": "DE",
-      "timestamp": "2026-12-22T23:08:46.608Z",
-      "fetchedAt": "2026-12-22T23:08:46.608Z",
-      "views": 1678382
+      "timestamp": "2026-12-23T06:02:20.189Z",
+      "fetchedAt": "2026-12-23T06:02:20.189Z",
+      "views": 1860464
     },
     {
       "platform": "Youtube",
@@ -76,15 +60,15 @@
       "title": "José Feliciano - Feliz Navidad (Letra/Lyrics)",
       "url": "https://www.youtube.com/watch?v=HWVF5TjFNVY",
       "metrics": {
-        "views": 1318491,
-        "likes": 3755,
-        "comments": 166
+        "views": 1376578,
+        "likes": 3848,
+        "comments": 172
       },
       "category": "10",
       "regionCode": "DE",
-      "timestamp": "2026-12-22T23:08:46.608Z",
-      "fetchedAt": "2026-12-22T23:08:46.608Z",
-      "views": 1318491
+      "timestamp": "2026-12-23T06:02:20.189Z",
+      "fetchedAt": "2026-12-23T06:02:20.189Z",
+      "views": 1376578
     },
     {
       "platform": "Youtube",
@@ -92,15 +76,15 @@
       "title": "Lee Know \"KNOW\" Trailer",
       "url": "https://www.youtube.com/watch?v=m9c_FyYgxcQ",
       "metrics": {
-        "views": 1049431,
-        "likes": 218569,
-        "comments": 13912
+        "views": 1358885,
+        "likes": 248262,
+        "comments": 15023
       },
       "category": "10",
       "regionCode": "DE",
-      "timestamp": "2026-12-22T23:08:46.608Z",
-      "fetchedAt": "2026-12-22T23:08:46.608Z",
-      "views": 1049431
+      "timestamp": "2026-12-23T06:02:20.189Z",
+      "fetchedAt": "2026-12-23T06:02:20.189Z",
+      "views": 1358885
     },
     {
       "platform": "Youtube",
@@ -108,15 +92,31 @@
       "title": "Dirge of Morkai | Christmas Vignette | Warhammer 40,000",
       "url": "https://www.youtube.com/watch?v=RTcyIIk0swU",
       "metrics": {
-        "views": 893137,
-        "likes": 24334,
-        "comments": 1573
+        "views": 973211,
+        "likes": 25558,
+        "comments": 1653
       },
       "category": "20",
       "regionCode": "DE",
-      "timestamp": "2026-12-22T23:08:46.608Z",
-      "fetchedAt": "2026-12-22T23:08:46.608Z",
-      "views": 893137
+      "timestamp": "2026-12-23T06:02:20.189Z",
+      "fetchedAt": "2026-12-23T06:02:20.189Z",
+      "views": 973211
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "Eq6VexgRK3Y",
+      "title": "NEW KING OF CHESS.",
+      "url": "https://www.youtube.com/watch?v=Eq6VexgRK3Y",
+      "metrics": {
+        "views": 901345,
+        "likes": 23724,
+        "comments": 2460
+      },
+      "category": "24",
+      "regionCode": "DE",
+      "timestamp": "2026-12-23T06:02:20.189Z",
+      "fetchedAt": "2026-12-23T06:02:20.189Z",
+      "views": 901345
     },
     {
       "platform": "Youtube",
@@ -124,15 +124,31 @@
       "title": "Ebru Gündeş - Gençliğimde Gel (Lyric Video)",
       "url": "https://www.youtube.com/watch?v=tLX7kpBQp-4",
       "metrics": {
-        "views": 601136,
-        "likes": 8695,
-        "comments": 1109
+        "views": 620347,
+        "likes": 8854,
+        "comments": 1112
       },
       "category": "10",
       "regionCode": "DE",
-      "timestamp": "2026-12-22T23:08:46.608Z",
-      "fetchedAt": "2026-12-22T23:08:46.608Z",
-      "views": 601136
+      "timestamp": "2026-12-23T06:02:20.189Z",
+      "fetchedAt": "2026-12-23T06:02:20.189Z",
+      "views": 620347
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "7nvgbJi1cqE",
+      "title": "AVENGERS DOOMSDAY Deleted Scenes | Original Version | RussoCut Breakdown",
+      "url": "https://www.youtube.com/watch?v=7nvgbJi1cqE",
+      "metrics": {
+        "views": 568307,
+        "likes": 10800,
+        "comments": 842
+      },
+      "category": "24",
+      "regionCode": "DE",
+      "timestamp": "2026-12-23T06:02:20.189Z",
+      "fetchedAt": "2026-12-23T06:02:20.189Z",
+      "views": 568307
     },
     {
       "platform": "Youtube",
@@ -140,15 +156,15 @@
       "title": "Ahsoka Seizoen 2 | Teaser Trailer | Disney+",
       "url": "https://www.youtube.com/watch?v=Nou2bKvp56I",
       "metrics": {
-        "views": 404672,
-        "likes": 3227,
-        "comments": 132
+        "views": 432932,
+        "likes": 3450,
+        "comments": 135
       },
       "category": "22",
       "regionCode": "DE",
-      "timestamp": "2026-12-22T23:08:46.608Z",
-      "fetchedAt": "2026-12-22T23:08:46.608Z",
-      "views": 404672
+      "timestamp": "2026-12-23T06:02:20.189Z",
+      "fetchedAt": "2026-12-23T06:02:20.189Z",
+      "views": 432932
     },
     {
       "platform": "Youtube",
@@ -156,95 +172,15 @@
       "title": "Star Wars Ahsoka Season 2 | Official Full Trailer 2 | Disney+",
       "url": "https://www.youtube.com/watch?v=b7IUfp_O-FQ",
       "metrics": {
-        "views": 340238,
-        "likes": 3816,
-        "comments": 215
+        "views": 370212,
+        "likes": 4069,
+        "comments": 233
       },
       "category": "1",
       "regionCode": "DE",
-      "timestamp": "2026-12-22T23:08:46.608Z",
-      "fetchedAt": "2026-12-22T23:08:46.608Z",
-      "views": 340238
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "JsDM6YcqUy4",
-      "title": "Helene Fischer - Was Hast Du Mit Mir Gemacht (Live bei The Voice of Germany 2026)",
-      "url": "https://www.youtube.com/watch?v=JsDM6YcqUy4",
-      "metrics": {
-        "views": 321731,
-        "likes": 1391,
-        "comments": 81
-      },
-      "category": "10",
-      "regionCode": "DE",
-      "timestamp": "2026-12-22T23:08:46.608Z",
-      "fetchedAt": "2026-12-22T23:08:46.608Z",
-      "views": 321731
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "weTwabHSaX8",
-      "title": "Danmark (Live Concert Edition) -  Danish Viking Anthem",
-      "url": "https://www.youtube.com/watch?v=weTwabHSaX8",
-      "metrics": {
-        "views": 316951,
-        "likes": 3423,
-        "comments": 119
-      },
-      "category": "10",
-      "regionCode": "DE",
-      "timestamp": "2026-12-22T23:08:46.608Z",
-      "fetchedAt": "2026-12-22T23:08:46.608Z",
-      "views": 316951
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "ziDPCm4W-yw",
-      "title": "Vivi Davvero | Italian Deep House Afro House 2026 | DeepBlend",
-      "url": "https://www.youtube.com/watch?v=ziDPCm4W-yw",
-      "metrics": {
-        "views": 305870,
-        "likes": 846,
-        "comments": 8
-      },
-      "category": "10",
-      "regionCode": "DE",
-      "timestamp": "2026-12-22T23:08:46.608Z",
-      "fetchedAt": "2026-12-22T23:08:46.608Z",
-      "views": 305870
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "Qc8Pp4KJUpY",
-      "title": "THE LEGEND OF ZELDA Trailer German Deutsch (2027)",
-      "url": "https://www.youtube.com/watch?v=Qc8Pp4KJUpY",
-      "metrics": {
-        "views": 285785,
-        "likes": 6334,
-        "comments": 724
-      },
-      "category": "24",
-      "regionCode": "DE",
-      "timestamp": "2026-12-22T23:08:46.608Z",
-      "fetchedAt": "2026-12-22T23:08:46.608Z",
-      "views": 285785
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "ggBuwoI0ln8",
-      "title": "Houssem Najai feat. Imael Angel – Da Da Da (Bad Times Remix) | Jamaican Arabic Afro House",
-      "url": "https://www.youtube.com/watch?v=ggBuwoI0ln8",
-      "metrics": {
-        "views": 249636,
-        "likes": 1575,
-        "comments": 27
-      },
-      "category": "10",
-      "regionCode": "DE",
-      "timestamp": "2026-12-22T23:08:46.608Z",
-      "fetchedAt": "2026-12-22T23:08:46.608Z",
-      "views": 249636
+      "timestamp": "2026-12-23T06:02:20.189Z",
+      "fetchedAt": "2026-12-23T06:02:20.189Z",
+      "views": 370212
     },
     {
       "platform": "Youtube",
@@ -252,15 +188,95 @@
       "title": "Psyco M - L'EXORCISTE",
       "url": "https://www.youtube.com/watch?v=DOOCGCxGMPc",
       "metrics": {
-        "views": 240208,
-        "likes": 20709,
-        "comments": 4457
+        "views": 354100,
+        "likes": 23022,
+        "comments": 4828
       },
       "category": "20",
       "regionCode": "DE",
-      "timestamp": "2026-12-22T23:08:46.608Z",
-      "fetchedAt": "2026-12-22T23:08:46.608Z",
-      "views": 240208
+      "timestamp": "2026-12-23T06:02:20.189Z",
+      "fetchedAt": "2026-12-23T06:02:20.189Z",
+      "views": 354100
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "Qc8Pp4KJUpY",
+      "title": "THE LEGEND OF ZELDA Trailer German Deutsch (2027)",
+      "url": "https://www.youtube.com/watch?v=Qc8Pp4KJUpY",
+      "metrics": {
+        "views": 348648,
+        "likes": 6898,
+        "comments": 789
+      },
+      "category": "24",
+      "regionCode": "DE",
+      "timestamp": "2026-12-23T06:02:20.189Z",
+      "fetchedAt": "2026-12-23T06:02:20.189Z",
+      "views": 348648
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "weTwabHSaX8",
+      "title": "Danmark (Live Concert Edition) -  Danish Viking Anthem",
+      "url": "https://www.youtube.com/watch?v=weTwabHSaX8",
+      "metrics": {
+        "views": 334553,
+        "likes": 3540,
+        "comments": 121
+      },
+      "category": "10",
+      "regionCode": "DE",
+      "timestamp": "2026-12-23T06:02:20.189Z",
+      "fetchedAt": "2026-12-23T06:02:20.189Z",
+      "views": 334553
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "JsDM6YcqUy4",
+      "title": "Helene Fischer - Was Hast Du Mit Mir Gemacht (Live bei The Voice of Germany 2026)",
+      "url": "https://www.youtube.com/watch?v=JsDM6YcqUy4",
+      "metrics": {
+        "views": 324950,
+        "likes": 1414,
+        "comments": 81
+      },
+      "category": "10",
+      "regionCode": "DE",
+      "timestamp": "2026-12-23T06:02:20.189Z",
+      "fetchedAt": "2026-12-23T06:02:20.189Z",
+      "views": 324950
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "ziDPCm4W-yw",
+      "title": "Vivi Davvero | Italian Deep House Afro House 2026 | DeepBlend",
+      "url": "https://www.youtube.com/watch?v=ziDPCm4W-yw",
+      "metrics": {
+        "views": 323005,
+        "likes": 901,
+        "comments": 8
+      },
+      "category": "10",
+      "regionCode": "DE",
+      "timestamp": "2026-12-23T06:02:20.189Z",
+      "fetchedAt": "2026-12-23T06:02:20.189Z",
+      "views": 323005
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "ggBuwoI0ln8",
+      "title": "Houssem Najai feat. Imael Angel – Da Da Da (Bad Times Remix) | Jamaican Arabic Afro House",
+      "url": "https://www.youtube.com/watch?v=ggBuwoI0ln8",
+      "metrics": {
+        "views": 269608,
+        "likes": 1728,
+        "comments": 27
+      },
+      "category": "10",
+      "regionCode": "DE",
+      "timestamp": "2026-12-23T06:02:20.189Z",
+      "fetchedAt": "2026-12-23T06:02:20.189Z",
+      "views": 269608
     },
     {
       "platform": "Youtube",
@@ -268,31 +284,15 @@
       "title": "The Legend of Zelda – Offizieller Trailer",
       "url": "https://www.youtube.com/watch?v=SyTQvg4zZCE",
       "metrics": {
-        "views": 229634,
-        "likes": 7797,
-        "comments": 808
+        "views": 268011,
+        "likes": 8219,
+        "comments": 858
       },
       "category": "20",
       "regionCode": "DE",
-      "timestamp": "2026-12-22T23:08:46.608Z",
-      "fetchedAt": "2026-12-22T23:08:46.608Z",
-      "views": 229634
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "ZA6OYNPVPNE",
-      "title": "СЕРДЦЕ ТУК-ТУК ❤️ Зажигательная песня о любви! Цыганский шансон | Эдуард Мика",
-      "url": "https://www.youtube.com/watch?v=ZA6OYNPVPNE",
-      "metrics": {
-        "views": 228140,
-        "likes": 1081,
-        "comments": 47
-      },
-      "category": "10",
-      "regionCode": "DE",
-      "timestamp": "2026-12-22T23:08:46.608Z",
-      "fetchedAt": "2026-12-22T23:08:46.608Z",
-      "views": 228140
+      "timestamp": "2026-12-23T06:02:20.189Z",
+      "fetchedAt": "2026-12-23T06:02:20.189Z",
+      "views": 268011
     },
     {
       "platform": "Youtube",
@@ -300,127 +300,31 @@
       "title": "DEEP NYVUM ft. Me & U - Bloom (Official Music Video)",
       "url": "https://www.youtube.com/watch?v=YnE1ioFkWDc",
       "metrics": {
-        "views": 226984,
-        "likes": 2837,
-        "comments": 85
+        "views": 255758,
+        "likes": 3178,
+        "comments": 91
       },
       "category": "10",
       "regionCode": "DE",
-      "timestamp": "2026-12-22T23:08:46.608Z",
-      "fetchedAt": "2026-12-22T23:08:46.608Z",
-      "views": 226984
+      "timestamp": "2026-12-23T06:02:20.189Z",
+      "fetchedAt": "2026-12-23T06:02:20.189Z",
+      "views": 255758
     },
     {
       "platform": "Youtube",
-      "topicId": "HCQiOvuzJ7M",
-      "title": "The Legend of Zelda (Movie) Direct – 22/12/2026",
-      "url": "https://www.youtube.com/watch?v=HCQiOvuzJ7M",
+      "topicId": "ZA6OYNPVPNE",
+      "title": "СЕРДЦЕ ТУК-ТУК ❤️ Зажигательная песня о любви! Цыганский шансон | Эдуард Мика",
+      "url": "https://www.youtube.com/watch?v=ZA6OYNPVPNE",
       "metrics": {
-        "views": 202534,
-        "likes": 3854,
-        "comments": 282
-      },
-      "category": "1",
-      "regionCode": "DE",
-      "timestamp": "2026-12-22T23:08:46.608Z",
-      "fetchedAt": "2026-12-22T23:08:46.608Z",
-      "views": 202534
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "hz-swSK3qx4",
-      "title": "ICH habe die SCHLIMMSTE TANKSTELLE 😂  | Mohi Plays",
-      "url": "https://www.youtube.com/watch?v=hz-swSK3qx4",
-      "metrics": {
-        "views": 185481,
-        "likes": 3188,
-        "comments": 308
-      },
-      "category": "22",
-      "regionCode": "DE",
-      "timestamp": "2026-12-22T23:08:46.608Z",
-      "fetchedAt": "2026-12-22T23:08:46.608Z",
-      "views": 185481
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "z18PqEoZmPs",
-      "title": "Чёрный капитал & Елена Народная - Нравишься (Elyxo Remix)",
-      "url": "https://www.youtube.com/watch?v=z18PqEoZmPs",
-      "metrics": {
-        "views": 168752,
-        "likes": 489,
-        "comments": 11
-      },
-      "category": "22",
-      "regionCode": "DE",
-      "timestamp": "2026-12-22T23:08:46.608Z",
-      "fetchedAt": "2026-12-22T23:08:46.608Z",
-      "views": 168752
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "QzoGDr9Qh9U",
-      "title": "Freya Skald – Where the North Still Calls (Cinematic Concert Live) | Epic Nordic Music",
-      "url": "https://www.youtube.com/watch?v=QzoGDr9Qh9U",
-      "metrics": {
-        "views": 159958,
-        "likes": 1962,
-        "comments": 26
+        "views": 236201,
+        "likes": 1129,
+        "comments": 49
       },
       "category": "10",
       "regionCode": "DE",
-      "timestamp": "2026-12-22T23:08:46.608Z",
-      "fetchedAt": "2026-12-22T23:08:46.608Z",
-      "views": 159958
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "qLgwaMIsdHw",
-      "title": "ZYARA – Love Was a Lie, Lie, Lie (Original Mix)",
-      "url": "https://www.youtube.com/watch?v=qLgwaMIsdHw",
-      "metrics": {
-        "views": 152081,
-        "likes": 284,
-        "comments": 5
-      },
-      "category": "10",
-      "regionCode": "DE",
-      "timestamp": "2026-12-22T23:08:46.608Z",
-      "fetchedAt": "2026-12-22T23:08:46.608Z",
-      "views": 152081
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "4NmNZL0MF_I",
-      "title": "PFOTEN VOM TISCH! | Offizieller Trailer",
-      "url": "https://www.youtube.com/watch?v=4NmNZL0MF_I",
-      "metrics": {
-        "views": 138769,
-        "likes": 100,
-        "comments": 7
-      },
-      "category": "1",
-      "regionCode": "DE",
-      "timestamp": "2026-12-22T23:08:46.608Z",
-      "fetchedAt": "2026-12-22T23:08:46.608Z",
-      "views": 138769
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "U1A9M9n1dw0",
-      "title": "CHAMPIONS",
-      "url": "https://www.youtube.com/watch?v=U1A9M9n1dw0",
-      "metrics": {
-        "views": 125405,
-        "likes": 3815,
-        "comments": 0
-      },
-      "category": "10",
-      "regionCode": "DE",
-      "timestamp": "2026-12-22T23:08:46.608Z",
-      "fetchedAt": "2026-12-22T23:08:46.608Z",
-      "views": 125405
+      "timestamp": "2026-12-23T06:02:20.189Z",
+      "fetchedAt": "2026-12-23T06:02:20.189Z",
+      "views": 236201
     },
     {
       "platform": "Youtube",
@@ -428,79 +332,111 @@
       "title": "BASTIGHG SPIELT DIE NEUE MINECRAFT VERSION (NEUES BIOM)",
       "url": "https://www.youtube.com/watch?v=hBIRn-G8KkI",
       "metrics": {
-        "views": 113310,
-        "likes": 5780,
-        "comments": 297
+        "views": 226299,
+        "likes": 7268,
+        "comments": 340
       },
       "category": "20",
       "regionCode": "DE",
-      "timestamp": "2026-12-22T23:08:46.608Z",
-      "fetchedAt": "2026-12-22T23:08:46.608Z",
-      "views": 113310
+      "timestamp": "2026-12-23T06:02:20.189Z",
+      "fetchedAt": "2026-12-23T06:02:20.189Z",
+      "views": 226299
     },
     {
       "platform": "Youtube",
-      "topicId": "JAe6oo70VGg",
-      "title": "Die LÖSUNG ist IM SPIEL! | GTA V Challenge Quiz",
-      "url": "https://www.youtube.com/watch?v=JAe6oo70VGg",
+      "topicId": "HCQiOvuzJ7M",
+      "title": "The Legend of Zelda (Movie) Direct – 22/12/2026",
+      "url": "https://www.youtube.com/watch?v=HCQiOvuzJ7M",
       "metrics": {
-        "views": 105371,
-        "likes": 4069,
-        "comments": 146
+        "views": 215194,
+        "likes": 3923,
+        "comments": 286
       },
-      "category": "24",
+      "category": "1",
       "regionCode": "DE",
-      "timestamp": "2026-12-22T23:08:46.608Z",
-      "fetchedAt": "2026-12-22T23:08:46.608Z",
-      "views": 105371
+      "timestamp": "2026-12-23T06:02:20.189Z",
+      "fetchedAt": "2026-12-23T06:02:20.189Z",
+      "views": 215194
     },
     {
       "platform": "Youtube",
-      "topicId": "X3539lUbxaI",
-      "title": "Джордан - Цък Цък / DJORDAN - CAK CAK | #official  #4k  #video #2026",
-      "url": "https://www.youtube.com/watch?v=X3539lUbxaI",
+      "topicId": "hz-swSK3qx4",
+      "title": "ICH habe die SCHLIMMSTE TANKSTELLE 😂  | Mohi Plays",
+      "url": "https://www.youtube.com/watch?v=hz-swSK3qx4",
       "metrics": {
-        "views": 95718,
-        "likes": 4025,
-        "comments": 183
+        "views": 201301,
+        "likes": 3296,
+        "comments": 311
+      },
+      "category": "22",
+      "regionCode": "DE",
+      "timestamp": "2026-12-23T06:02:20.189Z",
+      "fetchedAt": "2026-12-23T06:02:20.189Z",
+      "views": 201301
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "QzoGDr9Qh9U",
+      "title": "Freya Skald – Where the North Still Calls (Cinematic Concert Live) | Epic Nordic Music",
+      "url": "https://www.youtube.com/watch?v=QzoGDr9Qh9U",
+      "metrics": {
+        "views": 181110,
+        "likes": 2173,
+        "comments": 30
       },
       "category": "10",
       "regionCode": "DE",
-      "timestamp": "2026-12-22T23:08:46.608Z",
-      "fetchedAt": "2026-12-22T23:08:46.608Z",
-      "views": 95718
+      "timestamp": "2026-12-23T06:02:20.189Z",
+      "fetchedAt": "2026-12-23T06:02:20.189Z",
+      "views": 181110
     },
     {
       "platform": "Youtube",
-      "topicId": "42PHRDTn7nc",
-      "title": "XXL GTA 6 CHALLENGE",
-      "url": "https://www.youtube.com/watch?v=42PHRDTn7nc",
+      "topicId": "z18PqEoZmPs",
+      "title": "Чёрный капитал & Елена Народная - Нравишься (Elyxo Remix)",
+      "url": "https://www.youtube.com/watch?v=z18PqEoZmPs",
       "metrics": {
-        "views": 94745,
-        "likes": 3980,
-        "comments": 325
+        "views": 179935,
+        "likes": 525,
+        "comments": 11
       },
-      "category": "24",
+      "category": "22",
       "regionCode": "DE",
-      "timestamp": "2026-12-22T23:08:46.608Z",
-      "fetchedAt": "2026-12-22T23:08:46.608Z",
-      "views": 94745
+      "timestamp": "2026-12-23T06:02:20.189Z",
+      "fetchedAt": "2026-12-23T06:02:20.189Z",
+      "views": 179935
     },
     {
       "platform": "Youtube",
-      "topicId": "Vruvn1JHsYA",
-      "title": "YAMI will meine CREEPER FARM SPRENGEN... (YouTuber Insel 4)",
-      "url": "https://www.youtube.com/watch?v=Vruvn1JHsYA",
+      "topicId": "4NmNZL0MF_I",
+      "title": "PFOTEN VOM TISCH! | Offizieller Trailer",
+      "url": "https://www.youtube.com/watch?v=4NmNZL0MF_I",
       "metrics": {
-        "views": 88912,
-        "likes": 3636,
-        "comments": 420
+        "views": 169075,
+        "likes": 107,
+        "comments": 7
       },
-      "category": "20",
+      "category": "1",
       "regionCode": "DE",
-      "timestamp": "2026-12-22T23:08:46.608Z",
-      "fetchedAt": "2026-12-22T23:08:46.608Z",
-      "views": 88912
+      "timestamp": "2026-12-23T06:02:20.189Z",
+      "fetchedAt": "2026-12-23T06:02:20.189Z",
+      "views": 169075
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "qLgwaMIsdHw",
+      "title": "ZYARA – Love Was a Lie, Lie, Lie (Original Mix)",
+      "url": "https://www.youtube.com/watch?v=qLgwaMIsdHw",
+      "metrics": {
+        "views": 163501,
+        "likes": 300,
+        "comments": 5
+      },
+      "category": "10",
+      "regionCode": "DE",
+      "timestamp": "2026-12-23T06:02:20.189Z",
+      "fetchedAt": "2026-12-23T06:02:20.189Z",
+      "views": 163501
     },
     {
       "platform": "Youtube",
@@ -508,47 +444,79 @@
       "title": "Ren x Santa Salut - Grassroots",
       "url": "https://www.youtube.com/watch?v=7D1OS8dSgwc",
       "metrics": {
-        "views": 88261,
-        "likes": 8963,
-        "comments": 721
+        "views": 158849,
+        "likes": 11418,
+        "comments": 879
       },
       "category": "10",
       "regionCode": "DE",
-      "timestamp": "2026-12-22T23:08:46.608Z",
-      "fetchedAt": "2026-12-22T23:08:46.608Z",
-      "views": 88261
+      "timestamp": "2026-12-23T06:02:20.189Z",
+      "fetchedAt": "2026-12-23T06:02:20.189Z",
+      "views": 158849
     },
     {
       "platform": "Youtube",
-      "topicId": "OGmXvVhN1XU",
-      "title": "Wafeek Habib - AAYOUN AlGHAZALA [Official Video] (2026) / وفيق حبيب - عيون الغزالة",
-      "url": "https://www.youtube.com/watch?v=OGmXvVhN1XU",
+      "topicId": "JAe6oo70VGg",
+      "title": "Die LÖSUNG ist IM SPIEL! | GTA V Challenge Quiz",
+      "url": "https://www.youtube.com/watch?v=JAe6oo70VGg",
       "metrics": {
-        "views": 75012,
-        "likes": 8233,
-        "comments": 1638
+        "views": 140517,
+        "likes": 4649,
+        "comments": 164
+      },
+      "category": "24",
+      "regionCode": "DE",
+      "timestamp": "2026-12-23T06:02:20.189Z",
+      "fetchedAt": "2026-12-23T06:02:20.189Z",
+      "views": 140517
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "U1A9M9n1dw0",
+      "title": "CHAMPIONS",
+      "url": "https://www.youtube.com/watch?v=U1A9M9n1dw0",
+      "metrics": {
+        "views": 129089,
+        "likes": 3864,
+        "comments": 0
       },
       "category": "10",
       "regionCode": "DE",
-      "timestamp": "2026-12-22T23:08:46.608Z",
-      "fetchedAt": "2026-12-22T23:08:46.608Z",
-      "views": 75012
+      "timestamp": "2026-12-23T06:02:20.189Z",
+      "fetchedAt": "2026-12-23T06:02:20.189Z",
+      "views": 129089
     },
     {
       "platform": "Youtube",
-      "topicId": "nkaqkyxTMCw",
-      "title": "Töte niemals diesen Ragdoll..",
-      "url": "https://www.youtube.com/watch?v=nkaqkyxTMCw",
+      "topicId": "42PHRDTn7nc",
+      "title": "XXL GTA 6 CHALLENGE",
+      "url": "https://www.youtube.com/watch?v=42PHRDTn7nc",
       "metrics": {
-        "views": 73250,
-        "likes": 591,
-        "comments": 48
+        "views": 122209,
+        "likes": 4264,
+        "comments": 338
       },
-      "category": "20",
+      "category": "24",
       "regionCode": "DE",
-      "timestamp": "2026-12-22T23:08:46.608Z",
-      "fetchedAt": "2026-12-22T23:08:46.608Z",
-      "views": 73250
+      "timestamp": "2026-12-23T06:02:20.189Z",
+      "fetchedAt": "2026-12-23T06:02:20.189Z",
+      "views": 122209
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "X3539lUbxaI",
+      "title": "Джордан - Цък Цък / DJORDAN - CAK CAK | #official  #4k  #video #2026",
+      "url": "https://www.youtube.com/watch?v=X3539lUbxaI",
+      "metrics": {
+        "views": 116489,
+        "likes": 4415,
+        "comments": 217
+      },
+      "category": "10",
+      "regionCode": "DE",
+      "timestamp": "2026-12-23T06:02:20.189Z",
+      "fetchedAt": "2026-12-23T06:02:20.189Z",
+      "views": 116489
     },
     {
       "platform": "Youtube",
@@ -556,63 +524,47 @@
       "title": "Rein in den Oaken Tower KOOP-MODUS!",
       "url": "https://www.youtube.com/watch?v=sVlk5J2POBQ",
       "metrics": {
-        "views": 70654,
-        "likes": 1557,
-        "comments": 31
+        "views": 114787,
+        "likes": 1983,
+        "comments": 38
       },
       "category": "20",
       "regionCode": "DE",
-      "timestamp": "2026-12-22T23:08:46.608Z",
-      "fetchedAt": "2026-12-22T23:08:46.608Z",
-      "views": 70654
+      "timestamp": "2026-12-23T06:02:20.189Z",
+      "fetchedAt": "2026-12-23T06:02:20.189Z",
+      "views": 114787
     },
     {
       "platform": "Youtube",
-      "topicId": "P6mS3t_O8nM",
-      "title": "ich SCHENKE ALETHEA eine PVP ARENA😍(YOUTUBER INSEL 4)",
-      "url": "https://www.youtube.com/watch?v=P6mS3t_O8nM",
+      "topicId": "OGmXvVhN1XU",
+      "title": "Wafeek Habib - AAYOUN AlGHAZALA [Official Video] (2026) / وفيق حبيب - عيون الغزالة",
+      "url": "https://www.youtube.com/watch?v=OGmXvVhN1XU",
       "metrics": {
-        "views": 70294,
-        "likes": 2170,
-        "comments": 292
+        "views": 114267,
+        "likes": 9575,
+        "comments": 1840
       },
-      "category": "20",
+      "category": "10",
       "regionCode": "DE",
-      "timestamp": "2026-12-22T23:08:46.608Z",
-      "fetchedAt": "2026-12-22T23:08:46.608Z",
-      "views": 70294
+      "timestamp": "2026-12-23T06:02:20.189Z",
+      "fetchedAt": "2026-12-23T06:02:20.189Z",
+      "views": 114267
     },
     {
       "platform": "Youtube",
-      "topicId": "mpf5W5YhEfI",
-      "title": "Ich tue so als wäre ICH ein NOOB in +1 SCARY EVOLUTION!",
-      "url": "https://www.youtube.com/watch?v=mpf5W5YhEfI",
+      "topicId": "Vruvn1JHsYA",
+      "title": "YAMI will meine CREEPER FARM SPRENGEN... (YouTuber Insel 4)",
+      "url": "https://www.youtube.com/watch?v=Vruvn1JHsYA",
       "metrics": {
-        "views": 66462,
-        "likes": 651,
-        "comments": 47
+        "views": 98489,
+        "likes": 3773,
+        "comments": 425
       },
       "category": "20",
       "regionCode": "DE",
-      "timestamp": "2026-12-22T23:08:46.608Z",
-      "fetchedAt": "2026-12-22T23:08:46.608Z",
-      "views": 66462
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "dUL_KOb5WsU",
-      "title": "Der BRUCH nach dem DISCARD… 😂💀 Winter Wildcards Hell Spin DISCARD Battle ❄️",
-      "url": "https://www.youtube.com/watch?v=dUL_KOb5WsU",
-      "metrics": {
-        "views": 63102,
-        "likes": 3014,
-        "comments": 35
-      },
-      "category": "20",
-      "regionCode": "DE",
-      "timestamp": "2026-12-22T23:08:46.608Z",
-      "fetchedAt": "2026-12-22T23:08:46.608Z",
-      "views": 63102
+      "timestamp": "2026-12-23T06:02:20.189Z",
+      "fetchedAt": "2026-12-23T06:02:20.189Z",
+      "views": 98489
     },
     {
       "platform": "Youtube",
@@ -620,15 +572,15 @@
       "title": "EXPLOSIVE WEIHNACHTEN IN GTA RP",
       "url": "https://www.youtube.com/watch?v=l9i44D08X5k",
       "metrics": {
-        "views": 55595,
-        "likes": 3201,
-        "comments": 84
+        "views": 85160,
+        "likes": 3843,
+        "comments": 94
       },
       "category": "20",
       "regionCode": "DE",
-      "timestamp": "2026-12-22T23:08:46.608Z",
-      "fetchedAt": "2026-12-22T23:08:46.608Z",
-      "views": 55595
+      "timestamp": "2026-12-23T06:02:20.189Z",
+      "fetchedAt": "2026-12-23T06:02:20.189Z",
+      "views": 85160
     },
     {
       "platform": "Youtube",
@@ -636,47 +588,47 @@
       "title": "RAF CAMORA & BONEZ x MAXWELL - CHAMPIONS",
       "url": "https://www.youtube.com/watch?v=Bq1eMf_ly5E",
       "metrics": {
-        "views": 52292,
-        "likes": 3698,
-        "comments": 249
+        "views": 81954,
+        "likes": 4398,
+        "comments": 276
       },
       "category": "10",
       "regionCode": "DE",
-      "timestamp": "2026-12-22T23:08:46.608Z",
-      "fetchedAt": "2026-12-22T23:08:46.608Z",
-      "views": 52292
+      "timestamp": "2026-12-23T06:02:20.189Z",
+      "fetchedAt": "2026-12-23T06:02:20.189Z",
+      "views": 81954
     },
     {
       "platform": "Youtube",
-      "topicId": "2zLWzAsk76o",
-      "title": "Jumanji: Open World – Spot Joy Deutsch (Kinostart: 23.12.2026)",
-      "url": "https://www.youtube.com/watch?v=2zLWzAsk76o",
+      "topicId": "nkaqkyxTMCw",
+      "title": "Töte niemals diesen Ragdoll..",
+      "url": "https://www.youtube.com/watch?v=nkaqkyxTMCw",
       "metrics": {
-        "views": 49323,
-        "likes": 27,
-        "comments": 0
+        "views": 78277,
+        "likes": 608,
+        "comments": 48
       },
-      "category": "1",
+      "category": "20",
       "regionCode": "DE",
-      "timestamp": "2026-12-22T23:08:46.608Z",
-      "fetchedAt": "2026-12-22T23:08:46.608Z",
-      "views": 49323
+      "timestamp": "2026-12-23T06:02:20.189Z",
+      "fetchedAt": "2026-12-23T06:02:20.189Z",
+      "views": 78277
     },
     {
       "platform": "Youtube",
-      "topicId": "A-NzRucc-MQ",
-      "title": "THE PITT Staffel 3 Trailer German Deutsch (2027) Noah Wyle",
-      "url": "https://www.youtube.com/watch?v=A-NzRucc-MQ",
+      "topicId": "P6mS3t_O8nM",
+      "title": "ich SCHENKE ALETHEA eine PVP ARENA😍(YOUTUBER INSEL 4)",
+      "url": "https://www.youtube.com/watch?v=P6mS3t_O8nM",
       "metrics": {
-        "views": 46899,
-        "likes": 115,
-        "comments": 13
+        "views": 74529,
+        "likes": 2213,
+        "comments": 295
       },
-      "category": "24",
+      "category": "20",
       "regionCode": "DE",
-      "timestamp": "2026-12-22T23:08:46.608Z",
-      "fetchedAt": "2026-12-22T23:08:46.608Z",
-      "views": 46899
+      "timestamp": "2026-12-23T06:02:20.189Z",
+      "fetchedAt": "2026-12-23T06:02:20.189Z",
+      "views": 74529
     },
     {
       "platform": "Youtube",
@@ -684,15 +636,31 @@
       "title": "Ich KAUFE DAS BESTE MESSER und KEINER LACHT MEHR! im Messer Simulator",
       "url": "https://www.youtube.com/watch?v=8Njl5QGRAm4",
       "metrics": {
-        "views": 46587,
-        "likes": 1897,
-        "comments": 63
+        "views": 71738,
+        "likes": 2245,
+        "comments": 65
       },
       "category": "20",
       "regionCode": "DE",
-      "timestamp": "2026-12-22T23:08:46.608Z",
-      "fetchedAt": "2026-12-22T23:08:46.608Z",
-      "views": 46587
+      "timestamp": "2026-12-23T06:02:20.189Z",
+      "fetchedAt": "2026-12-23T06:02:20.189Z",
+      "views": 71738
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "mpf5W5YhEfI",
+      "title": "Ich tue so als wäre ICH ein NOOB in +1 SCARY EVOLUTION!",
+      "url": "https://www.youtube.com/watch?v=mpf5W5YhEfI",
+      "metrics": {
+        "views": 69945,
+        "likes": 670,
+        "comments": 48
+      },
+      "category": "20",
+      "regionCode": "DE",
+      "timestamp": "2026-12-23T06:02:20.189Z",
+      "fetchedAt": "2026-12-23T06:02:20.189Z",
+      "views": 69945
     },
     {
       "platform": "Youtube",
@@ -700,15 +668,15 @@
       "title": "JEDER EINZELNE HALM MUSS STERBEN | Unharvest",
       "url": "https://www.youtube.com/watch?v=JYFyNjhA5u8",
       "metrics": {
-        "views": 44071,
-        "likes": 1357,
-        "comments": 52
+        "views": 69351,
+        "likes": 1608,
+        "comments": 62
       },
       "category": "20",
       "regionCode": "DE",
-      "timestamp": "2026-12-22T23:08:46.608Z",
-      "fetchedAt": "2026-12-22T23:08:46.608Z",
-      "views": 44071
+      "timestamp": "2026-12-23T06:02:20.189Z",
+      "fetchedAt": "2026-12-23T06:02:20.189Z",
+      "views": 69351
     },
     {
       "platform": "Youtube",
@@ -716,15 +684,63 @@
       "title": "Immer wieder DIENSTAGS… 💀😱 Winter Wildcards HELL SPIN DISCARD ❄️",
       "url": "https://www.youtube.com/watch?v=9fjthyyI2EA",
       "metrics": {
-        "views": 41949,
-        "likes": 2251,
-        "comments": 24
+        "views": 51442,
+        "likes": 2526,
+        "comments": 25
       },
       "category": "20",
       "regionCode": "DE",
-      "timestamp": "2026-12-22T23:08:46.608Z",
-      "fetchedAt": "2026-12-22T23:08:46.608Z",
-      "views": 41949
+      "timestamp": "2026-12-23T06:02:20.189Z",
+      "fetchedAt": "2026-12-23T06:02:20.189Z",
+      "views": 51442
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "A-NzRucc-MQ",
+      "title": "THE PITT Staffel 3 Trailer German Deutsch (2027) Noah Wyle",
+      "url": "https://www.youtube.com/watch?v=A-NzRucc-MQ",
+      "metrics": {
+        "views": 50858,
+        "likes": 119,
+        "comments": 13
+      },
+      "category": "24",
+      "regionCode": "DE",
+      "timestamp": "2026-12-23T06:02:20.189Z",
+      "fetchedAt": "2026-12-23T06:02:20.189Z",
+      "views": 50858
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "2zLWzAsk76o",
+      "title": "Jumanji: Open World – Spot Joy Deutsch (Kinostart: 23.12.2026)",
+      "url": "https://www.youtube.com/watch?v=2zLWzAsk76o",
+      "metrics": {
+        "views": 50510,
+        "likes": 28,
+        "comments": 0
+      },
+      "category": "1",
+      "regionCode": "DE",
+      "timestamp": "2026-12-23T06:02:20.189Z",
+      "fetchedAt": "2026-12-23T06:02:20.189Z",
+      "views": 50510
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "DoU5uPsYGDo",
+      "title": "Ich habe keine Pizza bestellt... | FEAR NOT: CHRISTMAS NIGHT",
+      "url": "https://www.youtube.com/watch?v=DoU5uPsYGDo",
+      "metrics": {
+        "views": 46974,
+        "likes": 1294,
+        "comments": 43
+      },
+      "category": "20",
+      "regionCode": "DE",
+      "timestamp": "2026-12-23T06:02:20.189Z",
+      "fetchedAt": "2026-12-23T06:02:20.189Z",
+      "views": 46974
     },
     {
       "platform": "Youtube",
@@ -732,15 +748,15 @@
       "title": "Von der GEBURT bis zum TOD eines VERITY in Minecraft!",
       "url": "https://www.youtube.com/watch?v=KTkTe8xR7Sg",
       "metrics": {
-        "views": 41512,
-        "likes": 871,
-        "comments": 101
+        "views": 43896,
+        "likes": 895,
+        "comments": 102
       },
       "category": "20",
       "regionCode": "DE",
-      "timestamp": "2026-12-22T23:08:46.608Z",
-      "fetchedAt": "2026-12-22T23:08:46.608Z",
-      "views": 41512
+      "timestamp": "2026-12-23T06:02:20.189Z",
+      "fetchedAt": "2026-12-23T06:02:20.189Z",
+      "views": 43896
     },
     {
       "platform": "Youtube",
@@ -748,31 +764,15 @@
       "title": "Der SCHLIMMSTE Geburtstag meines Lebens… 😱",
       "url": "https://www.youtube.com/watch?v=0Sh2BDmEmm0",
       "metrics": {
-        "views": 36935,
-        "likes": 1125,
-        "comments": 437
+        "views": 41613,
+        "likes": 1167,
+        "comments": 461
       },
       "category": "22",
       "regionCode": "DE",
-      "timestamp": "2026-12-22T23:08:46.608Z",
-      "fetchedAt": "2026-12-22T23:08:46.608Z",
-      "views": 36935
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "L9qvowYMxNE",
-      "title": "Neuer AHSOKA STAFFEL 2 TRAILER!",
-      "url": "https://www.youtube.com/watch?v=L9qvowYMxNE",
-      "metrics": {
-        "views": 35062,
-        "likes": 637,
-        "comments": 55
-      },
-      "category": "24",
-      "regionCode": "DE",
-      "timestamp": "2026-12-22T23:08:46.608Z",
-      "fetchedAt": "2026-12-22T23:08:46.608Z",
-      "views": 35062
+      "timestamp": "2026-12-23T06:02:20.189Z",
+      "fetchedAt": "2026-12-23T06:02:20.189Z",
+      "views": 41613
     },
     {
       "platform": "Youtube",
@@ -780,15 +780,15 @@
       "title": "Не виновен",
       "url": "https://www.youtube.com/watch?v=nnCr5Aufuw8",
       "metrics": {
-        "views": 11888,
-        "likes": 313,
+        "views": 18548,
+        "likes": 466,
         "comments": 0
       },
       "category": "10",
       "regionCode": "DE",
-      "timestamp": "2026-12-22T23:08:46.608Z",
-      "fetchedAt": "2026-12-22T23:08:46.608Z",
-      "views": 11888
+      "timestamp": "2026-12-23T06:02:20.189Z",
+      "fetchedAt": "2026-12-23T06:02:20.189Z",
+      "views": 18548
     },
     {
       "platform": "Youtube",
@@ -796,21 +796,21 @@
       "title": "HAPE KERKELING – PFOTEN VOM TISCH | Teaser Trailer",
       "url": "https://www.youtube.com/watch?v=-xhZw-OcDoY",
       "metrics": {
-        "views": 5109,
-        "likes": 4,
+        "views": 8855,
+        "likes": 5,
         "comments": 0
       },
       "category": "1",
       "regionCode": "DE",
-      "timestamp": "2026-12-22T23:08:46.608Z",
-      "fetchedAt": "2026-12-22T23:08:46.608Z",
-      "views": 5109
+      "timestamp": "2026-12-23T06:02:20.189Z",
+      "fetchedAt": "2026-12-23T06:02:20.189Z",
+      "views": 8855
     }
   ],
   "meta": {
     "region": "DE",
-    "generatedAt": "2026-12-22T23:08:47.206Z",
-    "fetchedAt": "2026-12-22T23:08:46.608Z",
+    "generatedAt": "2026-12-23T06:02:20.736Z",
+    "fetchedAt": "2026-12-23T06:02:20.189Z",
     "videoCount": 50,
     "cached": false,
     "source": "render-backend"
