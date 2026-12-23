@@ -4,7 +4,7 @@
   "refreshed": true,
   "page": 1,
   "limit": 50,
-  "count": 47,
+  "count": 46,
   "data": [
     {
       "platform": "Youtube",
@@ -12,63 +12,15 @@
       "title": "The Legend of Zelda – Official Trailer",
       "url": "https://www.youtube.com/watch?v=nij2SeF120M",
       "metrics": {
-        "views": 12301360,
-        "likes": 351278,
-        "comments": 32410
+        "views": 13787839,
+        "likes": 378269,
+        "comments": 34766
       },
       "category": "1",
       "regionCode": "US",
-      "timestamp": "2026-12-23T13:51:11.573Z",
-      "fetchedAt": "2026-12-23T13:51:11.573Z",
-      "views": 12301360
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "vKhEwAI9WzY",
-      "title": "VENOM REWORK TRAILER + SHOWCASE | Blox Fruits",
-      "url": "https://www.youtube.com/watch?v=vKhEwAI9WzY",
-      "metrics": {
-        "views": 6052926,
-        "likes": 212498,
-        "comments": 44868
-      },
-      "category": "20",
-      "regionCode": "US",
-      "timestamp": "2026-12-23T13:51:11.573Z",
-      "fetchedAt": "2026-12-23T13:51:11.573Z",
-      "views": 6052926
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "lD4hM0P7hBI",
-      "title": "Minecraft Speedrunner VS 6 Hunters FINALE REMATCH",
-      "url": "https://www.youtube.com/watch?v=lD4hM0P7hBI",
-      "metrics": {
-        "views": 5803017,
-        "likes": 201512,
-        "comments": 7717
-      },
-      "category": "20",
-      "regionCode": "US",
-      "timestamp": "2026-12-23T13:51:11.573Z",
-      "fetchedAt": "2026-12-23T13:51:11.573Z",
-      "views": 5803017
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "VnK2QEnDGjw",
-      "title": "irl stream in Singapore 🇸🇬",
-      "url": "https://www.youtube.com/watch?v=VnK2QEnDGjw",
-      "metrics": {
-        "views": 4584090,
-        "likes": 69638,
-        "comments": 464
-      },
-      "category": "20",
-      "regionCode": "US",
-      "timestamp": "2026-12-23T13:51:11.573Z",
-      "fetchedAt": "2026-12-23T13:51:11.573Z",
-      "views": 4584090
+      "timestamp": "2026-12-23T22:58:01.883Z",
+      "fetchedAt": "2026-12-23T22:58:01.894Z",
+      "views": 13787839
     },
     {
       "platform": "Youtube",
@@ -76,15 +28,31 @@
       "title": "ILLIT (아일릿) 'Pop (Holiday Ver.)' Special Film",
       "url": "https://www.youtube.com/watch?v=9kWvsMCzyCU",
       "metrics": {
-        "views": 3650294,
-        "likes": 233365,
-        "comments": 19380
+        "views": 4669561,
+        "likes": 263984,
+        "comments": 20866
       },
       "category": "10",
       "regionCode": "US",
-      "timestamp": "2026-12-23T13:51:11.573Z",
-      "fetchedAt": "2026-12-23T13:51:11.573Z",
-      "views": 3650294
+      "timestamp": "2026-12-23T22:58:01.883Z",
+      "fetchedAt": "2026-12-23T22:58:01.894Z",
+      "views": 4669561
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "4uzj1c_PFMM",
+      "title": "ANYTHING BUT GHOSTS - Official Trailer [HD] - Only In Theaters May 7",
+      "url": "https://www.youtube.com/watch?v=4uzj1c_PFMM",
+      "metrics": {
+        "views": 3863937,
+        "likes": 47677,
+        "comments": 2237
+      },
+      "category": "1",
+      "regionCode": "US",
+      "timestamp": "2026-12-23T22:58:01.883Z",
+      "fetchedAt": "2026-12-23T22:58:01.894Z",
+      "views": 3863937
     },
     {
       "platform": "Youtube",
@@ -92,95 +60,31 @@
       "title": "Hollow Knight: Silksong - Steelslayer Teaser",
       "url": "https://www.youtube.com/watch?v=CEJm5_Rj8VY",
       "metrics": {
-        "views": 2393121,
-        "likes": 210894,
-        "comments": 16772
+        "views": 3791920,
+        "likes": 268058,
+        "comments": 19819
       },
       "category": "20",
       "regionCode": "US",
-      "timestamp": "2026-12-23T13:51:11.573Z",
-      "fetchedAt": "2026-12-23T13:51:11.573Z",
-      "views": 2393121
+      "timestamp": "2026-12-23T22:58:01.883Z",
+      "fetchedAt": "2026-12-23T22:58:01.894Z",
+      "views": 3791920
     },
     {
       "platform": "Youtube",
-      "topicId": "uGHNo4WRhe8",
-      "title": "The Pitt Season 3 | Official Trailer | HBO Max",
-      "url": "https://www.youtube.com/watch?v=uGHNo4WRhe8",
+      "topicId": "Bj-s4G1bgDw",
+      "title": "VISA Trailer | Vintara Saradaga | Ashok Galla, Sri Gouri Priya, Rahul Vijay, Shivathmika | Udbhav",
+      "url": "https://www.youtube.com/watch?v=Bj-s4G1bgDw",
       "metrics": {
-        "views": 1967506,
-        "likes": 26047,
-        "comments": 1051
+        "views": 3649258,
+        "likes": 7243,
+        "comments": 140
       },
       "category": "24",
       "regionCode": "US",
-      "timestamp": "2026-12-23T13:51:11.573Z",
-      "fetchedAt": "2026-12-23T13:51:11.573Z",
-      "views": 1967506
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "m9c_FyYgxcQ",
-      "title": "Lee Know \"KNOW\" Trailer",
-      "url": "https://www.youtube.com/watch?v=m9c_FyYgxcQ",
-      "metrics": {
-        "views": 1582269,
-        "likes": 268426,
-        "comments": 15719
-      },
-      "category": "10",
-      "regionCode": "US",
-      "timestamp": "2026-12-23T13:51:11.573Z",
-      "fetchedAt": "2026-12-23T13:51:11.573Z",
-      "views": 1582269
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "BgRCCoRifpc",
-      "title": "Top 100 Christmas Songs of All Time 🎄 Best Christmas Music Playlist 🎅🏼 Merry Christmas Song Playlist",
-      "url": "https://www.youtube.com/watch?v=BgRCCoRifpc",
-      "metrics": {
-        "views": 1383146,
-        "likes": 2697,
-        "comments": 64
-      },
-      "category": "22",
-      "regionCode": "US",
-      "timestamp": "2026-12-23T13:51:11.573Z",
-      "fetchedAt": "2026-12-23T13:51:11.573Z",
-      "views": 1383146
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "Eq6VexgRK3Y",
-      "title": "NEW KING OF CHESS.",
-      "url": "https://www.youtube.com/watch?v=Eq6VexgRK3Y",
-      "metrics": {
-        "views": 1374158,
-        "likes": 32340,
-        "comments": 2923
-      },
-      "category": "24",
-      "regionCode": "US",
-      "timestamp": "2026-12-23T13:51:11.573Z",
-      "fetchedAt": "2026-12-23T13:51:11.573Z",
-      "views": 1374158
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "ZxTSQMxZw88",
-      "title": "🔴LIVE | TESTICULAR-TASTIC PARTY GAMES | GOOSE GOOSE DUCK | Delirious x John x Winnie | #BUNGULATE",
-      "url": "https://www.youtube.com/watch?v=ZxTSQMxZw88",
-      "metrics": {
-        "views": 1189413,
-        "likes": 9931,
-        "comments": 44
-      },
-      "category": "20",
-      "regionCode": "US",
-      "timestamp": "2026-12-23T13:51:11.573Z",
-      "fetchedAt": "2026-12-23T13:51:11.573Z",
-      "views": 1189413
+      "timestamp": "2026-12-23T22:58:01.883Z",
+      "fetchedAt": "2026-12-23T22:58:01.894Z",
+      "views": 3649258
     },
     {
       "platform": "Youtube",
@@ -188,31 +92,63 @@
       "title": "FREE FARM PASS! Already Have It? Get 3 FREE Crates!",
       "url": "https://www.youtube.com/watch?v=gJpOpYnxREI",
       "metrics": {
-        "views": 899131,
-        "likes": 19339,
-        "comments": 724
+        "views": 2333814,
+        "likes": 26750,
+        "comments": 1026
       },
       "category": "20",
       "regionCode": "US",
-      "timestamp": "2026-12-23T13:51:11.573Z",
-      "fetchedAt": "2026-12-23T13:51:11.573Z",
-      "views": 899131
+      "timestamp": "2026-12-23T22:58:01.883Z",
+      "fetchedAt": "2026-12-23T22:58:01.894Z",
+      "views": 2333814
     },
     {
       "platform": "Youtube",
-      "topicId": "7nvgbJi1cqE",
-      "title": "AVENGERS DOOMSDAY Deleted Scenes | Original Version | RussoCut Breakdown",
-      "url": "https://www.youtube.com/watch?v=7nvgbJi1cqE",
+      "topicId": "uGHNo4WRhe8",
+      "title": "The Pitt Season 3 | Official Trailer | HBO Max",
+      "url": "https://www.youtube.com/watch?v=uGHNo4WRhe8",
       "metrics": {
-        "views": 803003,
-        "likes": 13517,
-        "comments": 1015
+        "views": 2081641,
+        "likes": 26907,
+        "comments": 1060
       },
       "category": "24",
       "regionCode": "US",
-      "timestamp": "2026-12-23T13:51:11.573Z",
-      "fetchedAt": "2026-12-23T13:51:11.573Z",
-      "views": 803003
+      "timestamp": "2026-12-23T22:58:01.883Z",
+      "fetchedAt": "2026-12-23T22:58:01.894Z",
+      "views": 2081641
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "m9c_FyYgxcQ",
+      "title": "Lee Know \"KNOW\" Trailer",
+      "url": "https://www.youtube.com/watch?v=m9c_FyYgxcQ",
+      "metrics": {
+        "views": 1794836,
+        "likes": 285481,
+        "comments": 16184
+      },
+      "category": "10",
+      "regionCode": "US",
+      "timestamp": "2026-12-23T22:58:01.883Z",
+      "fetchedAt": "2026-12-23T22:58:01.894Z",
+      "views": 1794836
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "ZxTSQMxZw88",
+      "title": "🔴LIVE | TESTICULAR-TASTIC PARTY GAMES | GOOSE GOOSE DUCK | Delirious x John x Winnie | #BUNGULATE",
+      "url": "https://www.youtube.com/watch?v=ZxTSQMxZw88",
+      "metrics": {
+        "views": 1253727,
+        "likes": 10411,
+        "comments": 114
+      },
+      "category": "20",
+      "regionCode": "US",
+      "timestamp": "2026-12-23T22:58:01.883Z",
+      "fetchedAt": "2026-12-23T22:58:01.894Z",
+      "views": 1253727
     },
     {
       "platform": "Youtube",
@@ -220,79 +156,63 @@
       "title": "Clave Especial - SIETE [Video Oficial]",
       "url": "https://www.youtube.com/watch?v=aS5KnnQosKY",
       "metrics": {
-        "views": 791708,
-        "likes": 22066,
-        "comments": 768
+        "views": 1043487,
+        "likes": 25434,
+        "comments": 814
       },
       "category": "10",
       "regionCode": "US",
-      "timestamp": "2026-12-23T13:51:11.573Z",
-      "fetchedAt": "2026-12-23T13:51:11.573Z",
-      "views": 791708
+      "timestamp": "2026-12-23T22:58:01.883Z",
+      "fetchedAt": "2026-12-23T22:58:01.894Z",
+      "views": 1043487
     },
     {
       "platform": "Youtube",
-      "topicId": "Fm4WBIqAvwM",
-      "title": "Oblivion Review 1080p 60fps",
-      "url": "https://www.youtube.com/watch?v=Fm4WBIqAvwM",
+      "topicId": "7nvgbJi1cqE",
+      "title": "AVENGERS DOOMSDAY Deleted Scenes | Original Version | RussoCut Breakdown",
+      "url": "https://www.youtube.com/watch?v=7nvgbJi1cqE",
       "metrics": {
-        "views": 744606,
-        "likes": 42311,
-        "comments": 2558
-      },
-      "category": "20",
-      "regionCode": "US",
-      "timestamp": "2026-12-23T13:51:11.573Z",
-      "fetchedAt": "2026-12-23T13:51:11.573Z",
-      "views": 744606
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "vNQD-M6joOc",
-      "title": "TUESDAY NIGHT STREAM",
-      "url": "https://www.youtube.com/watch?v=vNQD-M6joOc",
-      "metrics": {
-        "views": 739300,
-        "likes": 6097,
-        "comments": 64
+        "views": 993189,
+        "likes": 15872,
+        "comments": 1152
       },
       "category": "24",
       "regionCode": "US",
-      "timestamp": "2026-12-23T13:51:11.573Z",
-      "fetchedAt": "2026-12-23T13:51:11.573Z",
-      "views": 739300
+      "timestamp": "2026-12-23T22:58:01.883Z",
+      "fetchedAt": "2026-12-23T22:58:01.894Z",
+      "views": 993189
     },
     {
       "platform": "Youtube",
-      "topicId": "KSQ1HM84Jds",
-      "title": "We Survived GILLA VR In GTA 5...",
-      "url": "https://www.youtube.com/watch?v=KSQ1HM84Jds",
+      "topicId": "Fs-sQUAFI5g",
+      "title": "The Masks took me in CHINA! (The Movie)",
+      "url": "https://www.youtube.com/watch?v=Fs-sQUAFI5g",
       "metrics": {
-        "views": 700039,
-        "likes": 7052,
-        "comments": 1052
+        "views": 928151,
+        "likes": 16950,
+        "comments": 5547
       },
-      "category": "20",
+      "category": "22",
       "regionCode": "US",
-      "timestamp": "2026-12-23T13:51:11.573Z",
-      "fetchedAt": "2026-12-23T13:51:11.573Z",
-      "views": 700039
+      "timestamp": "2026-12-23T22:58:01.883Z",
+      "fetchedAt": "2026-12-23T22:58:01.894Z",
+      "views": 928151
     },
     {
       "platform": "Youtube",
-      "topicId": "5_nprS20ihY",
-      "title": "Imitadora - Romeo Santos (Letra/Lyrics)",
-      "url": "https://www.youtube.com/watch?v=5_nprS20ihY",
+      "topicId": "_7NcHgMewJk",
+      "title": "3 Body Problem: Season 2 | Official Trailer | Netflix",
+      "url": "https://www.youtube.com/watch?v=_7NcHgMewJk",
       "metrics": {
-        "views": 583925,
-        "likes": 1955,
-        "comments": 12
+        "views": 855887,
+        "likes": 10237,
+        "comments": 981
       },
       "category": "24",
       "regionCode": "US",
-      "timestamp": "2026-12-23T13:51:11.573Z",
-      "fetchedAt": "2026-12-23T13:51:11.573Z",
-      "views": 583925
+      "timestamp": "2026-12-23T22:58:01.883Z",
+      "fetchedAt": "2026-12-23T22:58:01.894Z",
+      "views": 855887
     },
     {
       "platform": "Youtube",
@@ -300,143 +220,47 @@
       "title": "The Backrooms Threshold…",
       "url": "https://www.youtube.com/watch?v=JObLzKEdg0c",
       "metrics": {
-        "views": 564941,
-        "likes": 10527,
-        "comments": 1014
+        "views": 776967,
+        "likes": 14000,
+        "comments": 1256
       },
       "category": "20",
       "regionCode": "US",
-      "timestamp": "2026-12-23T13:51:11.573Z",
-      "fetchedAt": "2026-12-23T13:51:11.573Z",
-      "views": 564941
+      "timestamp": "2026-12-23T22:58:01.883Z",
+      "fetchedAt": "2026-12-23T22:58:01.894Z",
+      "views": 776967
     },
     {
       "platform": "Youtube",
-      "topicId": "Z1jtavBTw7U",
-      "title": "Sean Rii - Meme Tonight (Official Music Video)",
-      "url": "https://www.youtube.com/watch?v=Z1jtavBTw7U",
+      "topicId": "5_nprS20ihY",
+      "title": "Imitadora - Romeo Santos (Letra/Lyrics)",
+      "url": "https://www.youtube.com/watch?v=5_nprS20ihY",
       "metrics": {
-        "views": 502496,
-        "likes": 7947,
-        "comments": 286
+        "views": 723068,
+        "likes": 2304,
+        "comments": 15
+      },
+      "category": "24",
+      "regionCode": "US",
+      "timestamp": "2026-12-23T22:58:01.883Z",
+      "fetchedAt": "2026-12-23T22:58:01.894Z",
+      "views": 723068
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "NJI21Rwx64Y",
+      "title": "Christmas Songs Playlist 🎅 Top Christmas Songs of All Time Playlist 2026 🎄 Best Christmas Music",
+      "url": "https://www.youtube.com/watch?v=NJI21Rwx64Y",
+      "metrics": {
+        "views": 712705,
+        "likes": 1700,
+        "comments": 102
       },
       "category": "10",
       "regionCode": "US",
-      "timestamp": "2026-12-23T13:51:11.573Z",
-      "fetchedAt": "2026-12-23T13:51:11.573Z",
-      "views": 502496
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "DXU3JiDI1Ws",
-      "title": "I will fulfill every promise I’ve made.",
-      "url": "https://www.youtube.com/watch?v=DXU3JiDI1Ws",
-      "metrics": {
-        "views": 445991,
-        "likes": 13583,
-        "comments": 815
-      },
-      "category": "20",
-      "regionCode": "US",
-      "timestamp": "2026-12-23T13:51:11.573Z",
-      "fetchedAt": "2026-12-23T13:51:11.573Z",
-      "views": 445991
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "xsCAhKsOoCY",
-      "title": "SIETE",
-      "url": "https://www.youtube.com/watch?v=xsCAhKsOoCY",
-      "metrics": {
-        "views": 367638,
-        "likes": 8677,
-        "comments": 0
-      },
-      "category": "10",
-      "regionCode": "US",
-      "timestamp": "2026-12-23T13:51:11.573Z",
-      "fetchedAt": "2026-12-23T13:51:11.573Z",
-      "views": 367638
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "B1v-NryuMF8",
-      "title": "Top Christmas Songs of All Time Playlist 🎄 Best Christmas Music 2026 🎅 Christmas Songs Playlist",
-      "url": "https://www.youtube.com/watch?v=B1v-NryuMF8",
-      "metrics": {
-        "views": 336560,
-        "likes": 879,
-        "comments": 22
-      },
-      "category": "10",
-      "regionCode": "US",
-      "timestamp": "2026-12-23T13:51:11.573Z",
-      "fetchedAt": "2026-12-23T13:51:11.573Z",
-      "views": 336560
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "2RWZtIk2r08",
-      "title": "How a SKILLED TRIO Survives Modern Rust",
-      "url": "https://www.youtube.com/watch?v=2RWZtIk2r08",
-      "metrics": {
-        "views": 318817,
-        "likes": 6239,
-        "comments": 433
-      },
-      "category": "20",
-      "regionCode": "US",
-      "timestamp": "2026-12-23T13:51:11.573Z",
-      "fetchedAt": "2026-12-23T13:51:11.573Z",
-      "views": 318817
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "5rb2XUUncEo",
-      "title": "Old Time Christmas Songs 50s & 60s 🎄 Dean Martin, Bing Crosby, Frank Sinatra, Nat King Cole",
-      "url": "https://www.youtube.com/watch?v=5rb2XUUncEo",
-      "metrics": {
-        "views": 296236,
-        "likes": 1592,
-        "comments": 49
-      },
-      "category": "10",
-      "regionCode": "US",
-      "timestamp": "2026-12-23T13:51:11.573Z",
-      "fetchedAt": "2026-12-23T13:51:11.573Z",
-      "views": 296236
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "sSIvq14cqTE",
-      "title": "We Are A VERY Serious Team",
-      "url": "https://www.youtube.com/watch?v=sSIvq14cqTE",
-      "metrics": {
-        "views": 292961,
-        "likes": 5827,
-        "comments": 347
-      },
-      "category": "22",
-      "regionCode": "US",
-      "timestamp": "2026-12-23T13:51:11.573Z",
-      "fetchedAt": "2026-12-23T13:51:11.573Z",
-      "views": 292961
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "eGI9JDw-b_k",
-      "title": "The Zelda Movie Trailer Analysis",
-      "url": "https://www.youtube.com/watch?v=eGI9JDw-b_k",
-      "metrics": {
-        "views": 280042,
-        "likes": 9086,
-        "comments": 1451
-      },
-      "category": "20",
-      "regionCode": "US",
-      "timestamp": "2026-12-23T13:51:11.573Z",
-      "fetchedAt": "2026-12-23T13:51:11.573Z",
-      "views": 280042
+      "timestamp": "2026-12-23T22:58:01.883Z",
+      "fetchedAt": "2026-12-23T22:58:01.894Z",
+      "views": 712705
     },
     {
       "platform": "Youtube",
@@ -444,111 +268,255 @@
       "title": "Happier",
       "url": "https://www.youtube.com/watch?v=xwPgWT-bgLE",
       "metrics": {
-        "views": 265871,
-        "likes": 3905,
-        "comments": 42
+        "views": 663079,
+        "likes": 8178,
+        "comments": 55
       },
       "category": "10",
       "regionCode": "US",
-      "timestamp": "2026-12-23T13:51:11.573Z",
-      "fetchedAt": "2026-12-23T13:51:11.573Z",
-      "views": 265871
+      "timestamp": "2026-12-23T22:58:01.883Z",
+      "fetchedAt": "2026-12-23T22:58:01.894Z",
+      "views": 663079
     },
     {
       "platform": "Youtube",
-      "topicId": "LEvSbm62ROw",
-      "title": "Honest Trailers | Little Shop of Horrors",
-      "url": "https://www.youtube.com/watch?v=LEvSbm62ROw",
+      "topicId": "DXU3JiDI1Ws",
+      "title": "I will fulfill every promise I’ve made.",
+      "url": "https://www.youtube.com/watch?v=DXU3JiDI1Ws",
       "metrics": {
-        "views": 255489,
-        "likes": 7017,
-        "comments": 674
-      },
-      "category": "22",
-      "regionCode": "US",
-      "timestamp": "2026-12-23T13:51:11.573Z",
-      "fetchedAt": "2026-12-23T13:51:11.573Z",
-      "views": 255489
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "VPWkBnkBF2w",
-      "title": "Danganronpa 2x2 - Character Trailer",
-      "url": "https://www.youtube.com/watch?v=VPWkBnkBF2w",
-      "metrics": {
-        "views": 250131,
-        "likes": 13385,
-        "comments": 1260
+        "views": 608865,
+        "likes": 17764,
+        "comments": 944
       },
       "category": "20",
       "regionCode": "US",
-      "timestamp": "2026-12-23T13:51:11.573Z",
-      "fetchedAt": "2026-12-23T13:51:11.573Z",
-      "views": 250131
+      "timestamp": "2026-12-23T22:58:01.883Z",
+      "fetchedAt": "2026-12-23T22:58:01.894Z",
+      "views": 608865
     },
     {
       "platform": "Youtube",
-      "topicId": "i4vZy862t2w",
-      "title": "GUESSING THE GAME GOT INSANELY DIFFICULT",
-      "url": "https://www.youtube.com/watch?v=i4vZy862t2w",
+      "topicId": "yyS2rd6QUTc",
+      "title": "Anything but Ghosts | Official Trailer",
+      "url": "https://www.youtube.com/watch?v=yyS2rd6QUTc",
       "metrics": {
-        "views": 208709,
-        "likes": 9923,
-        "comments": 430
+        "views": 567506,
+        "likes": 0,
+        "comments": 602
       },
-      "category": "24",
+      "category": "1",
       "regionCode": "US",
-      "timestamp": "2026-12-23T13:51:11.573Z",
-      "fetchedAt": "2026-12-23T13:51:11.573Z",
-      "views": 208709
+      "timestamp": "2026-12-23T22:58:01.883Z",
+      "fetchedAt": "2026-12-23T22:58:01.894Z",
+      "views": 567506
     },
     {
       "platform": "Youtube",
-      "topicId": "lS5dohOQvvA",
-      "title": "Nintendo Might Have Actually Pulled This Off.",
-      "url": "https://www.youtube.com/watch?v=lS5dohOQvvA",
+      "topicId": "xsCAhKsOoCY",
+      "title": "SIETE",
+      "url": "https://www.youtube.com/watch?v=xsCAhKsOoCY",
       "metrics": {
-        "views": 189315,
-        "likes": 4009,
-        "comments": 785
+        "views": 537822,
+        "likes": 11957,
+        "comments": 0
+      },
+      "category": "10",
+      "regionCode": "US",
+      "timestamp": "2026-12-23T22:58:01.883Z",
+      "fetchedAt": "2026-12-23T22:58:01.894Z",
+      "views": 537822
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "Z1jtavBTw7U",
+      "title": "Sean Rii - Meme Tonight (Official Music Video)",
+      "url": "https://www.youtube.com/watch?v=Z1jtavBTw7U",
+      "metrics": {
+        "views": 515467,
+        "likes": 8004,
+        "comments": 286
+      },
+      "category": "10",
+      "regionCode": "US",
+      "timestamp": "2026-12-23T22:58:01.883Z",
+      "fetchedAt": "2026-12-23T22:58:01.894Z",
+      "views": 515467
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "vpx3xSFXfSo",
+      "title": "Travis Scott - Burn This Shit Down (from GTAVI: The Album)",
+      "url": "https://www.youtube.com/watch?v=vpx3xSFXfSo",
+      "metrics": {
+        "views": 480219,
+        "likes": 92857,
+        "comments": 7024
+      },
+      "category": "1",
+      "regionCode": "US",
+      "timestamp": "2026-12-23T22:58:01.883Z",
+      "fetchedAt": "2026-12-23T22:58:01.894Z",
+      "views": 480219
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "t48WR7l7Wgk",
+      "title": "Maná - En El Muelle de San Blas (Letra)",
+      "url": "https://www.youtube.com/watch?v=t48WR7l7Wgk",
+      "metrics": {
+        "views": 438354,
+        "likes": 506,
+        "comments": 9
+      },
+      "category": "10",
+      "regionCode": "US",
+      "timestamp": "2026-12-23T22:58:01.883Z",
+      "fetchedAt": "2026-12-23T22:58:01.894Z",
+      "views": 438354
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "eGI9JDw-b_k",
+      "title": "The Zelda Movie Trailer Analysis",
+      "url": "https://www.youtube.com/watch?v=eGI9JDw-b_k",
+      "metrics": {
+        "views": 423773,
+        "likes": 11859,
+        "comments": 1919
       },
       "category": "20",
       "regionCode": "US",
-      "timestamp": "2026-12-23T13:51:11.573Z",
-      "fetchedAt": "2026-12-23T13:51:11.573Z",
-      "views": 189315
+      "timestamp": "2026-12-23T22:58:01.883Z",
+      "fetchedAt": "2026-12-23T22:58:01.894Z",
+      "views": 423773
     },
     {
       "platform": "Youtube",
-      "topicId": "4f2PmtrvS7Y",
-      "title": "THE LEGEND OF ZELDA MOVIE TRAILER 2027",
-      "url": "https://www.youtube.com/watch?v=4f2PmtrvS7Y",
+      "topicId": "JIiqOrCyhFs",
+      "title": "Using NATURAL DISASTERS to Cheat in a Build Competition! (Minecraft)",
+      "url": "https://www.youtube.com/watch?v=JIiqOrCyhFs",
       "metrics": {
-        "views": 171787,
-        "likes": 2943,
-        "comments": 639
+        "views": 393927,
+        "likes": 3258,
+        "comments": 549
       },
       "category": "24",
       "regionCode": "US",
-      "timestamp": "2026-12-23T13:51:11.573Z",
-      "fetchedAt": "2026-12-23T13:51:11.573Z",
-      "views": 171787
+      "timestamp": "2026-12-23T22:58:01.883Z",
+      "fetchedAt": "2026-12-23T22:58:01.894Z",
+      "views": 393927
     },
     {
       "platform": "Youtube",
-      "topicId": "gKx8Z-kC1gI",
-      "title": "Legend Of Zelda Trailer, Jason (2027) New Look, Iron Man 4 Happening & MORE!!",
-      "url": "https://www.youtube.com/watch?v=gKx8Z-kC1gI",
+      "topicId": "JeC8e9I9vyI",
+      "title": "HE ATE THEM CHAPTER 3...",
+      "url": "https://www.youtube.com/watch?v=JeC8e9I9vyI",
       "metrics": {
-        "views": 168064,
-        "likes": 5765,
-        "comments": 652
+        "views": 384876,
+        "likes": 5607,
+        "comments": 852
+      },
+      "category": "20",
+      "regionCode": "US",
+      "timestamp": "2026-12-23T22:58:01.883Z",
+      "fetchedAt": "2026-12-23T22:58:01.894Z",
+      "views": 384876
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "lU4T7kBpYC8",
+      "title": "Ruining a youtuber SMP with an AI Data Center",
+      "url": "https://www.youtube.com/watch?v=lU4T7kBpYC8",
+      "metrics": {
+        "views": 383613,
+        "likes": 38964,
+        "comments": 4471
+      },
+      "category": "20",
+      "regionCode": "US",
+      "timestamp": "2026-12-23T22:58:01.883Z",
+      "fetchedAt": "2026-12-23T22:58:01.894Z",
+      "views": 383613
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "7bSzXovlPKI",
+      "title": "Roblox Realistic Ragdoll, but I FEEL PAIN IN REAL LIFE!",
+      "url": "https://www.youtube.com/watch?v=7bSzXovlPKI",
+      "metrics": {
+        "views": 357610,
+        "likes": 4564,
+        "comments": 827
+      },
+      "category": "20",
+      "regionCode": "US",
+      "timestamp": "2026-12-23T22:58:01.883Z",
+      "fetchedAt": "2026-12-23T22:58:01.894Z",
+      "views": 357610
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "KL5cAXxfp9E",
+      "title": "GTA 6 is a FAILURE (review)",
+      "url": "https://www.youtube.com/watch?v=KL5cAXxfp9E",
+      "metrics": {
+        "views": 334638,
+        "likes": 26974,
+        "comments": 2891
+      },
+      "category": "20",
+      "regionCode": "US",
+      "timestamp": "2026-12-23T22:58:01.883Z",
+      "fetchedAt": "2026-12-23T22:58:01.894Z",
+      "views": 334638
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "SZQ571WLAXU",
+      "title": "Chasing My Monkey Friends Around as a Monkey",
+      "url": "https://www.youtube.com/watch?v=SZQ571WLAXU",
+      "metrics": {
+        "views": 289435,
+        "likes": 23228,
+        "comments": 1341
+      },
+      "category": "20",
+      "regionCode": "US",
+      "timestamp": "2026-12-23T22:58:01.883Z",
+      "fetchedAt": "2026-12-23T22:58:01.894Z",
+      "views": 289435
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "4pew7ex0GGE",
+      "title": "Stockfish Has Fallen. Chess is Finished.",
+      "url": "https://www.youtube.com/watch?v=4pew7ex0GGE",
+      "metrics": {
+        "views": 256688,
+        "likes": 15620,
+        "comments": 1755
       },
       "category": "24",
       "regionCode": "US",
-      "timestamp": "2026-12-23T13:51:11.573Z",
-      "fetchedAt": "2026-12-23T13:51:11.573Z",
-      "views": 168064
+      "timestamp": "2026-12-23T22:58:01.883Z",
+      "fetchedAt": "2026-12-23T22:58:01.894Z",
+      "views": 256688
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "JhFOd5cUnWw",
+      "title": "Te faltó quererme",
+      "url": "https://www.youtube.com/watch?v=JhFOd5cUnWw",
+      "metrics": {
+        "views": 234542,
+        "likes": 2130,
+        "comments": 0
+      },
+      "category": "10",
+      "regionCode": "US",
+      "timestamp": "2026-12-23T22:58:01.883Z",
+      "fetchedAt": "2026-12-23T22:58:01.894Z",
+      "views": 234542
     },
     {
       "platform": "Youtube",
@@ -556,47 +524,47 @@
       "title": "VonOff1700 - Rn (Official Video)",
       "url": "https://www.youtube.com/watch?v=bUCfmTZ5PhA",
       "metrics": {
-        "views": 162258,
-        "likes": 7083,
-        "comments": 369
+        "views": 222104,
+        "likes": 8742,
+        "comments": 440
       },
       "category": "10",
       "regionCode": "US",
-      "timestamp": "2026-12-23T13:51:11.573Z",
-      "fetchedAt": "2026-12-23T13:51:11.573Z",
-      "views": 162258
+      "timestamp": "2026-12-23T22:58:01.883Z",
+      "fetchedAt": "2026-12-23T22:58:01.894Z",
+      "views": 222104
     },
     {
       "platform": "Youtube",
-      "topicId": "L7-CYPFAs8I",
-      "title": "TAKE MY RUPEES! – The Legend of Zelda (2027) Trailer REACTION",
-      "url": "https://www.youtube.com/watch?v=L7-CYPFAs8I",
+      "topicId": "gKx8Z-kC1gI",
+      "title": "Legend Of Zelda Trailer, Jason (2027) New Look, Iron Man 4 Happening & MORE!!",
+      "url": "https://www.youtube.com/watch?v=gKx8Z-kC1gI",
       "metrics": {
-        "views": 155177,
-        "likes": 4735,
-        "comments": 1259
+        "views": 194612,
+        "likes": 6433,
+        "comments": 711
       },
-      "category": "10",
+      "category": "24",
       "regionCode": "US",
-      "timestamp": "2026-12-23T13:51:11.573Z",
-      "fetchedAt": "2026-12-23T13:51:11.573Z",
-      "views": 155177
+      "timestamp": "2026-12-23T22:58:01.883Z",
+      "fetchedAt": "2026-12-23T22:58:01.894Z",
+      "views": 194612
     },
     {
       "platform": "Youtube",
       "topicId": "SBMsE7QQzaU",
-      "title": "References, Easter Eggs, & Things You MISSED in the Zelda Movie Trailer",
+      "title": "Things You MISSED in the Zelda Movie Trailer",
       "url": "https://www.youtube.com/watch?v=SBMsE7QQzaU",
       "metrics": {
-        "views": 141629,
-        "likes": 4708,
-        "comments": 523
+        "views": 187624,
+        "likes": 5664,
+        "comments": 626
       },
       "category": "20",
       "regionCode": "US",
-      "timestamp": "2026-12-23T13:51:11.573Z",
-      "fetchedAt": "2026-12-23T13:51:11.573Z",
-      "views": 141629
+      "timestamp": "2026-12-23T22:58:01.883Z",
+      "fetchedAt": "2026-12-23T22:58:01.894Z",
+      "views": 187624
     },
     {
       "platform": "Youtube",
@@ -604,63 +572,79 @@
       "title": "DD Osama & Sugarhill Ddot - Ride The O",
       "url": "https://www.youtube.com/watch?v=aBDghsZcOXw",
       "metrics": {
-        "views": 91201,
-        "likes": 8383,
-        "comments": 745
+        "views": 174299,
+        "likes": 13180,
+        "comments": 1061
       },
       "category": "10",
       "regionCode": "US",
-      "timestamp": "2026-12-23T13:51:11.573Z",
-      "fetchedAt": "2026-12-23T13:51:11.573Z",
-      "views": 91201
+      "timestamp": "2026-12-23T22:58:01.883Z",
+      "fetchedAt": "2026-12-23T22:58:01.894Z",
+      "views": 174299
     },
     {
       "platform": "Youtube",
-      "topicId": "-r3rTTwB1S4",
-      "title": "The Zelda Trailer shows A LOT",
-      "url": "https://www.youtube.com/watch?v=-r3rTTwB1S4",
+      "topicId": "ee4BqGGfXuk",
+      "title": "Gilla TikToks Have Gone TOO FAR...",
+      "url": "https://www.youtube.com/watch?v=ee4BqGGfXuk",
       "metrics": {
-        "views": 89926,
-        "likes": 2293,
-        "comments": 375
+        "views": 152835,
+        "likes": 3045,
+        "comments": 812
       },
       "category": "20",
       "regionCode": "US",
-      "timestamp": "2026-12-23T13:51:11.573Z",
-      "fetchedAt": "2026-12-23T13:51:11.573Z",
-      "views": 89926
+      "timestamp": "2026-12-23T22:58:01.883Z",
+      "fetchedAt": "2026-12-23T22:58:01.894Z",
+      "views": 152835
     },
     {
       "platform": "Youtube",
-      "topicId": "RAvqGp7Dq4E",
-      "title": "The Legend of Zelda Movie Trailer REACTION!!",
-      "url": "https://www.youtube.com/watch?v=RAvqGp7Dq4E",
+      "topicId": "0VhvW4E2Sos",
+      "title": "Catching ALL 1,026* Pokémon in Cobblemon",
+      "url": "https://www.youtube.com/watch?v=0VhvW4E2Sos",
       "metrics": {
-        "views": 86009,
-        "likes": 1896,
-        "comments": 183
-      },
-      "category": "24",
-      "regionCode": "US",
-      "timestamp": "2026-12-23T13:51:11.573Z",
-      "fetchedAt": "2026-12-23T13:51:11.573Z",
-      "views": 86009
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "beLHBXd5sTA",
-      "title": "The Halo 3 Retrospective",
-      "url": "https://www.youtube.com/watch?v=beLHBXd5sTA",
-      "metrics": {
-        "views": 38985,
-        "likes": 513,
-        "comments": 70
+        "views": 146008,
+        "likes": 5870,
+        "comments": 349
       },
       "category": "20",
       "regionCode": "US",
-      "timestamp": "2026-12-23T13:51:11.573Z",
-      "fetchedAt": "2026-12-23T13:51:11.573Z",
-      "views": 38985
+      "timestamp": "2026-12-23T22:58:01.883Z",
+      "fetchedAt": "2026-12-23T22:58:01.894Z",
+      "views": 146008
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "IbAl4h2wR98",
+      "title": "Everything You Missed in the Steelslayer Teaser | SILKSONG!",
+      "url": "https://www.youtube.com/watch?v=IbAl4h2wR98",
+      "metrics": {
+        "views": 96634,
+        "likes": 2015,
+        "comments": 287
+      },
+      "category": "20",
+      "regionCode": "US",
+      "timestamp": "2026-12-23T22:58:01.883Z",
+      "fetchedAt": "2026-12-23T22:58:01.894Z",
+      "views": 96634
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "gAiLk31ugmU",
+      "title": "Reactions Explode Online Over The Zelda Movie & A Big Emulation Source Is Under Attack | News Wave",
+      "url": "https://www.youtube.com/watch?v=gAiLk31ugmU",
+      "metrics": {
+        "views": 79614,
+        "likes": 2798,
+        "comments": 457
+      },
+      "category": "20",
+      "regionCode": "US",
+      "timestamp": "2026-12-23T22:58:01.883Z",
+      "fetchedAt": "2026-12-23T22:58:01.894Z",
+      "views": 79614
     },
     {
       "platform": "Youtube",
@@ -668,31 +652,15 @@
       "title": "IDGAF",
       "url": "https://www.youtube.com/watch?v=IXB964bYRUo",
       "metrics": {
-        "views": 35943,
-        "likes": 1045,
-        "comments": 7
+        "views": 58437,
+        "likes": 1592,
+        "comments": 10
       },
       "category": "10",
       "regionCode": "US",
-      "timestamp": "2026-12-23T13:51:11.573Z",
-      "fetchedAt": "2026-12-23T13:51:11.573Z",
-      "views": 35943
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "PSlOswn-Owk",
-      "title": "Love & Hate",
-      "url": "https://www.youtube.com/watch?v=PSlOswn-Owk",
-      "metrics": {
-        "views": 35283,
-        "likes": 752,
-        "comments": 17
-      },
-      "category": "10",
-      "regionCode": "US",
-      "timestamp": "2026-12-23T13:51:11.573Z",
-      "fetchedAt": "2026-12-23T13:51:11.573Z",
-      "views": 35283
+      "timestamp": "2026-12-23T22:58:01.883Z",
+      "fetchedAt": "2026-12-23T22:58:01.894Z",
+      "views": 58437
     },
     {
       "platform": "Youtube",
@@ -700,15 +668,63 @@
       "title": "Pledge Allegiance",
       "url": "https://www.youtube.com/watch?v=vzWwezV1u7k",
       "metrics": {
-        "views": 29008,
-        "likes": 1763,
+        "views": 57524,
+        "likes": 3169,
+        "comments": 33
+      },
+      "category": "10",
+      "regionCode": "US",
+      "timestamp": "2026-12-23T22:58:01.883Z",
+      "fetchedAt": "2026-12-23T22:58:01.894Z",
+      "views": 57524
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "xNhRu-X0rc0",
+      "title": "Did You Miss Me (HER)",
+      "url": "https://www.youtube.com/watch?v=xNhRu-X0rc0",
+      "metrics": {
+        "views": 44389,
+        "likes": 1597,
+        "comments": 0
+      },
+      "category": "10",
+      "regionCode": "US",
+      "timestamp": "2026-12-23T22:58:01.883Z",
+      "fetchedAt": "2026-12-23T22:58:01.894Z",
+      "views": 44389
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "YvvkcjSJYHo",
+      "title": "Modern Audience CRASHES OUT After Biological Woman Casted For Princess Zelda In Live Action Trailer",
+      "url": "https://www.youtube.com/watch?v=YvvkcjSJYHo",
+      "metrics": {
+        "views": 41717,
+        "likes": 1927,
+        "comments": 673
+      },
+      "category": "24",
+      "regionCode": "US",
+      "timestamp": "2026-12-23T22:58:01.883Z",
+      "fetchedAt": "2026-12-23T22:58:01.894Z",
+      "views": 41717
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "PSlOswn-Owk",
+      "title": "Love & Hate",
+      "url": "https://www.youtube.com/watch?v=PSlOswn-Owk",
+      "metrics": {
+        "views": 36347,
+        "likes": 770,
         "comments": 17
       },
       "category": "10",
       "regionCode": "US",
-      "timestamp": "2026-12-23T13:51:11.573Z",
-      "fetchedAt": "2026-12-23T13:51:11.573Z",
-      "views": 29008
+      "timestamp": "2026-12-23T22:58:01.883Z",
+      "fetchedAt": "2026-12-23T22:58:01.894Z",
+      "views": 36347
     },
     {
       "platform": "Youtube",
@@ -716,54 +732,22 @@
       "title": "Liku Piku",
       "url": "https://www.youtube.com/watch?v=gfKfbhT-3Xg",
       "metrics": {
-        "views": 26186,
-        "likes": 746,
+        "views": 27429,
+        "likes": 787,
         "comments": 0
       },
       "category": "10",
       "regionCode": "US",
-      "timestamp": "2026-12-23T13:51:11.573Z",
-      "fetchedAt": "2026-12-23T13:51:11.573Z",
-      "views": 26186
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "U8JYm6JQtkQ",
-      "title": "Luhh Dyl - Young & Dumb [Official Video]",
-      "url": "https://www.youtube.com/watch?v=U8JYm6JQtkQ",
-      "metrics": {
-        "views": 13421,
-        "likes": 1446,
-        "comments": 107
-      },
-      "category": "10",
-      "regionCode": "US",
-      "timestamp": "2026-12-23T13:51:11.573Z",
-      "fetchedAt": "2026-12-23T13:51:11.573Z",
-      "views": 13421
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "Gx8QPd_aA4s",
-      "title": "Shenseea - Garden (SHLD Remix)",
-      "url": "https://www.youtube.com/watch?v=Gx8QPd_aA4s",
-      "metrics": {
-        "views": 11183,
-        "likes": 575,
-        "comments": 27
-      },
-      "category": "10",
-      "regionCode": "US",
-      "timestamp": "2026-12-23T13:51:11.573Z",
-      "fetchedAt": "2026-12-23T13:51:11.573Z",
-      "views": 11183
+      "timestamp": "2026-12-23T22:58:01.883Z",
+      "fetchedAt": "2026-12-23T22:58:01.894Z",
+      "views": 27429
     }
   ],
   "meta": {
     "region": "US",
-    "generatedAt": "2026-12-23T13:51:12.349Z",
-    "fetchedAt": "2026-12-23T13:51:11.573Z",
-    "videoCount": 47,
+    "generatedAt": "2026-12-23T22:58:02.610Z",
+    "fetchedAt": "2026-12-23T22:58:01.894Z",
+    "videoCount": 46,
     "cached": false,
     "source": "render-backend"
   }
