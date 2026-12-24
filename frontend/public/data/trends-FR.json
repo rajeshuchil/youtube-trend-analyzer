@@ -4,7 +4,7 @@
   "refreshed": true,
   "page": 1,
   "limit": 50,
-  "count": 50,
+  "count": 49,
   "data": [
     {
       "platform": "Youtube",
@@ -12,31 +12,15 @@
       "title": "ANYTHING BUT GHOSTS - Official Trailer [HD] - Only In Theaters May 7",
       "url": "https://www.youtube.com/watch?v=4uzj1c_PFMM",
       "metrics": {
-        "views": 5161407,
-        "likes": 56460,
-        "comments": 2490
+        "views": 5494300,
+        "likes": 60482,
+        "comments": 2601
       },
       "category": "1",
       "regionCode": "FR",
-      "timestamp": "2026-12-24T06:07:33.277Z",
-      "fetchedAt": "2026-12-24T06:07:33.278Z",
-      "views": 5161407
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "9kWvsMCzyCU",
-      "title": "ILLIT (아일릿) 'Pop (Holiday Ver.)' Special Film",
-      "url": "https://www.youtube.com/watch?v=9kWvsMCzyCU",
-      "metrics": {
-        "views": 5110141,
-        "likes": 277276,
-        "comments": 21456
-      },
-      "category": "10",
-      "regionCode": "FR",
-      "timestamp": "2026-12-24T06:07:33.277Z",
-      "fetchedAt": "2026-12-24T06:07:33.278Z",
-      "views": 5110141
+      "timestamp": "2026-12-24T13:55:47.158Z",
+      "fetchedAt": "2026-12-24T13:55:47.158Z",
+      "views": 5494300
     },
     {
       "platform": "Youtube",
@@ -44,15 +28,31 @@
       "title": "Hollow Knight: Silksong - Steelslayer Teaser",
       "url": "https://www.youtube.com/watch?v=CEJm5_Rj8VY",
       "metrics": {
-        "views": 4233985,
-        "likes": 284142,
-        "comments": 20488
+        "views": 4603609,
+        "likes": 291081,
+        "comments": 20875
       },
       "category": "20",
       "regionCode": "FR",
-      "timestamp": "2026-12-24T06:07:33.277Z",
-      "fetchedAt": "2026-12-24T06:07:33.278Z",
-      "views": 4233985
+      "timestamp": "2026-12-24T13:55:47.158Z",
+      "fetchedAt": "2026-12-24T13:55:47.158Z",
+      "views": 4603609
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "OrifKP5qt3c",
+      "title": "A Brawlidays to Remember! (Brawl Stars Animation)",
+      "url": "https://www.youtube.com/watch?v=OrifKP5qt3c",
+      "metrics": {
+        "views": 3693817,
+        "likes": 140953,
+        "comments": 4108
+      },
+      "category": "20",
+      "regionCode": "FR",
+      "timestamp": "2026-12-24T13:55:47.158Z",
+      "fetchedAt": "2026-12-24T13:55:47.158Z",
+      "views": 3693817
     },
     {
       "platform": "Youtube",
@@ -60,15 +60,15 @@
       "title": "FREE FARM PASS! Already Have It? Get 3 FREE Crates!",
       "url": "https://www.youtube.com/watch?v=gJpOpYnxREI",
       "metrics": {
-        "views": 2983280,
-        "likes": 28639,
-        "comments": 1104
+        "views": 3539744,
+        "likes": 29788,
+        "comments": 1140
       },
       "category": "20",
       "regionCode": "FR",
-      "timestamp": "2026-12-24T06:07:33.277Z",
-      "fetchedAt": "2026-12-24T06:07:33.278Z",
-      "views": 2983280
+      "timestamp": "2026-12-24T13:55:47.158Z",
+      "fetchedAt": "2026-12-24T13:55:47.158Z",
+      "views": 3539744
     },
     {
       "platform": "Youtube",
@@ -76,15 +76,47 @@
       "title": "Travis Scott - Burn This Shit Down (from GTAVI: The Album)",
       "url": "https://www.youtube.com/watch?v=vpx3xSFXfSo",
       "metrics": {
-        "views": 1920916,
-        "likes": 168440,
-        "comments": 11189
+        "views": 3144658,
+        "likes": 232841,
+        "comments": 14102
       },
       "category": "1",
       "regionCode": "FR",
-      "timestamp": "2026-12-24T06:07:33.277Z",
-      "fetchedAt": "2026-12-24T06:07:33.277Z",
-      "views": 1920916
+      "timestamp": "2026-12-24T13:55:47.158Z",
+      "fetchedAt": "2026-12-24T13:55:47.158Z",
+      "views": 3144658
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "QaEEJzNnfzY",
+      "title": "Alexandru Pop - Deschide, gazdă, ușa",
+      "url": "https://www.youtube.com/watch?v=QaEEJzNnfzY",
+      "metrics": {
+        "views": 2742316,
+        "likes": 2284,
+        "comments": 52
+      },
+      "category": "10",
+      "regionCode": "FR",
+      "timestamp": "2026-12-24T13:55:47.158Z",
+      "fetchedAt": "2026-12-24T13:55:47.158Z",
+      "views": 2742316
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "HWVF5TjFNVY",
+      "title": "José Feliciano - Feliz Navidad (Letra/Lyrics)",
+      "url": "https://www.youtube.com/watch?v=HWVF5TjFNVY",
+      "metrics": {
+        "views": 1944781,
+        "likes": 4644,
+        "comments": 193
+      },
+      "category": "10",
+      "regionCode": "FR",
+      "timestamp": "2026-12-24T13:55:47.158Z",
+      "fetchedAt": "2026-12-24T13:55:47.158Z",
+      "views": 1944781
     },
     {
       "platform": "Youtube",
@@ -92,15 +124,31 @@
       "title": "Lee Know \"KNOW\" Trailer",
       "url": "https://www.youtube.com/watch?v=m9c_FyYgxcQ",
       "metrics": {
-        "views": 1874453,
-        "likes": 291104,
-        "comments": 16329
+        "views": 1935116,
+        "likes": 295484,
+        "comments": 16438
       },
       "category": "10",
       "regionCode": "FR",
-      "timestamp": "2026-12-24T06:07:33.277Z",
-      "fetchedAt": "2026-12-24T06:07:33.278Z",
-      "views": 1874453
+      "timestamp": "2026-12-24T13:55:47.158Z",
+      "fetchedAt": "2026-12-24T13:55:47.158Z",
+      "views": 1935116
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "upilTqWh37o",
+      "title": "Christmas Came Early",
+      "url": "https://www.youtube.com/watch?v=upilTqWh37o",
+      "metrics": {
+        "views": 1466806,
+        "likes": 37475,
+        "comments": 977
+      },
+      "category": "10",
+      "regionCode": "FR",
+      "timestamp": "2026-12-24T13:55:47.158Z",
+      "fetchedAt": "2026-12-24T13:55:47.158Z",
+      "views": 1466806
     },
     {
       "platform": "Youtube",
@@ -108,15 +156,15 @@
       "title": "Happier",
       "url": "https://www.youtube.com/watch?v=xwPgWT-bgLE",
       "metrics": {
-        "views": 902365,
-        "likes": 10682,
-        "comments": 62
+        "views": 1071050,
+        "likes": 10847,
+        "comments": 68
       },
       "category": "10",
       "regionCode": "FR",
-      "timestamp": "2026-12-24T06:07:33.277Z",
-      "fetchedAt": "2026-12-24T06:07:33.278Z",
-      "views": 902365
+      "timestamp": "2026-12-24T13:55:47.158Z",
+      "fetchedAt": "2026-12-24T13:55:47.158Z",
+      "views": 1071050
     },
     {
       "platform": "Youtube",
@@ -124,63 +172,15 @@
       "title": "Sekiro: No Defeat | Official Trailer 3 | Crunchyroll",
       "url": "https://www.youtube.com/watch?v=9uAqB6fFYIk",
       "metrics": {
-        "views": 743828,
-        "likes": 15605,
-        "comments": 584
+        "views": 1066083,
+        "likes": 20904,
+        "comments": 796
       },
       "category": "1",
       "regionCode": "FR",
-      "timestamp": "2026-12-24T06:07:33.277Z",
-      "fetchedAt": "2026-12-24T06:07:33.278Z",
-      "views": 743828
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "DOOCGCxGMPc",
-      "title": "Psyco M - L'EXORCISTE",
-      "url": "https://www.youtube.com/watch?v=DOOCGCxGMPc",
-      "metrics": {
-        "views": 542026,
-        "likes": 26855,
-        "comments": 5462
-      },
-      "category": "20",
-      "regionCode": "FR",
-      "timestamp": "2026-12-24T06:07:33.277Z",
-      "fetchedAt": "2026-12-24T06:07:33.278Z",
-      "views": 542026
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "YnE1ioFkWDc",
-      "title": "DEEP NYVUM ft. Me & U - Bloom (Official Music Video)",
-      "url": "https://www.youtube.com/watch?v=YnE1ioFkWDc",
-      "metrics": {
-        "views": 512534,
-        "likes": 5477,
-        "comments": 135
-      },
-      "category": "10",
-      "regionCode": "FR",
-      "timestamp": "2026-12-24T06:07:33.277Z",
-      "fetchedAt": "2026-12-24T06:07:33.278Z",
-      "views": 512534
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "Cxqz4GeX71g",
-      "title": "Rise…Slow – Raven Astrid [Official Music Video]",
-      "url": "https://www.youtube.com/watch?v=Cxqz4GeX71g",
-      "metrics": {
-        "views": 512270,
-        "likes": 7425,
-        "comments": 329
-      },
-      "category": "10",
-      "regionCode": "FR",
-      "timestamp": "2026-12-24T06:07:33.277Z",
-      "fetchedAt": "2026-12-24T06:07:33.278Z",
-      "views": 512270
+      "timestamp": "2026-12-24T13:55:47.158Z",
+      "fetchedAt": "2026-12-24T13:55:47.158Z",
+      "views": 1066083
     },
     {
       "platform": "Youtube",
@@ -188,15 +188,63 @@
       "title": "Ma Dernière Vidéo..",
       "url": "https://www.youtube.com/watch?v=uXy3kuZjZxA",
       "metrics": {
-        "views": 459444,
-        "likes": 12890,
-        "comments": 1303
+        "views": 598479,
+        "likes": 16385,
+        "comments": 1553
       },
       "category": "20",
       "regionCode": "FR",
-      "timestamp": "2026-12-24T06:07:33.277Z",
-      "fetchedAt": "2026-12-24T06:07:33.278Z",
-      "views": 459444
+      "timestamp": "2026-12-24T13:55:47.158Z",
+      "fetchedAt": "2026-12-24T13:55:47.158Z",
+      "views": 598479
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "Cxqz4GeX71g",
+      "title": "Rise…Slow – Raven Astrid [Official Music Video]",
+      "url": "https://www.youtube.com/watch?v=Cxqz4GeX71g",
+      "metrics": {
+        "views": 566585,
+        "likes": 7957,
+        "comments": 337
+      },
+      "category": "10",
+      "regionCode": "FR",
+      "timestamp": "2026-12-24T13:55:47.158Z",
+      "fetchedAt": "2026-12-24T13:55:47.158Z",
+      "views": 566585
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "DOOCGCxGMPc",
+      "title": "Psyco M - L'EXORCISTE",
+      "url": "https://www.youtube.com/watch?v=DOOCGCxGMPc",
+      "metrics": {
+        "views": 562994,
+        "likes": 27235,
+        "comments": 5531
+      },
+      "category": "20",
+      "regionCode": "FR",
+      "timestamp": "2026-12-24T13:55:47.158Z",
+      "fetchedAt": "2026-12-24T13:55:47.158Z",
+      "views": 562994
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "PdClc6hVpQA",
+      "title": "Wham! - Everything She Wants (Live in Guangzhou, 1985)",
+      "url": "https://www.youtube.com/watch?v=PdClc6hVpQA",
+      "metrics": {
+        "views": 493435,
+        "likes": 7666,
+        "comments": 287
+      },
+      "category": "10",
+      "regionCode": "FR",
+      "timestamp": "2026-12-24T13:55:47.158Z",
+      "fetchedAt": "2026-12-24T13:55:47.158Z",
+      "views": 493435
     },
     {
       "platform": "Youtube",
@@ -204,15 +252,15 @@
       "title": "RÉUNION DES PLUS GROS IDIOTS DE FRANCE (Compilation Poulet Farci de Noël)",
       "url": "https://www.youtube.com/watch?v=1yyA63j23fk",
       "metrics": {
-        "views": 405158,
-        "likes": 15821,
-        "comments": 163
+        "views": 448627,
+        "likes": 17591,
+        "comments": 169
       },
       "category": "20",
       "regionCode": "FR",
-      "timestamp": "2026-12-24T06:07:33.277Z",
-      "fetchedAt": "2026-12-24T06:07:33.277Z",
-      "views": 405158
+      "timestamp": "2026-12-24T13:55:47.158Z",
+      "fetchedAt": "2026-12-24T13:55:47.158Z",
+      "views": 448627
     },
     {
       "platform": "Youtube",
@@ -220,47 +268,15 @@
       "title": "The Legend of Zelda – Bande-annonce officielle",
       "url": "https://www.youtube.com/watch?v=SAl2wDt1Q9k",
       "metrics": {
-        "views": 376915,
-        "likes": 11008,
-        "comments": 965
+        "views": 384729,
+        "likes": 11148,
+        "comments": 972
       },
       "category": "20",
       "regionCode": "FR",
-      "timestamp": "2026-12-24T06:07:33.277Z",
-      "fetchedAt": "2026-12-24T06:07:33.278Z",
-      "views": 376915
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "S9CV-sNeKY8",
-      "title": "THE LEGEND OF ZELDA Bande Annonce VF (2027)",
-      "url": "https://www.youtube.com/watch?v=S9CV-sNeKY8",
-      "metrics": {
-        "views": 337087,
-        "likes": 6094,
-        "comments": 599
-      },
-      "category": "1",
-      "regionCode": "FR",
-      "timestamp": "2026-12-24T06:07:33.277Z",
-      "fetchedAt": "2026-12-24T06:07:33.277Z",
-      "views": 337087
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "w9Y4DlCKnGY",
-      "title": "J'ai 48h pour Sauver mon serveur Minecraft de la faillite",
-      "url": "https://www.youtube.com/watch?v=w9Y4DlCKnGY",
-      "metrics": {
-        "views": 308739,
-        "likes": 11191,
-        "comments": 843
-      },
-      "category": "20",
-      "regionCode": "FR",
-      "timestamp": "2026-12-24T06:07:33.277Z",
-      "fetchedAt": "2026-12-24T06:07:33.278Z",
-      "views": 308739
+      "timestamp": "2026-12-24T13:55:47.158Z",
+      "fetchedAt": "2026-12-24T13:55:47.158Z",
+      "views": 384729
     },
     {
       "platform": "Youtube",
@@ -268,15 +284,31 @@
       "title": "FERRE GOLA - Benda bika (Official Music Video)",
       "url": "https://www.youtube.com/watch?v=vuxBM_YX0Jg",
       "metrics": {
-        "views": 298126,
-        "likes": 23294,
-        "comments": 3645
+        "views": 363497,
+        "likes": 26124,
+        "comments": 4059
       },
       "category": "10",
       "regionCode": "FR",
-      "timestamp": "2026-12-24T06:07:33.277Z",
-      "fetchedAt": "2026-12-24T06:07:33.278Z",
-      "views": 298126
+      "timestamp": "2026-12-24T13:55:47.158Z",
+      "fetchedAt": "2026-12-24T13:55:47.158Z",
+      "views": 363497
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "S9CV-sNeKY8",
+      "title": "THE LEGEND OF ZELDA Bande Annonce VF (2027)",
+      "url": "https://www.youtube.com/watch?v=S9CV-sNeKY8",
+      "metrics": {
+        "views": 354854,
+        "likes": 6303,
+        "comments": 608
+      },
+      "category": "1",
+      "regionCode": "FR",
+      "timestamp": "2026-12-24T13:55:47.158Z",
+      "fetchedAt": "2026-12-24T13:55:47.158Z",
+      "views": 354854
     },
     {
       "platform": "Youtube",
@@ -284,31 +316,15 @@
       "title": "GAZO x Freeze Corleone - PALANTIR",
       "url": "https://www.youtube.com/watch?v=6cH-HpXQx7g",
       "metrics": {
-        "views": 275760,
-        "likes": 20053,
-        "comments": 1315
+        "views": 347161,
+        "likes": 23949,
+        "comments": 1498
       },
       "category": "10",
       "regionCode": "FR",
-      "timestamp": "2026-12-24T06:07:33.277Z",
-      "fetchedAt": "2026-12-24T06:07:33.278Z",
-      "views": 275760
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "He-UoLr-TEk",
-      "title": "Clean Bandit - Rockabye (Lyrics) ft. Sean Paul & Anne-Marie (432Hz)",
-      "url": "https://www.youtube.com/watch?v=He-UoLr-TEk",
-      "metrics": {
-        "views": 231717,
-        "likes": 1378,
-        "comments": 5
-      },
-      "category": "10",
-      "regionCode": "FR",
-      "timestamp": "2026-12-24T06:07:33.277Z",
-      "fetchedAt": "2026-12-24T06:07:33.278Z",
-      "views": 231717
+      "timestamp": "2026-12-24T13:55:47.158Z",
+      "fetchedAt": "2026-12-24T13:55:47.158Z",
+      "views": 347161
     },
     {
       "platform": "Youtube",
@@ -316,31 +332,31 @@
       "title": "BRAQUAGE DE LA PLUS GRANDE BANQUE IMPÉNÉTRABLE DE GTA 6",
       "url": "https://www.youtube.com/watch?v=zPsMsaGoD0Y",
       "metrics": {
-        "views": 220900,
-        "likes": 3268,
-        "comments": 117
+        "views": 254807,
+        "likes": 3731,
+        "comments": 139
       },
       "category": "20",
       "regionCode": "FR",
-      "timestamp": "2026-12-24T06:07:33.277Z",
-      "fetchedAt": "2026-12-24T06:07:33.278Z",
-      "views": 220900
+      "timestamp": "2026-12-24T13:55:47.158Z",
+      "fetchedAt": "2026-12-24T13:55:47.158Z",
+      "views": 254807
     },
     {
       "platform": "Youtube",
-      "topicId": "cmvzLo33huM",
-      "title": "3XS - LOYALTY IS ALL I OWN - FULL BASS - GANGSTER TRAP",
-      "url": "https://www.youtube.com/watch?v=cmvzLo33huM",
+      "topicId": "_YAo0Ug1O9A",
+      "title": "Top 50 Christmas Songs of All Time 🎅🏼 Best Christmas Music with Fireplace 🎄 Christmas Songs Playlist",
+      "url": "https://www.youtube.com/watch?v=_YAo0Ug1O9A",
       "metrics": {
-        "views": 200203,
-        "likes": 865,
-        "comments": 19
+        "views": 221971,
+        "likes": 452,
+        "comments": 13
       },
       "category": "10",
       "regionCode": "FR",
-      "timestamp": "2026-12-24T06:07:33.277Z",
-      "fetchedAt": "2026-12-24T06:07:33.278Z",
-      "views": 200203
+      "timestamp": "2026-12-24T13:55:47.158Z",
+      "fetchedAt": "2026-12-24T13:55:47.158Z",
+      "views": 221971
     },
     {
       "platform": "Youtube",
@@ -348,31 +364,15 @@
       "title": "MASTERKILL FORTNITE SPÉCIAL NOËL (avec Inoxtag, Michou & Doigby) - Live Complet GOTAGA",
       "url": "https://www.youtube.com/watch?v=FRwMfRhLROA",
       "metrics": {
-        "views": 189184,
-        "likes": 2967,
-        "comments": 52
+        "views": 204202,
+        "likes": 3199,
+        "comments": 55
       },
       "category": "20",
       "regionCode": "FR",
-      "timestamp": "2026-12-24T06:07:33.277Z",
-      "fetchedAt": "2026-12-24T06:07:33.278Z",
-      "views": 189184
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "BDBo_X4PjLk",
-      "title": "CE JEU DE PUZZLE MIGNON CACHE UN SOMBRE SECRET…",
-      "url": "https://www.youtube.com/watch?v=BDBo_X4PjLk",
-      "metrics": {
-        "views": 133241,
-        "likes": 2502,
-        "comments": 351
-      },
-      "category": "20",
-      "regionCode": "FR",
-      "timestamp": "2026-12-24T06:07:33.277Z",
-      "fetchedAt": "2026-12-24T06:07:33.278Z",
-      "views": 133241
+      "timestamp": "2026-12-24T13:55:47.158Z",
+      "fetchedAt": "2026-12-24T13:55:47.158Z",
+      "views": 204202
     },
     {
       "platform": "Youtube",
@@ -380,159 +380,31 @@
       "title": "LAZARO - GHALAT x GHALAT (Official Music Video)",
       "url": "https://www.youtube.com/watch?v=n8jl4h1e5_c",
       "metrics": {
-        "views": 123885,
-        "likes": 5984,
-        "comments": 555
+        "views": 182892,
+        "likes": 7779,
+        "comments": 636
       },
       "category": "10",
       "regionCode": "FR",
-      "timestamp": "2026-12-24T06:07:33.277Z",
-      "fetchedAt": "2026-12-24T06:07:33.278Z",
-      "views": 123885
+      "timestamp": "2026-12-24T13:55:47.158Z",
+      "fetchedAt": "2026-12-24T13:55:47.158Z",
+      "views": 182892
     },
     {
       "platform": "Youtube",
-      "topicId": "NdF3qn4Jbxw",
-      "title": "JE DOIS RETIRER 999’999 POST-IT DE MA MAISON !! ",
-      "url": "https://www.youtube.com/watch?v=NdF3qn4Jbxw",
+      "topicId": "BDBo_X4PjLk",
+      "title": "CE JEU DE PUZZLE MIGNON CACHE UN SOMBRE SECRET…",
+      "url": "https://www.youtube.com/watch?v=BDBo_X4PjLk",
       "metrics": {
-        "views": 111492,
-        "likes": 1410,
-        "comments": 129
+        "views": 161152,
+        "likes": 2833,
+        "comments": 381
       },
       "category": "20",
       "regionCode": "FR",
-      "timestamp": "2026-12-24T06:07:33.277Z",
-      "fetchedAt": "2026-12-24T06:07:33.278Z",
-      "views": 111492
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "hmdvZrCpQp8",
-      "title": "5 IDIOTS sur un Skyblock qui se Transforme Toutes les 2min sur Minecraft..",
-      "url": "https://www.youtube.com/watch?v=hmdvZrCpQp8",
-      "metrics": {
-        "views": 107136,
-        "likes": 3987,
-        "comments": 205
-      },
-      "category": "20",
-      "regionCode": "FR",
-      "timestamp": "2026-12-24T06:07:33.277Z",
-      "fetchedAt": "2026-12-24T06:07:33.278Z",
-      "views": 107136
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "M2l7V3OngU0",
-      "title": "J'ai Rencontré mon TOUT PREMIER Abonné !",
-      "url": "https://www.youtube.com/watch?v=M2l7V3OngU0",
-      "metrics": {
-        "views": 99282,
-        "likes": 3173,
-        "comments": 979
-      },
-      "category": "20",
-      "regionCode": "FR",
-      "timestamp": "2026-12-24T06:07:33.277Z",
-      "fetchedAt": "2026-12-24T06:07:33.278Z",
-      "views": 99282
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "Ev5vVKZLxSc",
-      "title": "Je me fais PASSER pour un ENFANT pour TESTER les STREAMERS !",
-      "url": "https://www.youtube.com/watch?v=Ev5vVKZLxSc",
-      "metrics": {
-        "views": 95171,
-        "likes": 2030,
-        "comments": 97
-      },
-      "category": "24",
-      "regionCode": "FR",
-      "timestamp": "2026-12-24T06:07:33.277Z",
-      "fetchedAt": "2026-12-24T06:07:33.278Z",
-      "views": 95171
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "7xLLerSH8FQ",
-      "title": "Seb JDG réagit au trailer SURPRENANT du film Zelda ! Pour une fois prometteur ?!",
-      "url": "https://www.youtube.com/watch?v=7xLLerSH8FQ",
-      "metrics": {
-        "views": 92879,
-        "likes": 986,
-        "comments": 152
-      },
-      "category": "20",
-      "regionCode": "FR",
-      "timestamp": "2026-12-24T06:07:33.277Z",
-      "fetchedAt": "2026-12-24T06:07:33.278Z",
-      "views": 92879
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "t-fZ8rMbos8",
-      "title": "Niro - COSTARD (ft. M Huncho) (Clip Officiel)",
-      "url": "https://www.youtube.com/watch?v=t-fZ8rMbos8",
-      "metrics": {
-        "views": 91340,
-        "likes": 2987,
-        "comments": 170
-      },
-      "category": "10",
-      "regionCode": "FR",
-      "timestamp": "2026-12-24T06:07:33.277Z",
-      "fetchedAt": "2026-12-24T06:07:33.278Z",
-      "views": 91340
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "XQ0lLY_K5NY",
-      "title": "Jeck - Roses et dentelles (Clip officiel)",
-      "url": "https://www.youtube.com/watch?v=XQ0lLY_K5NY",
-      "metrics": {
-        "views": 91044,
-        "likes": 2711,
-        "comments": 111
-      },
-      "category": "10",
-      "regionCode": "FR",
-      "timestamp": "2026-12-24T06:07:33.277Z",
-      "fetchedAt": "2026-12-24T06:07:33.278Z",
-      "views": 91044
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "IR7F6WeFTNU",
-      "title": "DESTRUCTION EN COUPLE ! (LG UHC)",
-      "url": "https://www.youtube.com/watch?v=IR7F6WeFTNU",
-      "metrics": {
-        "views": 90070,
-        "likes": 4698,
-        "comments": 113
-      },
-      "category": "20",
-      "regionCode": "FR",
-      "timestamp": "2026-12-24T06:07:33.277Z",
-      "fetchedAt": "2026-12-24T06:07:33.278Z",
-      "views": 90070
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "Lj7lMpxgpcc",
-      "title": "Je débloque la NOUVELLE PIOCHE la plus RARE de la RELOAD.. (elle est incroyable)",
-      "url": "https://www.youtube.com/watch?v=Lj7lMpxgpcc",
-      "metrics": {
-        "views": 86953,
-        "likes": 2176,
-        "comments": 123
-      },
-      "category": "20",
-      "regionCode": "FR",
-      "timestamp": "2026-12-24T06:07:33.277Z",
-      "fetchedAt": "2026-12-24T06:07:33.278Z",
-      "views": 86953
+      "timestamp": "2026-12-24T13:55:47.158Z",
+      "fetchedAt": "2026-12-24T13:55:47.158Z",
+      "views": 161152
     },
     {
       "platform": "Youtube",
@@ -540,31 +412,79 @@
       "title": "Matcha",
       "url": "https://www.youtube.com/watch?v=l9wF4mmEQjg",
       "metrics": {
-        "views": 86613,
-        "likes": 3847,
-        "comments": 318
+        "views": 136688,
+        "likes": 5312,
+        "comments": 411
       },
       "category": "10",
       "regionCode": "FR",
-      "timestamp": "2026-12-24T06:07:33.277Z",
-      "fetchedAt": "2026-12-24T06:07:33.277Z",
-      "views": 86613
+      "timestamp": "2026-12-24T13:55:47.158Z",
+      "fetchedAt": "2026-12-24T13:55:47.158Z",
+      "views": 136688
     },
     {
       "platform": "Youtube",
-      "topicId": "EaiHD_v0h50",
-      "title": "QUI EST LE MEURTRIER de NOËL sur FORTNITE 🔪🩸 #18 (Ft WaZz)",
-      "url": "https://www.youtube.com/watch?v=EaiHD_v0h50",
+      "topicId": "NdF3qn4Jbxw",
+      "title": "JE DOIS RETIRER 999’999 POST-IT DE MA MAISON !! ",
+      "url": "https://www.youtube.com/watch?v=NdF3qn4Jbxw",
       "metrics": {
-        "views": 74674,
-        "likes": 3154,
-        "comments": 179
+        "views": 133578,
+        "likes": 1651,
+        "comments": 147
       },
       "category": "20",
       "regionCode": "FR",
-      "timestamp": "2026-12-24T06:07:33.277Z",
-      "fetchedAt": "2026-12-24T06:07:33.278Z",
-      "views": 74674
+      "timestamp": "2026-12-24T13:55:47.158Z",
+      "fetchedAt": "2026-12-24T13:55:47.158Z",
+      "views": 133578
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "Lj7lMpxgpcc",
+      "title": "Je débloque la NOUVELLE PIOCHE la plus RARE de la RELOAD.. (elle est incroyable)",
+      "url": "https://www.youtube.com/watch?v=Lj7lMpxgpcc",
+      "metrics": {
+        "views": 126765,
+        "likes": 2831,
+        "comments": 147
+      },
+      "category": "20",
+      "regionCode": "FR",
+      "timestamp": "2026-12-24T13:55:47.158Z",
+      "fetchedAt": "2026-12-24T13:55:47.158Z",
+      "views": 126765
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "hmdvZrCpQp8",
+      "title": "5 IDIOTS sur un Skyblock qui se Transforme Toutes les 2min sur Minecraft..",
+      "url": "https://www.youtube.com/watch?v=hmdvZrCpQp8",
+      "metrics": {
+        "views": 124785,
+        "likes": 4399,
+        "comments": 221
+      },
+      "category": "20",
+      "regionCode": "FR",
+      "timestamp": "2026-12-24T13:55:47.158Z",
+      "fetchedAt": "2026-12-24T13:55:47.158Z",
+      "views": 124785
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "Ev5vVKZLxSc",
+      "title": "Je me fais PASSER pour un ENFANT pour TESTER les STREAMERS !",
+      "url": "https://www.youtube.com/watch?v=Ev5vVKZLxSc",
+      "metrics": {
+        "views": 115149,
+        "likes": 2449,
+        "comments": 108
+      },
+      "category": "24",
+      "regionCode": "FR",
+      "timestamp": "2026-12-24T13:55:47.158Z",
+      "fetchedAt": "2026-12-24T13:55:47.158Z",
+      "views": 115149
     },
     {
       "platform": "Youtube",
@@ -572,47 +492,79 @@
       "title": "Nouveau personnage jouable dans GTA VI",
       "url": "https://www.youtube.com/watch?v=UPEnSms4slI",
       "metrics": {
-        "views": 73141,
-        "likes": 5139,
-        "comments": 315
+        "views": 107354,
+        "likes": 7082,
+        "comments": 407
       },
       "category": "23",
       "regionCode": "FR",
-      "timestamp": "2026-12-24T06:07:33.277Z",
-      "fetchedAt": "2026-12-24T06:07:33.278Z",
-      "views": 73141
+      "timestamp": "2026-12-24T13:55:47.158Z",
+      "fetchedAt": "2026-12-24T13:55:47.158Z",
+      "views": 107354
     },
     {
       "platform": "Youtube",
-      "topicId": "BCpipzGbihM",
-      "title": "Zed (ft. KLN) - Vision (Clip Officiel)",
-      "url": "https://www.youtube.com/watch?v=BCpipzGbihM",
+      "topicId": "IR7F6WeFTNU",
+      "title": "DESTRUCTION EN COUPLE ! (LG UHC)",
+      "url": "https://www.youtube.com/watch?v=IR7F6WeFTNU",
       "metrics": {
-        "views": 69594,
-        "likes": 2729,
-        "comments": 99
+        "views": 106674,
+        "likes": 5406,
+        "comments": 123
+      },
+      "category": "20",
+      "regionCode": "FR",
+      "timestamp": "2026-12-24T13:55:47.158Z",
+      "fetchedAt": "2026-12-24T13:55:47.158Z",
+      "views": 106674
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "7xLLerSH8FQ",
+      "title": "Seb JDG réagit au trailer SURPRENANT du film Zelda ! Pour une fois prometteur ?!",
+      "url": "https://www.youtube.com/watch?v=7xLLerSH8FQ",
+      "metrics": {
+        "views": 106573,
+        "likes": 1086,
+        "comments": 181
+      },
+      "category": "20",
+      "regionCode": "FR",
+      "timestamp": "2026-12-24T13:55:47.158Z",
+      "fetchedAt": "2026-12-24T13:55:47.158Z",
+      "views": 106573
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "t-fZ8rMbos8",
+      "title": "Niro - COSTARD (ft. M Huncho) (Clip Officiel)",
+      "url": "https://www.youtube.com/watch?v=t-fZ8rMbos8",
+      "metrics": {
+        "views": 96556,
+        "likes": 3122,
+        "comments": 183
       },
       "category": "10",
       "regionCode": "FR",
-      "timestamp": "2026-12-24T06:07:33.277Z",
-      "fetchedAt": "2026-12-24T06:07:33.278Z",
-      "views": 69594
+      "timestamp": "2026-12-24T13:55:47.158Z",
+      "fetchedAt": "2026-12-24T13:55:47.158Z",
+      "views": 96556
     },
     {
       "platform": "Youtube",
-      "topicId": "AKAIbcgEgjA",
-      "title": "THE LEGEND OF ZELDA : on dirait un film de fan ! (bande-annonce)",
-      "url": "https://www.youtube.com/watch?v=AKAIbcgEgjA",
+      "topicId": "EaiHD_v0h50",
+      "title": "QUI EST LE MEURTRIER de NOËL sur FORTNITE 🔪🩸 #18 (Ft WaZz)",
+      "url": "https://www.youtube.com/watch?v=EaiHD_v0h50",
       "metrics": {
-        "views": 64181,
-        "likes": 1102,
-        "comments": 263
+        "views": 92334,
+        "likes": 3754,
+        "comments": 180
       },
-      "category": "24",
+      "category": "20",
       "regionCode": "FR",
-      "timestamp": "2026-12-24T06:07:33.277Z",
-      "fetchedAt": "2026-12-24T06:07:33.278Z",
-      "views": 64181
+      "timestamp": "2026-12-24T13:55:47.158Z",
+      "fetchedAt": "2026-12-24T13:55:47.158Z",
+      "views": 92334
     },
     {
       "platform": "Youtube",
@@ -620,31 +572,31 @@
       "title": "SEB JDG REACT AU TRAILER DE THE LEGEND OF ZELDA ! 🤯 (LE FILM S'ANNONCE INCROYABLE ?!)",
       "url": "https://www.youtube.com/watch?v=V89O2hvwY-4",
       "metrics": {
-        "views": 61333,
-        "likes": 527,
-        "comments": 111
+        "views": 68019,
+        "likes": 556,
+        "comments": 120
       },
       "category": "22",
       "regionCode": "FR",
-      "timestamp": "2026-12-24T06:07:33.277Z",
-      "fetchedAt": "2026-12-24T06:07:33.278Z",
-      "views": 61333
+      "timestamp": "2026-12-24T13:55:47.158Z",
+      "fetchedAt": "2026-12-24T13:55:47.158Z",
+      "views": 68019
     },
     {
       "platform": "Youtube",
-      "topicId": "iwoz3zrCfDw",
-      "title": "PEUT-ON BATTRE LE MEILLEUR FREESTYLER FRANÇAIS EN 3VS1 HORSE ?! (ft Rasmelthor, D7, Flytz)",
-      "url": "https://www.youtube.com/watch?v=iwoz3zrCfDw",
+      "topicId": "AKAIbcgEgjA",
+      "title": "THE LEGEND OF ZELDA : on dirait un film de fan ! (bande-annonce)",
+      "url": "https://www.youtube.com/watch?v=AKAIbcgEgjA",
       "metrics": {
-        "views": 48695,
-        "likes": 1590,
-        "comments": 65
+        "views": 66307,
+        "likes": 1136,
+        "comments": 268
       },
-      "category": "20",
+      "category": "24",
       "regionCode": "FR",
-      "timestamp": "2026-12-24T06:07:33.277Z",
-      "fetchedAt": "2026-12-24T06:07:33.278Z",
-      "views": 48695
+      "timestamp": "2026-12-24T13:55:47.158Z",
+      "fetchedAt": "2026-12-24T13:55:47.158Z",
+      "views": 66307
     },
     {
       "platform": "Youtube",
@@ -652,15 +604,31 @@
       "title": "Le Problème à 3 corps - Saison 2 | Bande-annonce officielle VF | Netflix France",
       "url": "https://www.youtube.com/watch?v=xyKFN5_RXiw",
       "metrics": {
-        "views": 43322,
-        "likes": 360,
-        "comments": 32
+        "views": 58818,
+        "likes": 453,
+        "comments": 40
       },
       "category": "24",
       "regionCode": "FR",
-      "timestamp": "2026-12-24T06:07:33.277Z",
-      "fetchedAt": "2026-12-24T06:07:33.278Z",
-      "views": 43322
+      "timestamp": "2026-12-24T13:55:47.158Z",
+      "fetchedAt": "2026-12-24T13:55:47.158Z",
+      "views": 58818
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "4DoaH3PeLIM",
+      "title": "J'ai demandé à 4 IA de coder le jeu mobile le plus addictif",
+      "url": "https://www.youtube.com/watch?v=4DoaH3PeLIM",
+      "metrics": {
+        "views": 51354,
+        "likes": 2662,
+        "comments": 172
+      },
+      "category": "24",
+      "regionCode": "FR",
+      "timestamp": "2026-12-24T13:55:47.158Z",
+      "fetchedAt": "2026-12-24T13:55:47.158Z",
+      "views": 51354
     },
     {
       "platform": "Youtube",
@@ -668,31 +636,15 @@
       "title": "The Legend of ZELDA - ZELDA EVOLUTION ?",
       "url": "https://www.youtube.com/watch?v=ZwJxhkseqtg",
       "metrics": {
-        "views": 36119,
-        "likes": 786,
-        "comments": 152
+        "views": 45464,
+        "likes": 958,
+        "comments": 181
       },
       "category": "24",
       "regionCode": "FR",
-      "timestamp": "2026-12-24T06:07:33.277Z",
-      "fetchedAt": "2026-12-24T06:07:33.278Z",
-      "views": 36119
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "hhtZJXcSJSc",
-      "title": "JOSÈPHE Bande Annonce (2027) JoeyStarr",
-      "url": "https://www.youtube.com/watch?v=hhtZJXcSJSc",
-      "metrics": {
-        "views": 32164,
-        "likes": 129,
-        "comments": 15
-      },
-      "category": "1",
-      "regionCode": "FR",
-      "timestamp": "2026-12-24T06:07:33.277Z",
-      "fetchedAt": "2026-12-24T06:07:33.278Z",
-      "views": 32164
+      "timestamp": "2026-12-24T13:55:47.158Z",
+      "fetchedAt": "2026-12-24T13:55:47.158Z",
+      "views": 45464
     },
     {
       "platform": "Youtube",
@@ -700,31 +652,47 @@
       "title": "TIMAR (ft. KALASH) - COUCOU",
       "url": "https://www.youtube.com/watch?v=ByXeNRKJWlc",
       "metrics": {
-        "views": 27019,
-        "likes": 1581,
-        "comments": 59
+        "views": 40552,
+        "likes": 2196,
+        "comments": 74
       },
       "category": "22",
       "regionCode": "FR",
-      "timestamp": "2026-12-24T06:07:33.277Z",
-      "fetchedAt": "2026-12-24T06:07:33.278Z",
-      "views": 27019
+      "timestamp": "2026-12-24T13:55:47.158Z",
+      "fetchedAt": "2026-12-24T13:55:47.158Z",
+      "views": 40552
     },
     {
       "platform": "Youtube",
-      "topicId": "aT2oooTN40Q",
-      "title": "Réaction + Analyse et théories du trailer du film ZELDA",
-      "url": "https://www.youtube.com/watch?v=aT2oooTN40Q",
+      "topicId": "ZqCjH-OKuAE",
+      "title": "Ils Pensaient que j'étais Faible, jusqu'à ce que j'enlève ma Veste de 1 000 KG...",
+      "url": "https://www.youtube.com/watch?v=ZqCjH-OKuAE",
       "metrics": {
-        "views": 23095,
-        "likes": 557,
-        "comments": 68
+        "views": 35843,
+        "likes": 646,
+        "comments": 32
+      },
+      "category": "20",
+      "regionCode": "FR",
+      "timestamp": "2026-12-24T13:55:47.158Z",
+      "fetchedAt": "2026-12-24T13:55:47.158Z",
+      "views": 35843
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "hhtZJXcSJSc",
+      "title": "JOSÈPHE Bande Annonce (2027) JoeyStarr",
+      "url": "https://www.youtube.com/watch?v=hhtZJXcSJSc",
+      "metrics": {
+        "views": 35448,
+        "likes": 133,
+        "comments": 20
       },
       "category": "1",
       "regionCode": "FR",
-      "timestamp": "2026-12-24T06:07:33.277Z",
-      "fetchedAt": "2026-12-24T06:07:33.278Z",
-      "views": 23095
+      "timestamp": "2026-12-24T13:55:47.158Z",
+      "fetchedAt": "2026-12-24T13:55:47.158Z",
+      "views": 35448
     },
     {
       "platform": "Youtube",
@@ -732,15 +700,15 @@
       "title": "THE LEGEND OF ZELDA Bande Annonce VF (2027) Officielle",
       "url": "https://www.youtube.com/watch?v=6QCRUS2aIoo",
       "metrics": {
-        "views": 22470,
-        "likes": 235,
+        "views": 25401,
+        "likes": 253,
         "comments": 37
       },
       "category": "1",
       "regionCode": "FR",
-      "timestamp": "2026-12-24T06:07:33.277Z",
-      "fetchedAt": "2026-12-24T06:07:33.278Z",
-      "views": 22470
+      "timestamp": "2026-12-24T13:55:47.158Z",
+      "fetchedAt": "2026-12-24T13:55:47.158Z",
+      "views": 25401
     },
     {
       "platform": "Youtube",
@@ -748,15 +716,15 @@
       "title": "Roof",
       "url": "https://www.youtube.com/watch?v=UFcmjAQ2YRo",
       "metrics": {
-        "views": 18959,
-        "likes": 586,
-        "comments": 19
+        "views": 24092,
+        "likes": 762,
+        "comments": 26
       },
       "category": "10",
       "regionCode": "FR",
-      "timestamp": "2026-12-24T06:07:33.277Z",
-      "fetchedAt": "2026-12-24T06:07:33.278Z",
-      "views": 18959
+      "timestamp": "2026-12-24T13:55:47.158Z",
+      "fetchedAt": "2026-12-24T13:55:47.158Z",
+      "views": 24092
     },
     {
       "platform": "Youtube",
@@ -764,15 +732,31 @@
       "title": "POLTERGUYS | Bande-annonce officielle VF [Au cinéma le 5 mai 2027]",
       "url": "https://www.youtube.com/watch?v=Q2IY-1iIYB8",
       "metrics": {
-        "views": 15942,
-        "likes": 177,
-        "comments": 12
+        "views": 19599,
+        "likes": 206,
+        "comments": 13
       },
       "category": "1",
       "regionCode": "FR",
-      "timestamp": "2026-12-24T06:07:33.277Z",
-      "fetchedAt": "2026-12-24T06:07:33.278Z",
-      "views": 15942
+      "timestamp": "2026-12-24T13:55:47.158Z",
+      "fetchedAt": "2026-12-24T13:55:47.158Z",
+      "views": 19599
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "fPGOsgF_vcI",
+      "title": "🎄 Chansons de Noël Françaises 2027 🎅 Compilation des meilleurs chansons de Noël",
+      "url": "https://www.youtube.com/watch?v=fPGOsgF_vcI",
+      "metrics": {
+        "views": 15074,
+        "likes": 74,
+        "comments": 2
+      },
+      "category": "22",
+      "regionCode": "FR",
+      "timestamp": "2026-12-24T13:55:47.158Z",
+      "fetchedAt": "2026-12-24T13:55:47.158Z",
+      "views": 15074
     },
     {
       "platform": "Youtube",
@@ -780,15 +764,15 @@
       "title": "SOMNAMBULE Bande Annonce (2027) Tarek Boudali, Philippe Lacheau",
       "url": "https://www.youtube.com/watch?v=db-GAexbJvU",
       "metrics": {
-        "views": 11605,
-        "likes": 116,
-        "comments": 7
+        "views": 14554,
+        "likes": 148,
+        "comments": 11
       },
       "category": "1",
       "regionCode": "FR",
-      "timestamp": "2026-12-24T06:07:33.277Z",
-      "fetchedAt": "2026-12-24T06:07:33.278Z",
-      "views": 11605
+      "timestamp": "2026-12-24T13:55:47.158Z",
+      "fetchedAt": "2026-12-24T13:55:47.158Z",
+      "views": 14554
     },
     {
       "platform": "Youtube",
@@ -796,22 +780,22 @@
       "title": "HYPE OU PAS HYPE ? REACT AU TRAILER DU FILM ZELDA - NINTENBROS DIRECT",
       "url": "https://www.youtube.com/watch?v=ixiH6ZWnl-c",
       "metrics": {
-        "views": 8446,
-        "likes": 91,
-        "comments": 25
+        "views": 10570,
+        "likes": 111,
+        "comments": 35
       },
       "category": "1",
       "regionCode": "FR",
-      "timestamp": "2026-12-24T06:07:33.277Z",
-      "fetchedAt": "2026-12-24T06:07:33.278Z",
-      "views": 8446
+      "timestamp": "2026-12-24T13:55:47.158Z",
+      "fetchedAt": "2026-12-24T13:55:47.158Z",
+      "views": 10570
     }
   ],
   "meta": {
     "region": "FR",
-    "generatedAt": "2026-12-24T06:07:34.006Z",
-    "fetchedAt": "2026-12-24T06:07:33.278Z",
-    "videoCount": 50,
+    "generatedAt": "2026-12-24T13:55:47.696Z",
+    "fetchedAt": "2026-12-24T13:55:47.158Z",
+    "videoCount": 49,
     "cached": false,
     "source": "render-backend"
   }

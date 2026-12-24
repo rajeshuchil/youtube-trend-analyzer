@@ -4,7 +4,7 @@
   "refreshed": true,
   "page": 1,
   "limit": 50,
-  "count": 50,
+  "count": 49,
   "data": [
     {
       "platform": "Youtube",
@@ -12,31 +12,15 @@
       "title": "Pushpak Vimaan | Official Trailer | Jaideep Ahlawat, Abhishek Banerjee, Barun Sobti | Netflix",
       "url": "https://www.youtube.com/watch?v=xA8PqJ5xa8M",
       "metrics": {
-        "views": 17722034,
-        "likes": 17700,
-        "comments": 302
+        "views": 20195653,
+        "likes": 18210,
+        "comments": 305
       },
       "category": "24",
       "regionCode": "IN",
-      "timestamp": "2026-12-24T06:07:20.386Z",
-      "fetchedAt": "2026-12-24T06:07:20.386Z",
-      "views": 17722034
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "SiHZmWLdsEw",
-      "title": "Golmaal 5 (Title Track) | Ajay, Akshay, Arshad, Tusshar, Kunal, Shreyas, Sharman | Rohit Shetty",
-      "url": "https://www.youtube.com/watch?v=SiHZmWLdsEw",
-      "metrics": {
-        "views": 17663043,
-        "likes": 65682,
-        "comments": 1831
-      },
-      "category": "10",
-      "regionCode": "IN",
-      "timestamp": "2026-12-24T06:07:20.386Z",
-      "fetchedAt": "2026-12-24T06:07:20.386Z",
-      "views": 17663043
+      "timestamp": "2026-12-24T13:55:34.803Z",
+      "fetchedAt": "2026-12-24T13:55:34.803Z",
+      "views": 20195653
     },
     {
       "platform": "Youtube",
@@ -44,15 +28,15 @@
       "title": "SILAA | Official Teaser | Harshvardhan Rane | Sadia Khateeb | Omung Kumar | 5th February 2027",
       "url": "https://www.youtube.com/watch?v=0S7yiApguy8",
       "metrics": {
-        "views": 10733966,
-        "likes": 19689,
-        "comments": 1642
+        "views": 11109755,
+        "likes": 29565,
+        "comments": 1702
       },
       "category": "10",
       "regionCode": "IN",
-      "timestamp": "2026-12-24T06:07:20.386Z",
-      "fetchedAt": "2026-12-24T06:07:20.386Z",
-      "views": 10733966
+      "timestamp": "2026-12-24T13:55:34.803Z",
+      "fetchedAt": "2026-12-24T13:55:34.803Z",
+      "views": 11109755
     },
     {
       "platform": "Youtube",
@@ -60,79 +44,15 @@
       "title": "G2 THUNDER | Adivi Sesh | Emraan Hashmi | Wamiqa Gabbi | Vinay Sirigineedi | PMF, AAA & AK",
       "url": "https://www.youtube.com/watch?v=zE9yQVobnp4",
       "metrics": {
-        "views": 9618815,
-        "likes": 66133,
-        "comments": 2698
+        "views": 9763943,
+        "likes": 67078,
+        "comments": 2713
       },
       "category": "24",
       "regionCode": "IN",
-      "timestamp": "2026-12-24T06:07:20.386Z",
-      "fetchedAt": "2026-12-24T06:07:20.386Z",
-      "views": 9618815
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "NuLeLRM9LMw",
-      "title": "Raghukula Tilaka - Lyrical | Reality | Kiran Abbavaram | Devika Bhatt | Bheems Ceciroleo",
-      "url": "https://www.youtube.com/watch?v=NuLeLRM9LMw",
-      "metrics": {
-        "views": 7591752,
-        "likes": 65466,
-        "comments": 1189
-      },
-      "category": "10",
-      "regionCode": "IN",
-      "timestamp": "2026-12-24T06:07:20.386Z",
-      "fetchedAt": "2026-12-24T06:07:20.386Z",
-      "views": 7591752
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "vKhEwAI9WzY",
-      "title": "VENOM REWORK TRAILER + SHOWCASE | Blox Fruits",
-      "url": "https://www.youtube.com/watch?v=vKhEwAI9WzY",
-      "metrics": {
-        "views": 6587156,
-        "likes": 219784,
-        "comments": 46289
-      },
-      "category": "20",
-      "regionCode": "IN",
-      "timestamp": "2026-12-24T06:07:20.386Z",
-      "fetchedAt": "2026-12-24T06:07:20.386Z",
-      "views": 6587156
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "7klpDMuJxig",
-      "title": "THE SOUL OF YELLAMMA Lyrical | Yellamma | Devi Sri Prasad | Venu Yeldandi | Raju - Shirish",
-      "url": "https://www.youtube.com/watch?v=7klpDMuJxig",
-      "metrics": {
-        "views": 5964557,
-        "likes": 122995,
-        "comments": 5052
-      },
-      "category": "10",
-      "regionCode": "IN",
-      "timestamp": "2026-12-24T06:07:20.386Z",
-      "fetchedAt": "2026-12-24T06:07:20.386Z",
-      "views": 5964557
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "ZAq7g6YjI6w",
-      "title": "𝗠𝗜𝗦𝗦𝗜𝗢𝗡 𝟯𝗣𝗘𝗔𝗧: A legacy worth fighting for. 🔥🎬🍿 | IPL 2027 | RCB",
-      "url": "https://www.youtube.com/watch?v=ZAq7g6YjI6w",
-      "metrics": {
-        "views": 5938449,
-        "likes": 228195,
-        "comments": 7982
-      },
-      "category": "17",
-      "regionCode": "IN",
-      "timestamp": "2026-12-24T06:07:20.386Z",
-      "fetchedAt": "2026-12-24T06:07:20.386Z",
-      "views": 5938449
+      "timestamp": "2026-12-24T13:55:34.803Z",
+      "fetchedAt": "2026-12-24T13:55:34.803Z",
+      "views": 9763943
     },
     {
       "platform": "Youtube",
@@ -140,15 +60,47 @@
       "title": "O.M - FA FA FA Official Video Song | Dhanush | Mammootty | Sai Pallavi | Rajkumar | Sai Abhyankkar",
       "url": "https://www.youtube.com/watch?v=OZsEX6C9djo",
       "metrics": {
-        "views": 5851191,
-        "likes": 38967,
-        "comments": 528
+        "views": 7048121,
+        "likes": 44316,
+        "comments": 561
       },
       "category": "24",
       "regionCode": "IN",
-      "timestamp": "2026-12-24T06:07:20.386Z",
-      "fetchedAt": "2026-12-24T06:07:20.386Z",
-      "views": 5851191
+      "timestamp": "2026-12-24T13:55:34.803Z",
+      "fetchedAt": "2026-12-24T13:55:34.803Z",
+      "views": 7048121
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "7klpDMuJxig",
+      "title": "THE SOUL OF YELLAMMA Lyrical | Yellamma | Devi Sri Prasad | Venu Yeldandi | Raju - Shirish",
+      "url": "https://www.youtube.com/watch?v=7klpDMuJxig",
+      "metrics": {
+        "views": 6320015,
+        "likes": 126018,
+        "comments": 5176
+      },
+      "category": "10",
+      "regionCode": "IN",
+      "timestamp": "2026-12-24T13:55:34.803Z",
+      "fetchedAt": "2026-12-24T13:55:34.803Z",
+      "views": 6320015
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "ZAq7g6YjI6w",
+      "title": "𝗠𝗜𝗦𝗦𝗜𝗢𝗡 𝟯𝗣𝗘𝗔𝗧: A legacy worth fighting for. 🔥🎬🍿 | IPL 2027 | RCB",
+      "url": "https://www.youtube.com/watch?v=ZAq7g6YjI6w",
+      "metrics": {
+        "views": 6090052,
+        "likes": 231545,
+        "comments": 8069
+      },
+      "category": "17",
+      "regionCode": "IN",
+      "timestamp": "2026-12-24T13:55:34.803Z",
+      "fetchedAt": "2026-12-24T13:55:34.803Z",
+      "views": 6090052
     },
     {
       "platform": "Youtube",
@@ -156,31 +108,15 @@
       "title": "Dada Release Trailer | NBK | Kajal Aggarwal | Manchu Manoj | Gopichandh Malineni | Thaman",
       "url": "https://www.youtube.com/watch?v=vwyPoNchE5s",
       "metrics": {
-        "views": 5414437,
-        "likes": 24837,
-        "comments": 1062
+        "views": 5565876,
+        "likes": 25421,
+        "comments": 1076
       },
       "category": "1",
       "regionCode": "IN",
-      "timestamp": "2026-12-24T06:07:20.386Z",
-      "fetchedAt": "2026-12-24T06:07:20.386Z",
-      "views": 5414437
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "YuCgdoYsGrE",
-      "title": "GTA 5 LIVE Gameplay Truck Checking",
-      "url": "https://www.youtube.com/watch?v=YuCgdoYsGrE",
-      "metrics": {
-        "views": 4879525,
-        "likes": 4869,
-        "comments": 1
-      },
-      "category": "20",
-      "regionCode": "IN",
-      "timestamp": "2026-12-24T06:07:20.386Z",
-      "fetchedAt": "2026-12-24T06:07:20.386Z",
-      "views": 4879525
+      "timestamp": "2026-12-24T13:55:34.803Z",
+      "fetchedAt": "2026-12-24T13:55:34.803Z",
+      "views": 5565876
     },
     {
       "platform": "Youtube",
@@ -188,63 +124,15 @@
       "title": "VISA Trailer | Vintara Saradaga | Ashok Galla, Sri Gouri Priya, Rahul Vijay, Shivathmika | Udbhav",
       "url": "https://www.youtube.com/watch?v=Bj-s4G1bgDw",
       "metrics": {
-        "views": 3859676,
-        "likes": 8616,
-        "comments": 165
+        "views": 4532776,
+        "likes": 9827,
+        "comments": 183
       },
       "category": "24",
       "regionCode": "IN",
-      "timestamp": "2026-12-24T06:07:20.386Z",
-      "fetchedAt": "2026-12-24T06:07:20.386Z",
-      "views": 3859676
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "HCosqvY9-pk",
-      "title": "George Krish Official Teaser | Sharwa | Manasa Varanasi | Sreenu Vaitla | Anil Sunkara",
-      "url": "https://www.youtube.com/watch?v=HCosqvY9-pk",
-      "metrics": {
-        "views": 3007467,
-        "likes": 27866,
-        "comments": 1398
-      },
-      "category": "1",
-      "regionCode": "IN",
-      "timestamp": "2026-12-24T06:07:20.386Z",
-      "fetchedAt": "2026-12-24T06:07:20.386Z",
-      "views": 3007467
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "p9HiQhI91cI",
-      "title": "chain together live with @ARCANE-GAMING14 #shortslive #chaintogethergame",
-      "url": "https://www.youtube.com/watch?v=p9HiQhI91cI",
-      "metrics": {
-        "views": 2762342,
-        "likes": 3947,
-        "comments": 3
-      },
-      "category": "20",
-      "regionCode": "IN",
-      "timestamp": "2026-12-24T06:07:20.386Z",
-      "fetchedAt": "2026-12-24T06:07:20.386Z",
-      "views": 2762342
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "9IoLjSqKYTc",
-      "title": "GTA 5 LIVE  #gta5 #shortslive #gaming",
-      "url": "https://www.youtube.com/watch?v=9IoLjSqKYTc",
-      "metrics": {
-        "views": 2474223,
-        "likes": 2711,
-        "comments": 0
-      },
-      "category": "20",
-      "regionCode": "IN",
-      "timestamp": "2026-12-24T06:07:20.386Z",
-      "fetchedAt": "2026-12-24T06:07:20.386Z",
-      "views": 2474223
+      "timestamp": "2026-12-24T13:55:34.803Z",
+      "fetchedAt": "2026-12-24T13:55:34.803Z",
+      "views": 4532776
     },
     {
       "platform": "Youtube",
@@ -252,15 +140,31 @@
       "title": "Andama Chandama Lyrical - Dada | God Of Masses | Kajal Aggarwal | Thaman S |Mohit Chauhan & Anjana S",
       "url": "https://www.youtube.com/watch?v=W45pVour10c",
       "metrics": {
-        "views": 2392310,
-        "likes": 19346,
-        "comments": 1181
+        "views": 3447237,
+        "likes": 21184,
+        "comments": 1231
       },
       "category": "10",
       "regionCode": "IN",
-      "timestamp": "2026-12-24T06:07:20.386Z",
-      "fetchedAt": "2026-12-24T06:07:20.386Z",
-      "views": 2392310
+      "timestamp": "2026-12-24T13:55:34.803Z",
+      "fetchedAt": "2026-12-24T13:55:34.803Z",
+      "views": 3447237
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "HCosqvY9-pk",
+      "title": "George Krish Official Teaser | Sharwa | Manasa Varanasi | Sreenu Vaitla | Anil Sunkara",
+      "url": "https://www.youtube.com/watch?v=HCosqvY9-pk",
+      "metrics": {
+        "views": 3074072,
+        "likes": 28229,
+        "comments": 1400
+      },
+      "category": "1",
+      "regionCode": "IN",
+      "timestamp": "2026-12-24T13:55:34.803Z",
+      "fetchedAt": "2026-12-24T13:55:34.803Z",
+      "views": 3074072
     },
     {
       "platform": "Youtube",
@@ -268,15 +172,63 @@
       "title": "#Video | लसरलS राजा जी | Power Star #Pawan Singh | Lasral Raja Ji | New Bhojpuri Song 2026",
       "url": "https://www.youtube.com/watch?v=3ZiIDp7GfUE",
       "metrics": {
-        "views": 2242432,
-        "likes": 91329,
-        "comments": 10081
+        "views": 2917704,
+        "likes": 99220,
+        "comments": 10688
       },
       "category": "10",
       "regionCode": "IN",
-      "timestamp": "2026-12-24T06:07:20.386Z",
-      "fetchedAt": "2026-12-24T06:07:20.386Z",
-      "views": 2242432
+      "timestamp": "2026-12-24T13:55:34.803Z",
+      "fetchedAt": "2026-12-24T13:55:34.803Z",
+      "views": 2917704
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "p9HiQhI91cI",
+      "title": "chain together live with @ARCANE-GAMING14 #shortslive #chaintogethergame",
+      "url": "https://www.youtube.com/watch?v=p9HiQhI91cI",
+      "metrics": {
+        "views": 2763716,
+        "likes": 3947,
+        "comments": 3
+      },
+      "category": "20",
+      "regionCode": "IN",
+      "timestamp": "2026-12-24T13:55:34.803Z",
+      "fetchedAt": "2026-12-24T13:55:34.803Z",
+      "views": 2763716
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "u_7d4muKGWw",
+      "title": "GTA 5 LIVE TRUCKS GAMEPLAY  #gta5 #shortsfeed  #gaming",
+      "url": "https://www.youtube.com/watch?v=u_7d4muKGWw",
+      "metrics": {
+        "views": 2525920,
+        "likes": 3068,
+        "comments": 0
+      },
+      "category": "20",
+      "regionCode": "IN",
+      "timestamp": "2026-12-24T13:55:34.803Z",
+      "fetchedAt": "2026-12-24T13:55:34.803Z",
+      "views": 2525920
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "9IoLjSqKYTc",
+      "title": "GTA 5 LIVE  #gta5 #shortslive #gaming",
+      "url": "https://www.youtube.com/watch?v=9IoLjSqKYTc",
+      "metrics": {
+        "views": 2474541,
+        "likes": 2697,
+        "comments": 0
+      },
+      "category": "20",
+      "regionCode": "IN",
+      "timestamp": "2026-12-24T13:55:34.803Z",
+      "fetchedAt": "2026-12-24T13:55:34.803Z",
+      "views": 2474541
     },
     {
       "platform": "Youtube",
@@ -284,15 +236,31 @@
       "title": "#Video |  ए पहुना | #Khesari Lal Yadav |Pari Pandey|  A Pahuna | New Bhojpuri Song 2026",
       "url": "https://www.youtube.com/watch?v=zk1kruCMf_o",
       "metrics": {
-        "views": 1952875,
-        "likes": 96135,
-        "comments": 9358
+        "views": 2319481,
+        "likes": 103284,
+        "comments": 9880
       },
       "category": "10",
       "regionCode": "IN",
-      "timestamp": "2026-12-24T06:07:20.386Z",
-      "fetchedAt": "2026-12-24T06:07:20.386Z",
-      "views": 1952875
+      "timestamp": "2026-12-24T13:55:34.803Z",
+      "fetchedAt": "2026-12-24T13:55:34.803Z",
+      "views": 2319481
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "r7wqpSN49dY",
+      "title": "Cuckoo - Video Song | Inji Vellam | Mani Ratnam |AR Rahman |Vijay Sethupathi, Sai Pallavi,Subaskaran",
+      "url": "https://www.youtube.com/watch?v=r7wqpSN49dY",
+      "metrics": {
+        "views": 2012451,
+        "likes": 22172,
+        "comments": 1275
+      },
+      "category": "10",
+      "regionCode": "IN",
+      "timestamp": "2026-12-24T13:55:34.803Z",
+      "fetchedAt": "2026-12-24T13:55:34.803Z",
+      "views": 2012451
     },
     {
       "platform": "Youtube",
@@ -300,63 +268,15 @@
       "title": "SAVDHAAN INDIA (Official Videos) Masoom Sharma | Khushi Baliyan, Swara Verma, New Haryanvi Song 2026",
       "url": "https://www.youtube.com/watch?v=NvSoTQd84fs",
       "metrics": {
-        "views": 1595247,
-        "likes": 23693,
-        "comments": 1407
+        "views": 1954449,
+        "likes": 35136,
+        "comments": 2474
       },
       "category": "10",
       "regionCode": "IN",
-      "timestamp": "2026-12-24T06:07:20.386Z",
-      "fetchedAt": "2026-12-24T06:07:20.386Z",
-      "views": 1595247
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "zreqJOmpjEU",
-      "title": "मोहब्बत के SUPPLIER | SANJAY YADUVANSHI | SANJAY SULTANPURIYA ( OFFICIAL VIDEO ) ",
-      "url": "https://www.youtube.com/watch?v=zreqJOmpjEU",
-      "metrics": {
-        "views": 1181106,
-        "likes": 56129,
-        "comments": 5653
-      },
-      "category": "10",
-      "regionCode": "IN",
-      "timestamp": "2026-12-24T06:07:20.386Z",
-      "fetchedAt": "2026-12-24T06:07:20.386Z",
-      "views": 1181106
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "OSWz-1IRiLY",
-      "title": "💥Riya Ko Swimming Pool Se Shark Le Gyi 🦈🤯 Indian Theft Aura Simulator",
-      "url": "https://www.youtube.com/watch?v=OSWz-1IRiLY",
-      "metrics": {
-        "views": 1110107,
-        "likes": 0,
-        "comments": 41
-      },
-      "category": "20",
-      "regionCode": "IN",
-      "timestamp": "2026-12-24T06:07:20.386Z",
-      "fetchedAt": "2026-12-24T06:07:20.386Z",
-      "views": 1110107
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "bKFcPI6kMY8",
-      "title": "This Villager Flooded the Entire Village in Minecraft..",
-      "url": "https://www.youtube.com/watch?v=bKFcPI6kMY8",
-      "metrics": {
-        "views": 991630,
-        "likes": 6769,
-        "comments": 242
-      },
-      "category": "20",
-      "regionCode": "IN",
-      "timestamp": "2026-12-24T06:07:20.386Z",
-      "fetchedAt": "2026-12-24T06:07:20.386Z",
-      "views": 991630
+      "timestamp": "2026-12-24T13:55:34.803Z",
+      "fetchedAt": "2026-12-24T13:55:34.803Z",
+      "views": 1954449
     },
     {
       "platform": "Youtube",
@@ -364,47 +284,63 @@
       "title": "Pocket Rockkets Telugu Trailer | Niharika Konidela | Trinadh, Nirmal & Shriya | Rudra | Max City",
       "url": "https://www.youtube.com/watch?v=c5S7kUgsElY",
       "metrics": {
-        "views": 967701,
-        "likes": 3175,
-        "comments": 55
+        "views": 1643060,
+        "likes": 9327,
+        "comments": 60
       },
       "category": "24",
       "regionCode": "IN",
-      "timestamp": "2026-12-24T06:07:20.386Z",
-      "fetchedAt": "2026-12-24T06:07:20.386Z",
-      "views": 967701
+      "timestamp": "2026-12-24T13:55:34.803Z",
+      "fetchedAt": "2026-12-24T13:55:34.803Z",
+      "views": 1643060
     },
     {
       "platform": "Youtube",
-      "topicId": "DAq3UYcr9Es",
-      "title": "🔴 LIVE | Top 1 Grandmaster Push 🔥 | Free Fire Shorts Live #shorts  #shortslive  #freefire",
-      "url": "https://www.youtube.com/watch?v=DAq3UYcr9Es",
+      "topicId": "JQxLD6tYGf8",
+      "title": "Granny Live 😉😱| GRANNY GAMEPLAY | #shorts #shortsfeed #shortslive #granny #horror #gta6",
+      "url": "https://www.youtube.com/watch?v=JQxLD6tYGf8",
       "metrics": {
-        "views": 923760,
-        "likes": 6153,
-        "comments": 6
+        "views": 1483473,
+        "likes": 0,
+        "comments": 1
       },
       "category": "20",
       "regionCode": "IN",
-      "timestamp": "2026-12-24T06:07:20.386Z",
-      "fetchedAt": "2026-12-24T06:07:20.386Z",
-      "views": 923760
+      "timestamp": "2026-12-24T13:55:34.803Z",
+      "fetchedAt": "2026-12-24T13:55:34.803Z",
+      "views": 1483473
     },
     {
       "platform": "Youtube",
-      "topicId": "_6Qi2uoS5zg",
-      "title": "Balayya Dada Movie New Release Trailer || Manchu Manoj || Kajal Aggarwal || Gopichandh Malineni",
-      "url": "https://www.youtube.com/watch?v=_6Qi2uoS5zg",
+      "topicId": "sbz3OPnh5cs",
+      "title": "GTA 5 LIVE 🔥 #gta5 #shortslive #gaming",
+      "url": "https://www.youtube.com/watch?v=sbz3OPnh5cs",
       "metrics": {
-        "views": 910173,
-        "likes": 3549,
-        "comments": 103
+        "views": 1459933,
+        "likes": 3609,
+        "comments": 1
       },
-      "category": "22",
+      "category": "20",
       "regionCode": "IN",
-      "timestamp": "2026-12-24T06:07:20.386Z",
-      "fetchedAt": "2026-12-24T06:07:20.386Z",
-      "views": 910173
+      "timestamp": "2026-12-24T13:55:34.803Z",
+      "fetchedAt": "2026-12-24T13:55:34.803Z",
+      "views": 1459933
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "zreqJOmpjEU",
+      "title": "मोहब्बत के SUPPLIER | SANJAY YADUVANSHI | SANJAY SULTANPURIYA ( OFFICIAL VIDEO ) ",
+      "url": "https://www.youtube.com/watch?v=zreqJOmpjEU",
+      "metrics": {
+        "views": 1403011,
+        "likes": 60552,
+        "comments": 5977
+      },
+      "category": "10",
+      "regionCode": "IN",
+      "timestamp": "2026-12-24T13:55:34.803Z",
+      "fetchedAt": "2026-12-24T13:55:34.803Z",
+      "views": 1403011
     },
     {
       "platform": "Youtube",
@@ -412,15 +348,63 @@
       "title": "Chhota Sheru Slapped Sheru Bhai - Sheru Bhai Life Simulator",
       "url": "https://www.youtube.com/watch?v=FlM1yI9g53E",
       "metrics": {
-        "views": 832221,
-        "likes": 2082,
-        "comments": 19
+        "views": 1245596,
+        "likes": 3040,
+        "comments": 23
       },
       "category": "20",
       "regionCode": "IN",
-      "timestamp": "2026-12-24T06:07:20.386Z",
-      "fetchedAt": "2026-12-24T06:07:20.386Z",
-      "views": 832221
+      "timestamp": "2026-12-24T13:55:34.803Z",
+      "fetchedAt": "2026-12-24T13:55:34.803Z",
+      "views": 1245596
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "OSWz-1IRiLY",
+      "title": "💥Riya Ko Swimming Pool Se Shark Le Gyi 🦈🤯 Indian Theft Aura Simulator",
+      "url": "https://www.youtube.com/watch?v=OSWz-1IRiLY",
+      "metrics": {
+        "views": 1177362,
+        "likes": 0,
+        "comments": 42
+      },
+      "category": "20",
+      "regionCode": "IN",
+      "timestamp": "2026-12-24T13:55:34.803Z",
+      "fetchedAt": "2026-12-24T13:55:34.803Z",
+      "views": 1177362
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "_6Qi2uoS5zg",
+      "title": "Balayya Dada Movie New Release Trailer || Manchu Manoj || Kajal Aggarwal || Gopichandh Malineni",
+      "url": "https://www.youtube.com/watch?v=_6Qi2uoS5zg",
+      "metrics": {
+        "views": 1045143,
+        "likes": 4103,
+        "comments": 106
+      },
+      "category": "22",
+      "regionCode": "IN",
+      "timestamp": "2026-12-24T13:55:34.803Z",
+      "fetchedAt": "2026-12-24T13:55:34.803Z",
+      "views": 1045143
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "EZvdTcak4ts",
+      "title": "Jumanji: Open World - Final Hindi Trailer | In Cinemas Dec 31 | Samay Raina - Dubbing For Kevin Hart",
+      "url": "https://www.youtube.com/watch?v=EZvdTcak4ts",
+      "metrics": {
+        "views": 952530,
+        "likes": 12931,
+        "comments": 616
+      },
+      "category": "24",
+      "regionCode": "IN",
+      "timestamp": "2026-12-24T13:55:34.803Z",
+      "fetchedAt": "2026-12-24T13:55:34.803Z",
+      "views": 952530
     },
     {
       "platform": "Youtube",
@@ -428,79 +412,15 @@
       "title": "I JOINED GAMES THAT NOBODY PLAYS ANYMORE IN ROBLOX !!",
       "url": "https://www.youtube.com/watch?v=-ekexJrMGok",
       "metrics": {
-        "views": 790888,
-        "likes": 7429,
-        "comments": 2386
+        "views": 942792,
+        "likes": 8164,
+        "comments": 2752
       },
       "category": "20",
       "regionCode": "IN",
-      "timestamp": "2026-12-24T06:07:20.386Z",
-      "fetchedAt": "2026-12-24T06:07:20.386Z",
-      "views": 790888
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "D4NyU8po4cY",
-      "title": "2027 आते ही छा गया ये भजन || Best Krishan Bhajan 2027 || 2027 Ke Krishan Bhajans || 2027 Bhajan",
-      "url": "https://www.youtube.com/watch?v=D4NyU8po4cY",
-      "metrics": {
-        "views": 758573,
-        "likes": 1247,
-        "comments": 26
-      },
-      "category": "10",
-      "regionCode": "IN",
-      "timestamp": "2026-12-24T06:07:20.386Z",
-      "fetchedAt": "2026-12-24T06:07:20.386Z",
-      "views": 758573
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "EZvdTcak4ts",
-      "title": "Jumanji: Open World - Final Hindi Trailer | Exclusively In Cinemas December 31",
-      "url": "https://www.youtube.com/watch?v=EZvdTcak4ts",
-      "metrics": {
-        "views": 754651,
-        "likes": 10474,
-        "comments": 498
-      },
-      "category": "24",
-      "regionCode": "IN",
-      "timestamp": "2026-12-24T06:07:20.386Z",
-      "fetchedAt": "2026-12-24T06:07:20.386Z",
-      "views": 754651
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "oo_BNUpbfCE",
-      "title": "Our Doomsday Experience! King Trailer - Men of culture 263",
-      "url": "https://www.youtube.com/watch?v=oo_BNUpbfCE",
-      "metrics": {
-        "views": 670506,
-        "likes": 14157,
-        "comments": 1746
-      },
-      "category": "24",
-      "regionCode": "IN",
-      "timestamp": "2026-12-24T06:07:20.386Z",
-      "fetchedAt": "2026-12-24T06:07:20.386Z",
-      "views": 670506
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "3lcn8p30eK8",
-      "title": "Sheru Bhai Riya Se Milne Pahunch Gaya Jungle Mein😜! In Indian Theft Aura Simulator Game🔥",
-      "url": "https://www.youtube.com/watch?v=3lcn8p30eK8",
-      "metrics": {
-        "views": 645176,
-        "likes": 5682,
-        "comments": 19
-      },
-      "category": "20",
-      "regionCode": "IN",
-      "timestamp": "2026-12-24T06:07:20.386Z",
-      "fetchedAt": "2026-12-24T06:07:20.386Z",
-      "views": 645176
+      "timestamp": "2026-12-24T13:55:34.803Z",
+      "fetchedAt": "2026-12-24T13:55:34.803Z",
+      "views": 942792
     },
     {
       "platform": "Youtube",
@@ -508,159 +428,15 @@
       "title": "From Birth to Death as SANTA CLAUSE in Minecraft..",
       "url": "https://www.youtube.com/watch?v=QOmGoBmYxRc",
       "metrics": {
-        "views": 630350,
-        "likes": 6285,
-        "comments": 481
+        "views": 899472,
+        "likes": 7727,
+        "comments": 579
       },
       "category": "20",
       "regionCode": "IN",
-      "timestamp": "2026-12-24T06:07:20.386Z",
-      "fetchedAt": "2026-12-24T06:07:20.386Z",
-      "views": 630350
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "1P8CuaGgwik",
-      "title": "Finally SHERU BHAI MEET SAPUA BHAI😱 House Upgrade",
-      "url": "https://www.youtube.com/watch?v=1P8CuaGgwik",
-      "metrics": {
-        "views": 552475,
-        "likes": 4534,
-        "comments": 1983
-      },
-      "category": "20",
-      "regionCode": "IN",
-      "timestamp": "2026-12-24T06:07:20.386Z",
-      "fetchedAt": "2026-12-24T06:07:20.386Z",
-      "views": 552475
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "D2UYJ4jl4jI",
-      "title": "Cafe Firaaq | Official Trailer | Ahad Raza Mir & Yumna Zaidi | Coming soon on Drama Diaries Prime",
-      "url": "https://www.youtube.com/watch?v=D2UYJ4jl4jI",
-      "metrics": {
-        "views": 533275,
-        "likes": 5097,
-        "comments": 207
-      },
-      "category": "24",
-      "regionCode": "IN",
-      "timestamp": "2026-12-24T06:07:20.386Z",
-      "fetchedAt": "2026-12-24T06:07:20.386Z",
-      "views": 533275
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "Trl4AEAniBQ",
-      "title": "पांच के नाच | Pawan Singh का गर्दा उड़ाने वाला भोजपुरी गाना | Panche Ke Nache Aiha | New Song 2026",
-      "url": "https://www.youtube.com/watch?v=Trl4AEAniBQ",
-      "metrics": {
-        "views": 479928,
-        "likes": 1318,
-        "comments": 12
-      },
-      "category": "10",
-      "regionCode": "IN",
-      "timestamp": "2026-12-24T06:07:20.386Z",
-      "fetchedAt": "2026-12-24T06:07:20.386Z",
-      "views": 479928
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "YSyODtoqURE",
-      "title": "Top 10 Dattachi Gani दत्ताची गाणी | दत्त जयंती गाणी | Devachi Gani | Aarti, Stuti | Dattaguru Song",
-      "url": "https://www.youtube.com/watch?v=YSyODtoqURE",
-      "metrics": {
-        "views": 422177,
-        "likes": 1007,
-        "comments": 28
-      },
-      "category": "10",
-      "regionCode": "IN",
-      "timestamp": "2026-12-24T06:07:20.386Z",
-      "fetchedAt": "2026-12-24T06:07:20.386Z",
-      "views": 422177
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "7fbQ7iIB2jw",
-      "title": "LIVE श्री हनुमान चालीसा 🌺🙏| Shree Hanuman Chalisa Original Video |🙏🌺| GULSHAN KUMAR | HARIHARAN | 8K",
-      "url": "https://www.youtube.com/watch?v=7fbQ7iIB2jw",
-      "metrics": {
-        "views": 407628,
-        "likes": 1505,
-        "comments": 80
-      },
-      "category": "22",
-      "regionCode": "IN",
-      "timestamp": "2026-12-24T06:07:20.386Z",
-      "fetchedAt": "2026-12-24T06:07:20.386Z",
-      "views": 407628
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "I3liy4FeGoA",
-      "title": "Renigunta 2 - Official Trailer | Johnny | Shali Nivekas | Manu Ravichandran",
-      "url": "https://www.youtube.com/watch?v=I3liy4FeGoA",
-      "metrics": {
-        "views": 388508,
-        "likes": 4292,
-        "comments": 128
-      },
-      "category": "24",
-      "regionCode": "IN",
-      "timestamp": "2026-12-24T06:07:20.386Z",
-      "fetchedAt": "2026-12-24T06:07:20.386Z",
-      "views": 388508
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "u2g163V0-9Q",
-      "title": "Franklin & Shinchan Cry After Baby Lion's Car Accident! 💔IN GTA V TAMIL",
-      "url": "https://www.youtube.com/watch?v=u2g163V0-9Q",
-      "metrics": {
-        "views": 379324,
-        "likes": 11983,
-        "comments": 883
-      },
-      "category": "20",
-      "regionCode": "IN",
-      "timestamp": "2026-12-24T06:07:20.386Z",
-      "fetchedAt": "2026-12-24T06:07:20.386Z",
-      "views": 379324
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "w-LZ12jNb-w",
-      "title": "#HotstarSpecials Anali | Malayalam Official Trailer | January 12 | JioHotstar",
-      "url": "https://www.youtube.com/watch?v=w-LZ12jNb-w",
-      "metrics": {
-        "views": 366605,
-        "likes": 2553,
-        "comments": 168
-      },
-      "category": "24",
-      "regionCode": "IN",
-      "timestamp": "2026-12-24T06:07:20.386Z",
-      "fetchedAt": "2026-12-24T06:07:20.386Z",
-      "views": 366605
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "q8uvrr2vdmo",
-      "title": "Motka Ke Biyah Season 3 Official Trailer || मोटका के बियाह || BYE Creation || Amit Parimal",
-      "url": "https://www.youtube.com/watch?v=q8uvrr2vdmo",
-      "metrics": {
-        "views": 352568,
-        "likes": 9735,
-        "comments": 541
-      },
-      "category": "23",
-      "regionCode": "IN",
-      "timestamp": "2026-12-24T06:07:20.386Z",
-      "fetchedAt": "2026-12-24T06:07:20.386Z",
-      "views": 352568
+      "timestamp": "2026-12-24T13:55:34.803Z",
+      "fetchedAt": "2026-12-24T13:55:34.803Z",
+      "views": 899472
     },
     {
       "platform": "Youtube",
@@ -668,31 +444,111 @@
       "title": "KING | Official Trailer | Releasing at PVR INOX on Dec 24!",
       "url": "https://www.youtube.com/watch?v=qKGCxBLO3FU",
       "metrics": {
-        "views": 315908,
-        "likes": 2258,
-        "comments": 90
+        "views": 849265,
+        "likes": 5691,
+        "comments": 249
       },
       "category": "24",
       "regionCode": "IN",
-      "timestamp": "2026-12-24T06:07:20.386Z",
-      "fetchedAt": "2026-12-24T06:07:20.386Z",
-      "views": 315908
+      "timestamp": "2026-12-24T13:55:34.803Z",
+      "fetchedAt": "2026-12-24T13:55:34.803Z",
+      "views": 849265
     },
     {
       "platform": "Youtube",
-      "topicId": "HW-YuxYkxTQ",
-      "title": "GTA 5 LIVE  #live #short #shortlive #gta5 #gaming",
-      "url": "https://www.youtube.com/watch?v=HW-YuxYkxTQ",
+      "topicId": "D2UYJ4jl4jI",
+      "title": "Cafe Firaaq | Official Trailer | Ahad Raza Mir & Yumna Zaidi | Coming soon on Drama Diaries Prime",
+      "url": "https://www.youtube.com/watch?v=D2UYJ4jl4jI",
       "metrics": {
-        "views": 263176,
-        "likes": 2934,
-        "comments": 0
+        "views": 756164,
+        "likes": 6415,
+        "comments": 252
+      },
+      "category": "24",
+      "regionCode": "IN",
+      "timestamp": "2026-12-24T13:55:34.803Z",
+      "fetchedAt": "2026-12-24T13:55:34.803Z",
+      "views": 756164
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "oo_BNUpbfCE",
+      "title": "Our Doomsday Experience! King Trailer - Men of culture 263",
+      "url": "https://www.youtube.com/watch?v=oo_BNUpbfCE",
+      "metrics": {
+        "views": 700950,
+        "likes": 14426,
+        "comments": 1762
+      },
+      "category": "24",
+      "regionCode": "IN",
+      "timestamp": "2026-12-24T13:55:34.803Z",
+      "fetchedAt": "2026-12-24T13:55:34.803Z",
+      "views": 700950
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "cFClxDzEK-g",
+      "title": "CAN WE CLEAN THE ENTIRE MOON WITH TOOTHBRUSH 😱",
+      "url": "https://www.youtube.com/watch?v=cFClxDzEK-g",
+      "metrics": {
+        "views": 534452,
+        "likes": 32818,
+        "comments": 963
       },
       "category": "20",
       "regionCode": "IN",
-      "timestamp": "2026-12-24T06:07:20.386Z",
-      "fetchedAt": "2026-12-24T06:07:20.386Z",
-      "views": 263176
+      "timestamp": "2026-12-24T13:55:34.803Z",
+      "fetchedAt": "2026-12-24T13:55:34.803Z",
+      "views": 534452
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "w-LZ12jNb-w",
+      "title": "#HotstarSpecials Anali | Malayalam Official Trailer | January 12 | JioHotstar",
+      "url": "https://www.youtube.com/watch?v=w-LZ12jNb-w",
+      "metrics": {
+        "views": 509050,
+        "likes": 3153,
+        "comments": 191
+      },
+      "category": "24",
+      "regionCode": "IN",
+      "timestamp": "2026-12-24T13:55:34.803Z",
+      "fetchedAt": "2026-12-24T13:55:34.803Z",
+      "views": 509050
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "I3liy4FeGoA",
+      "title": "Renigunta 2 - Official Trailer | Johnny | Shali Nivekas | Manu Ravichandran",
+      "url": "https://www.youtube.com/watch?v=I3liy4FeGoA",
+      "metrics": {
+        "views": 498181,
+        "likes": 4979,
+        "comments": 146
+      },
+      "category": "24",
+      "regionCode": "IN",
+      "timestamp": "2026-12-24T13:55:34.803Z",
+      "fetchedAt": "2026-12-24T13:55:34.803Z",
+      "views": 498181
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "B6X7UEjj5Xo",
+      "title": "Chhota Sheru Bhai Died 💉😭l Indian Theft Auto",
+      "url": "https://www.youtube.com/watch?v=B6X7UEjj5Xo",
+      "metrics": {
+        "views": 355850,
+        "likes": 0,
+        "comments": 38
+      },
+      "category": "20",
+      "regionCode": "IN",
+      "timestamp": "2026-12-24T13:55:34.803Z",
+      "fetchedAt": "2026-12-24T13:55:34.803Z",
+      "views": 355850
     },
     {
       "platform": "Youtube",
@@ -700,63 +556,47 @@
       "title": "DADA Trailer | Nandamuri Balakrishna | Kajal Aggarwal | Thaman S | Balakrishna DADA Trailer ",
       "url": "https://www.youtube.com/watch?v=UNwof2hIzrw",
       "metrics": {
-        "views": 231696,
-        "likes": 841,
+        "views": 355760,
+        "likes": 1309,
         "comments": 0
       },
       "category": "24",
       "regionCode": "IN",
-      "timestamp": "2026-12-24T06:07:20.386Z",
-      "fetchedAt": "2026-12-24T06:07:20.386Z",
-      "views": 231696
+      "timestamp": "2026-12-24T13:55:34.803Z",
+      "fetchedAt": "2026-12-24T13:55:34.803Z",
+      "views": 355760
     },
     {
       "platform": "Youtube",
-      "topicId": "KC4QPF_APR4",
-      "title": "#Video - नथुनी बेच के राइफल खरीदम |#Neha Rani | #Nathuni Bech ke Rifle Kharidam |#Viralsong 2027",
-      "url": "https://www.youtube.com/watch?v=KC4QPF_APR4",
+      "topicId": "5JomPLvqjC4",
+      "title": "Rupa Ne Sheru Bhai ko Bula Or Ghar Dekya 😱💥 Indian Theft Auto Simulator 🔥",
+      "url": "https://www.youtube.com/watch?v=5JomPLvqjC4",
       "metrics": {
-        "views": 219522,
-        "likes": 2790,
-        "comments": 144
+        "views": 312319,
+        "likes": 3799,
+        "comments": 19
       },
-      "category": "10",
+      "category": "20",
       "regionCode": "IN",
-      "timestamp": "2026-12-24T06:07:20.386Z",
-      "fetchedAt": "2026-12-24T06:07:20.386Z",
-      "views": 219522
+      "timestamp": "2026-12-24T13:55:34.803Z",
+      "fetchedAt": "2026-12-24T13:55:34.803Z",
+      "views": 312319
     },
     {
       "platform": "Youtube",
-      "topicId": "8hU4Nd-sF0s",
-      "title": "श्री दत्ताचा पाळणा  - दत्त जयंती विशेष - Shri Dattacha Palna - जो बाळा जो जो रे जो Datta Janma Palna",
-      "url": "https://www.youtube.com/watch?v=8hU4Nd-sF0s",
+      "topicId": "8Y8l8c1mJUE",
+      "title": "मेरी लभर ❤️| #Ashish Yadav & #Anjali Bharti | Meri Lover | New Magahi Song 2026 | मगही रोमांटिक गाना",
+      "url": "https://www.youtube.com/watch?v=8Y8l8c1mJUE",
       "metrics": {
-        "views": 219302,
-        "likes": 799,
-        "comments": 30
+        "views": 267268,
+        "likes": 15928,
+        "comments": 1062
       },
       "category": "10",
       "regionCode": "IN",
-      "timestamp": "2026-12-24T06:07:20.386Z",
-      "fetchedAt": "2026-12-24T06:07:20.386Z",
-      "views": 219302
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "HTRm9QziQf0",
-      "title": "दत्ताची आरती Trigunatmak Traimurti Datta | Dattachi Aarti With Lyrics | Dattachi Gani | Datta Aarti",
-      "url": "https://www.youtube.com/watch?v=HTRm9QziQf0",
-      "metrics": {
-        "views": 139277,
-        "likes": 432,
-        "comments": 11
-      },
-      "category": "10",
-      "regionCode": "IN",
-      "timestamp": "2026-12-24T06:07:20.386Z",
-      "fetchedAt": "2026-12-24T06:07:20.386Z",
-      "views": 139277
+      "timestamp": "2026-12-24T13:55:34.803Z",
+      "fetchedAt": "2026-12-24T13:55:34.803Z",
+      "views": 267268
     },
     {
       "platform": "Youtube",
@@ -764,31 +604,159 @@
       "title": "Sheru Bhai Riya Se Milne Ghar Pahuch Gaya 💥ll Indian Theft Aura Simulator",
       "url": "https://www.youtube.com/watch?v=faHvKNTz0hM",
       "metrics": {
-        "views": 100998,
-        "likes": 422,
+        "views": 264854,
+        "likes": 833,
         "comments": 7
       },
       "category": "22",
       "regionCode": "IN",
-      "timestamp": "2026-12-24T06:07:20.386Z",
-      "fetchedAt": "2026-12-24T06:07:20.386Z",
-      "views": 100998
+      "timestamp": "2026-12-24T13:55:34.803Z",
+      "fetchedAt": "2026-12-24T13:55:34.803Z",
+      "views": 264854
     },
     {
       "platform": "Youtube",
-      "topicId": "VWCQ-tUMUwE",
-      "title": "मार्गशीर्ष पूर्णिमा के दिन नसीब वाले ही सुन पाएंगे ये पूर्णिमा अमृतवाणी | Purnima Amritwani Bhajan",
-      "url": "https://www.youtube.com/watch?v=VWCQ-tUMUwE",
+      "topicId": "ORIYYMR8lcM",
+      "title": "Margashirsha Guruvar Special 2026 | Shree Suktam | Mahalakshmi Ashtakam | Lakshmi Mantra | Aarti",
+      "url": "https://www.youtube.com/watch?v=ORIYYMR8lcM",
       "metrics": {
-        "views": 94279,
-        "likes": 849,
-        "comments": 67
+        "views": 237264,
+        "likes": 918,
+        "comments": 29
       },
       "category": "10",
       "regionCode": "IN",
-      "timestamp": "2026-12-24T06:07:20.386Z",
-      "fetchedAt": "2026-12-24T06:07:20.386Z",
-      "views": 94279
+      "timestamp": "2026-12-24T13:55:34.803Z",
+      "fetchedAt": "2026-12-24T13:55:34.803Z",
+      "views": 237264
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "UtnnASQkd2I",
+      "title": "#Video- नाच नागिन जैसन | Nach Nagin Jaisan | #Raushan Rohi & #Khushi Kakkar New #Maghi Song 2026",
+      "url": "https://www.youtube.com/watch?v=UtnnASQkd2I",
+      "metrics": {
+        "views": 211952,
+        "likes": 666,
+        "comments": 5
+      },
+      "category": "10",
+      "regionCode": "IN",
+      "timestamp": "2026-12-24T13:55:34.803Z",
+      "fetchedAt": "2026-12-24T13:55:34.803Z",
+      "views": 211952
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "lltvKr6QiOs",
+      "title": "Sheru Bhai Ne Bachaya Riya Ko Silver Shark se 😱🦈Indian theft aura simulator🦈🔥",
+      "url": "https://www.youtube.com/watch?v=lltvKr6QiOs",
+      "metrics": {
+        "views": 192998,
+        "likes": 1143,
+        "comments": 12
+      },
+      "category": "20",
+      "regionCode": "IN",
+      "timestamp": "2026-12-24T13:55:34.803Z",
+      "fetchedAt": "2026-12-24T13:55:34.803Z",
+      "views": 192998
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "uIso_NIKeZ4",
+      "title": "#Video | नथुनी बेच के राइफल खरीदम | #Sapna Raj का एक और हीट गाना | New Bhojpuri Song 2027",
+      "url": "https://www.youtube.com/watch?v=uIso_NIKeZ4",
+      "metrics": {
+        "views": 192797,
+        "likes": 1933,
+        "comments": 80
+      },
+      "category": "10",
+      "regionCode": "IN",
+      "timestamp": "2026-12-24T13:55:34.803Z",
+      "fetchedAt": "2026-12-24T13:55:34.803Z",
+      "views": 192797
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "iOppoM7iM_o",
+      "title": "Sheru Bhai Ke Bete Ne Chote Sapwa Ko School Se Bahar Feka! 😂😱",
+      "url": "https://www.youtube.com/watch?v=iOppoM7iM_o",
+      "metrics": {
+        "views": 170623,
+        "likes": 627,
+        "comments": 12
+      },
+      "category": "22",
+      "regionCode": "IN",
+      "timestamp": "2026-12-24T13:55:34.803Z",
+      "fetchedAt": "2026-12-24T13:55:34.803Z",
+      "views": 170623
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "HTRm9QziQf0",
+      "title": "दत्ताची आरती Trigunatmak Traimurti Datta | Dattachi Aarti With Lyrics | Dattachi Gani | Datta Aarti",
+      "url": "https://www.youtube.com/watch?v=HTRm9QziQf0",
+      "metrics": {
+        "views": 144864,
+        "likes": 456,
+        "comments": 11
+      },
+      "category": "10",
+      "regionCode": "IN",
+      "timestamp": "2026-12-24T13:55:34.803Z",
+      "fetchedAt": "2026-12-24T13:55:34.803Z",
+      "views": 144864
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "K9INHcJopzs",
+      "title": "Hamein Tumse Hua Hai Pyar | Evergreen Romantic Hindi Song | 90s Bollywood Love Songs | Retro Jhankar",
+      "url": "https://www.youtube.com/watch?v=K9INHcJopzs",
+      "metrics": {
+        "views": 141830,
+        "likes": 181,
+        "comments": 2
+      },
+      "category": "10",
+      "regionCode": "IN",
+      "timestamp": "2026-12-24T13:55:34.803Z",
+      "fetchedAt": "2026-12-24T13:55:34.803Z",
+      "views": 141830
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "q0r7ikhWdKQ",
+      "title": "Teri Yaadon Ki Chadar Odhe (Official Video ) (Dil Ne Tera Naam Liya) || Romantic Bollywood Hits Song",
+      "url": "https://www.youtube.com/watch?v=q0r7ikhWdKQ",
+      "metrics": {
+        "views": 103626,
+        "likes": 374,
+        "comments": 6
+      },
+      "category": "22",
+      "regionCode": "IN",
+      "timestamp": "2026-12-24T13:55:34.803Z",
+      "fetchedAt": "2026-12-24T13:55:34.803Z",
+      "views": 103626
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "baEm2P2DiJ4",
+      "title": "पुराने हिंदी गाना_सुनहरे 70s 80s 90s के जमाने _के गाने_#Top10हिंदीगानेसुंहेरेपुरनेगानेलतादीदीकिशोर🌸🌹",
+      "url": "https://www.youtube.com/watch?v=baEm2P2DiJ4",
+      "metrics": {
+        "views": 98242,
+        "likes": 202,
+        "comments": 7
+      },
+      "category": "10",
+      "regionCode": "IN",
+      "timestamp": "2026-12-24T13:55:34.803Z",
+      "fetchedAt": "2026-12-24T13:55:34.803Z",
+      "views": 98242
     },
     {
       "platform": "Youtube",
@@ -796,22 +764,38 @@
       "title": "गुरुवार के दिन अपने घर में ये सुंदरकाण्ड पाठ चलाकर रख देना सभी दुःख दर्द सभी परेशानी जड़ से खत्म",
       "url": "https://www.youtube.com/watch?v=tuBn5vXw4MM",
       "metrics": {
-        "views": 42575,
-        "likes": 614,
-        "comments": 32
+        "views": 67336,
+        "likes": 828,
+        "comments": 52
       },
       "category": "10",
       "regionCode": "IN",
-      "timestamp": "2026-12-24T06:07:20.386Z",
-      "fetchedAt": "2026-12-24T06:07:20.386Z",
-      "views": 42575
+      "timestamp": "2026-12-24T13:55:34.803Z",
+      "fetchedAt": "2026-12-24T13:55:34.803Z",
+      "views": 67336
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "vcmU8IshHBM",
+      "title": "#Video | दुनाली राजा जी | #Tuntun_Yadav - Dunali Raja Ji - New #Bhojpuri Rangdari Song 2026",
+      "url": "https://www.youtube.com/watch?v=vcmU8IshHBM",
+      "metrics": {
+        "views": 47764,
+        "likes": 62,
+        "comments": 2
+      },
+      "category": "22",
+      "regionCode": "IN",
+      "timestamp": "2026-12-24T13:55:34.803Z",
+      "fetchedAt": "2026-12-24T13:55:34.803Z",
+      "views": 47764
     }
   ],
   "meta": {
     "region": "IN",
-    "generatedAt": "2026-12-24T06:07:21.094Z",
-    "fetchedAt": "2026-12-24T06:07:20.386Z",
-    "videoCount": 50,
+    "generatedAt": "2026-12-24T13:55:35.573Z",
+    "fetchedAt": "2026-12-24T13:55:34.803Z",
+    "videoCount": 49,
     "cached": false,
     "source": "render-backend"
   }
