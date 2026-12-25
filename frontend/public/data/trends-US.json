@@ -4,7 +4,7 @@
   "refreshed": true,
   "page": 1,
   "limit": 50,
-  "count": 46,
+  "count": 47,
   "data": [
     {
       "platform": "Youtube",
@@ -12,15 +12,15 @@
       "title": "The Legend of Zelda – Official Trailer",
       "url": "https://www.youtube.com/watch?v=nij2SeF120M",
       "metrics": {
-        "views": 16005738,
-        "likes": 407343,
-        "comments": 37179
+        "views": 16296267,
+        "likes": 410529,
+        "comments": 37395
       },
       "category": "1",
       "regionCode": "US",
-      "timestamp": "2026-12-25T13:49:20.847Z",
-      "fetchedAt": "2026-12-25T13:49:20.847Z",
-      "views": 16005738
+      "timestamp": "2026-12-25T22:57:06.390Z",
+      "fetchedAt": "2026-12-25T22:57:06.390Z",
+      "views": 16296267
     },
     {
       "platform": "Youtube",
@@ -28,15 +28,15 @@
       "title": "A Brawlidays to Remember! (Brawl Stars Animation)",
       "url": "https://www.youtube.com/watch?v=OrifKP5qt3c",
       "metrics": {
-        "views": 9627616,
-        "likes": 264626,
-        "comments": 6047
+        "views": 10576992,
+        "likes": 276103,
+        "comments": 6264
       },
       "category": "20",
       "regionCode": "US",
-      "timestamp": "2026-12-25T13:49:20.847Z",
-      "fetchedAt": "2026-12-25T13:49:20.847Z",
-      "views": 9627616
+      "timestamp": "2026-12-25T22:57:06.390Z",
+      "fetchedAt": "2026-12-25T22:57:06.390Z",
+      "views": 10576992
     },
     {
       "platform": "Youtube",
@@ -44,15 +44,15 @@
       "title": "Travis Scott - Burn This Shit Down (from GTAVI: The Album)",
       "url": "https://www.youtube.com/watch?v=vpx3xSFXfSo",
       "metrics": {
-        "views": 6181600,
-        "likes": 344929,
-        "comments": 17764
+        "views": 7423314,
+        "likes": 380284,
+        "comments": 18570
       },
       "category": "1",
       "regionCode": "US",
-      "timestamp": "2026-12-25T13:49:20.847Z",
-      "fetchedAt": "2026-12-25T13:49:20.847Z",
-      "views": 6181600
+      "timestamp": "2026-12-25T22:57:06.390Z",
+      "fetchedAt": "2026-12-25T22:57:06.390Z",
+      "views": 7423314
     },
     {
       "platform": "Youtube",
@@ -60,15 +60,15 @@
       "title": "ANYTHING BUT GHOSTS - Official Trailer [HD] - Only In Theaters May 7",
       "url": "https://www.youtube.com/watch?v=4uzj1c_PFMM",
       "metrics": {
-        "views": 6048093,
-        "likes": 66421,
-        "comments": 2779
+        "views": 6180945,
+        "likes": 67763,
+        "comments": 2795
       },
       "category": "1",
       "regionCode": "US",
-      "timestamp": "2026-12-25T13:49:20.847Z",
-      "fetchedAt": "2026-12-25T13:49:20.847Z",
-      "views": 6048093
+      "timestamp": "2026-12-25T22:57:06.390Z",
+      "fetchedAt": "2026-12-25T22:57:06.390Z",
+      "views": 6180945
     },
     {
       "platform": "Youtube",
@@ -76,31 +76,15 @@
       "title": "Hollow Knight: Silksong - Steelslayer Teaser",
       "url": "https://www.youtube.com/watch?v=CEJm5_Rj8VY",
       "metrics": {
-        "views": 5189640,
-        "likes": 304694,
-        "comments": 21382
+        "views": 5302683,
+        "likes": 306987,
+        "comments": 21455
       },
       "category": "20",
       "regionCode": "US",
-      "timestamp": "2026-12-25T13:49:20.847Z",
-      "fetchedAt": "2026-12-25T13:49:20.847Z",
-      "views": 5189640
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "NJI21Rwx64Y",
-      "title": "Christmas Songs Playlist 🎅 Top Christmas Songs of All Time Playlist 2026 🎄 Best Christmas Music",
-      "url": "https://www.youtube.com/watch?v=NJI21Rwx64Y",
-      "metrics": {
-        "views": 4933586,
-        "likes": 10169,
-        "comments": 957
-      },
-      "category": "10",
-      "regionCode": "US",
-      "timestamp": "2026-12-25T13:49:20.847Z",
-      "fetchedAt": "2026-12-25T13:49:20.847Z",
-      "views": 4933586
+      "timestamp": "2026-12-25T22:57:06.390Z",
+      "fetchedAt": "2026-12-25T22:57:06.390Z",
+      "views": 5302683
     },
     {
       "platform": "Youtube",
@@ -108,47 +92,15 @@
       "title": "José Feliciano — Feliz Navidad (Letra) || I wanna wish you a merry Christmas :D",
       "url": "https://www.youtube.com/watch?v=zl6AC_X6CP0",
       "metrics": {
-        "views": 3471668,
-        "likes": 7997,
-        "comments": 237
+        "views": 3597226,
+        "likes": 8250,
+        "comments": 241
       },
       "category": "10",
       "regionCode": "US",
-      "timestamp": "2026-12-25T13:49:20.847Z",
-      "fetchedAt": "2026-12-25T13:49:20.847Z",
-      "views": 3471668
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "SZQ571WLAXU",
-      "title": "Chasing My Monkey Friends Around as a Monkey",
-      "url": "https://www.youtube.com/watch?v=SZQ571WLAXU",
-      "metrics": {
-        "views": 2309006,
-        "likes": 78475,
-        "comments": 2399
-      },
-      "category": "20",
-      "regionCode": "US",
-      "timestamp": "2026-12-25T13:49:20.847Z",
-      "fetchedAt": "2026-12-25T13:49:20.847Z",
-      "views": 2309006
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "_7NcHgMewJk",
-      "title": "3 Body Problem: Season 2 | Official Trailer | Netflix",
-      "url": "https://www.youtube.com/watch?v=_7NcHgMewJk",
-      "metrics": {
-        "views": 2130439,
-        "likes": 20234,
-        "comments": 1755
-      },
-      "category": "24",
-      "regionCode": "US",
-      "timestamp": "2026-12-25T13:49:20.847Z",
-      "fetchedAt": "2026-12-25T13:49:20.847Z",
-      "views": 2130439
+      "timestamp": "2026-12-25T22:57:06.390Z",
+      "fetchedAt": "2026-12-25T22:57:06.390Z",
+      "views": 3597226
     },
     {
       "platform": "Youtube",
@@ -156,95 +108,47 @@
       "title": "FUNNIEST GUESS THE ELO OF ALL TIME",
       "url": "https://www.youtube.com/watch?v=MjadgkqoWzs",
       "metrics": {
-        "views": 1800651,
-        "likes": 57615,
-        "comments": 4392
+        "views": 2368157,
+        "likes": 71134,
+        "comments": 5019
       },
       "category": "24",
       "regionCode": "US",
-      "timestamp": "2026-12-25T13:49:20.847Z",
-      "fetchedAt": "2026-12-25T13:49:20.847Z",
-      "views": 1800651
+      "timestamp": "2026-12-25T22:57:06.390Z",
+      "fetchedAt": "2026-12-25T22:57:06.390Z",
+      "views": 2368157
     },
     {
       "platform": "Youtube",
-      "topicId": "OcL9PtnBQHE",
-      "title": "Popurrí Navideño: El Año Viejo/Amor Y Paz (Veracruz 2026)",
-      "url": "https://www.youtube.com/watch?v=OcL9PtnBQHE",
+      "topicId": "_7NcHgMewJk",
+      "title": "3 Body Problem: Season 2 | Official Trailer | Netflix",
+      "url": "https://www.youtube.com/watch?v=_7NcHgMewJk",
       "metrics": {
-        "views": 1778409,
-        "likes": 3576,
-        "comments": 93
+        "views": 2212748,
+        "likes": 20960,
+        "comments": 1791
+      },
+      "category": "24",
+      "regionCode": "US",
+      "timestamp": "2026-12-25T22:57:06.390Z",
+      "fetchedAt": "2026-12-25T22:57:06.390Z",
+      "views": 2212748
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "sYpGJoqr3T8",
+      "title": "Top Christmas Songs of All Time Playlist 🎄 Best Christmas Music 2026",
+      "url": "https://www.youtube.com/watch?v=sYpGJoqr3T8",
+      "metrics": {
+        "views": 1402524,
+        "likes": 3150,
+        "comments": 139
       },
       "category": "10",
       "regionCode": "US",
-      "timestamp": "2026-12-25T13:49:20.847Z",
-      "fetchedAt": "2026-12-25T13:49:20.847Z",
-      "views": 1778409
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "Ftf73fWgL2o",
-      "title": "Top 100 Christmas Songs of All Time 🎄 Best Christmas Music Playlist 🎅🏼 Merry Christmas Song Playlist",
-      "url": "https://www.youtube.com/watch?v=Ftf73fWgL2o",
-      "metrics": {
-        "views": 1699497,
-        "likes": 2039,
-        "comments": 32
-      },
-      "category": "22",
-      "regionCode": "US",
-      "timestamp": "2026-12-25T13:49:20.847Z",
-      "fetchedAt": "2026-12-25T13:49:20.847Z",
-      "views": 1699497
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "OD-sy4NHK_c",
-      "title": "Fiesta Cumbiambera - Aniceto Molina (Video Oficial)",
-      "url": "https://www.youtube.com/watch?v=OD-sy4NHK_c",
-      "metrics": {
-        "views": 1448181,
-        "likes": 2576,
-        "comments": 13
-      },
-      "category": "22",
-      "regionCode": "US",
-      "timestamp": "2026-12-25T13:49:20.847Z",
-      "fetchedAt": "2026-12-25T13:49:20.847Z",
-      "views": 1448181
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "14QdQHHc7B0",
-      "title": "O Holy Night – A Powerful & Heavenly Christmas Worship Song",
-      "url": "https://www.youtube.com/watch?v=14QdQHHc7B0",
-      "metrics": {
-        "views": 1186812,
-        "likes": 1399,
-        "comments": 38
-      },
-      "category": "24",
-      "regionCode": "US",
-      "timestamp": "2026-12-25T13:49:20.847Z",
-      "fetchedAt": "2026-12-25T13:49:20.847Z",
-      "views": 1186812
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "7nvgbJi1cqE",
-      "title": "AVENGERS DOOMSDAY Deleted Scenes | Original Version | RussoCut Breakdown",
-      "url": "https://www.youtube.com/watch?v=7nvgbJi1cqE",
-      "metrics": {
-        "views": 1185737,
-        "likes": 18108,
-        "comments": 1259
-      },
-      "category": "24",
-      "regionCode": "US",
-      "timestamp": "2026-12-25T13:49:20.847Z",
-      "fetchedAt": "2026-12-25T13:49:20.847Z",
-      "views": 1185737
+      "timestamp": "2026-12-25T22:57:06.390Z",
+      "fetchedAt": "2026-12-25T22:57:06.390Z",
+      "views": 1402524
     },
     {
       "platform": "Youtube",
@@ -252,79 +156,47 @@
       "title": "🔴LIVE | CHRISTMAS PARTY GAMES SPECIAL | GOOSE GOOSE DUCK | Peanut & Friends | #BUNGULATE",
       "url": "https://www.youtube.com/watch?v=8cbSFm5uvUE",
       "metrics": {
-        "views": 1152934,
-        "likes": 11797,
-        "comments": 78
+        "views": 1226975,
+        "likes": 12316,
+        "comments": 144
       },
       "category": "20",
       "regionCode": "US",
-      "timestamp": "2026-12-25T13:49:20.847Z",
-      "fetchedAt": "2026-12-25T13:49:20.847Z",
-      "views": 1152934
+      "timestamp": "2026-12-25T22:57:06.390Z",
+      "fetchedAt": "2026-12-25T22:57:06.390Z",
+      "views": 1226975
     },
     {
       "platform": "Youtube",
-      "topicId": "ZHWHarIo5-8",
-      "title": "🔴LIVE! TRACKING SANTA 2026 (CHRISTMAS EVE)",
-      "url": "https://www.youtube.com/watch?v=ZHWHarIo5-8",
+      "topicId": "7-RuG9Lu3sY",
+      "title": "Top 50 Christmas Songs of All Time 🎄 2 Hours of Christmas Music with Fireplace 🎅",
+      "url": "https://www.youtube.com/watch?v=7-RuG9Lu3sY",
       "metrics": {
-        "views": 1139743,
-        "likes": 10090,
-        "comments": 153
+        "views": 1174041,
+        "likes": 1099,
+        "comments": 20
       },
-      "category": "20",
+      "category": "22",
       "regionCode": "US",
-      "timestamp": "2026-12-25T13:49:20.847Z",
-      "fetchedAt": "2026-12-25T13:49:20.847Z",
-      "views": 1139743
+      "timestamp": "2026-12-25T22:57:06.390Z",
+      "fetchedAt": "2026-12-25T22:57:06.390Z",
+      "views": 1174041
     },
     {
       "platform": "Youtube",
-      "topicId": "ync1jbonE2o",
-      "title": "Silent Night? Not a Chance. | Clashmas Lights",
-      "url": "https://www.youtube.com/watch?v=ync1jbonE2o",
+      "topicId": "RUEoBAXjhls",
+      "title": "Oswald | Official Trailer | Streaming on Disney+ February 17",
+      "url": "https://www.youtube.com/watch?v=RUEoBAXjhls",
       "metrics": {
-        "views": 1058118,
-        "likes": 39837,
-        "comments": 1170
+        "views": 1140792,
+        "likes": 23141,
+        "comments": 1814
       },
-      "category": "20",
+      "category": "24",
       "regionCode": "US",
-      "timestamp": "2026-12-25T13:49:20.847Z",
-      "fetchedAt": "2026-12-25T13:49:20.847Z",
-      "views": 1058118
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "_YAo0Ug1O9A",
-      "title": "Top 50 Christmas Songs of All Time 🎅🏼 Best Christmas Music with Fireplace 🎄 Christmas Songs Playlist",
-      "url": "https://www.youtube.com/watch?v=_YAo0Ug1O9A",
-      "metrics": {
-        "views": 905739,
-        "likes": 1124,
-        "comments": 41
-      },
-      "category": "10",
-      "regionCode": "US",
-      "timestamp": "2026-12-25T13:49:20.847Z",
-      "fetchedAt": "2026-12-25T13:49:20.847Z",
-      "views": 905739
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "r0nrhQF8qCQ",
-      "title": "Jingle Bells Christmas Song (Lyrics)",
-      "url": "https://www.youtube.com/watch?v=r0nrhQF8qCQ",
-      "metrics": {
-        "views": 886461,
-        "likes": 3159,
-        "comments": 275
-      },
-      "category": "10",
-      "regionCode": "US",
-      "timestamp": "2026-12-25T13:49:20.847Z",
-      "fetchedAt": "2026-12-25T13:49:20.847Z",
-      "views": 886461
+      "timestamp": "2026-12-25T22:57:06.390Z",
+      "fetchedAt": "2026-12-25T22:57:06.390Z",
+      "views": 1140792
     },
     {
       "platform": "Youtube",
@@ -332,31 +204,15 @@
       "title": "ILL - Official Holiday 2026 Trailer",
       "url": "https://www.youtube.com/watch?v=-62GYyz8Jvk",
       "metrics": {
-        "views": 793356,
-        "likes": 13465,
-        "comments": 938
+        "views": 1091697,
+        "likes": 17783,
+        "comments": 1174
       },
       "category": "20",
       "regionCode": "US",
-      "timestamp": "2026-12-25T13:49:20.847Z",
-      "fetchedAt": "2026-12-25T13:49:20.847Z",
-      "views": 793356
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "5ZAvIULIuFU",
-      "title": "Hermitcraft 11: Episode 31 - THE EGG QUARTERS!",
-      "url": "https://www.youtube.com/watch?v=5ZAvIULIuFU",
-      "metrics": {
-        "views": 757047,
-        "likes": 37388,
-        "comments": 1966
-      },
-      "category": "20",
-      "regionCode": "US",
-      "timestamp": "2026-12-25T13:49:20.847Z",
-      "fetchedAt": "2026-12-25T13:49:20.847Z",
-      "views": 757047
+      "timestamp": "2026-12-25T22:57:06.390Z",
+      "fetchedAt": "2026-12-25T22:57:06.390Z",
+      "views": 1091697
     },
     {
       "platform": "Youtube",
@@ -364,207 +220,15 @@
       "title": "Path of Titans: Gondwa TLC Update - Launch Trailer - Featuring Daisy Ridley",
       "url": "https://www.youtube.com/watch?v=CwC36Rf0znU",
       "metrics": {
-        "views": 756806,
-        "likes": 4967,
-        "comments": 657
+        "views": 1011770,
+        "likes": 5291,
+        "comments": 696
       },
       "category": "20",
       "regionCode": "US",
-      "timestamp": "2026-12-25T13:49:20.847Z",
-      "fetchedAt": "2026-12-25T13:49:20.847Z",
-      "views": 756806
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "qX2ctZqE4yc",
-      "title": "Popurri Navideño - Los Viejones de Linares (Video Oficial)",
-      "url": "https://www.youtube.com/watch?v=qX2ctZqE4yc",
-      "metrics": {
-        "views": 751243,
-        "likes": 2277,
-        "comments": 36
-      },
-      "category": "10",
-      "regionCode": "US",
-      "timestamp": "2026-12-25T13:49:20.847Z",
-      "fetchedAt": "2026-12-25T13:49:20.847Z",
-      "views": 751243
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "Q0OmqicxbPU",
-      "title": "Michael Bublé - Silent Night | Live at the Vatican (2025)",
-      "url": "https://www.youtube.com/watch?v=Q0OmqicxbPU",
-      "metrics": {
-        "views": 742260,
-        "likes": 3078,
-        "comments": 103
-      },
-      "category": "10",
-      "regionCode": "US",
-      "timestamp": "2026-12-25T13:49:20.847Z",
-      "fetchedAt": "2026-12-25T13:49:20.847Z",
-      "views": 742260
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "Z1jtavBTw7U",
-      "title": "Sean Rii - Meme Tonight (Official Music Video)",
-      "url": "https://www.youtube.com/watch?v=Z1jtavBTw7U",
-      "metrics": {
-        "views": 606896,
-        "likes": 8606,
-        "comments": 297
-      },
-      "category": "10",
-      "regionCode": "US",
-      "timestamp": "2026-12-25T13:49:20.847Z",
-      "fetchedAt": "2026-12-25T13:49:20.847Z",
-      "views": 606896
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "SbLs_ZpsdnM",
-      "title": "I Became a NINJA to RESCUE GIRLS in Minecraft..",
-      "url": "https://www.youtube.com/watch?v=SbLs_ZpsdnM",
-      "metrics": {
-        "views": 593660,
-        "likes": 4231,
-        "comments": 679
-      },
-      "category": "24",
-      "regionCode": "US",
-      "timestamp": "2026-12-25T13:49:20.847Z",
-      "fetchedAt": "2026-12-25T13:49:20.847Z",
-      "views": 593660
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "eiLfb3NidC0",
-      "title": "We Survived a HURRICANE in GTA 5...",
-      "url": "https://www.youtube.com/watch?v=eiLfb3NidC0",
-      "metrics": {
-        "views": 585479,
-        "likes": 6154,
-        "comments": 943
-      },
-      "category": "20",
-      "regionCode": "US",
-      "timestamp": "2026-12-25T13:49:20.847Z",
-      "fetchedAt": "2026-12-25T13:49:20.847Z",
-      "views": 585479
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "sSWvyQt4qSk",
-      "title": "It All Comes Down to This (Grand Finals)",
-      "url": "https://www.youtube.com/watch?v=sSWvyQt4qSk",
-      "metrics": {
-        "views": 524971,
-        "likes": 10212,
-        "comments": 691
-      },
-      "category": "22",
-      "regionCode": "US",
-      "timestamp": "2026-12-25T13:49:20.847Z",
-      "fetchedAt": "2026-12-25T13:49:20.847Z",
-      "views": 524971
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "r-ZDt-jTTP4",
-      "title": "The Bagman…",
-      "url": "https://www.youtube.com/watch?v=r-ZDt-jTTP4",
-      "metrics": {
-        "views": 521547,
-        "likes": 11387,
-        "comments": 949
-      },
-      "category": "20",
-      "regionCode": "US",
-      "timestamp": "2026-12-25T13:49:20.847Z",
-      "fetchedAt": "2026-12-25T13:49:20.847Z",
-      "views": 521547
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "TXId5D4V8uc",
-      "title": "That Dumb Tree Game is Back...",
-      "url": "https://www.youtube.com/watch?v=TXId5D4V8uc",
-      "metrics": {
-        "views": 520284,
-        "likes": 14171,
-        "comments": 796
-      },
-      "category": "20",
-      "regionCode": "US",
-      "timestamp": "2026-12-25T13:49:20.847Z",
-      "fetchedAt": "2026-12-25T13:49:20.847Z",
-      "views": 520284
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "rSVE3g4KpHc",
-      "title": "MERRY CHRISTMAS EVE",
-      "url": "https://www.youtube.com/watch?v=rSVE3g4KpHc",
-      "metrics": {
-        "views": 472632,
-        "likes": 4464,
-        "comments": 99
-      },
-      "category": "24",
-      "regionCode": "US",
-      "timestamp": "2026-12-25T13:49:20.847Z",
-      "fetchedAt": "2026-12-25T13:49:20.847Z",
-      "views": 472632
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "0WRicUeoXm4",
-      "title": "Uno Funny Moments - Brian Plays On An Airplane!",
-      "url": "https://www.youtube.com/watch?v=0WRicUeoXm4",
-      "metrics": {
-        "views": 387966,
-        "likes": 14861,
-        "comments": 478
-      },
-      "category": "20",
-      "regionCode": "US",
-      "timestamp": "2026-12-25T13:49:20.847Z",
-      "fetchedAt": "2026-12-25T13:49:20.847Z",
-      "views": 387966
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "-lXkXniuV1g",
-      "title": "Grupo Firme - Sinceramente, No (Video Oficial)",
-      "url": "https://www.youtube.com/watch?v=-lXkXniuV1g",
-      "metrics": {
-        "views": 351996,
-        "likes": 6230,
-        "comments": 219
-      },
-      "category": "10",
-      "regionCode": "US",
-      "timestamp": "2026-12-25T13:49:20.847Z",
-      "fetchedAt": "2026-12-25T13:49:20.847Z",
-      "views": 351996
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "DRF87VrLrtM",
-      "title": "CaseOh Plays One Of The Creepiest Roblox Games Ever",
-      "url": "https://www.youtube.com/watch?v=DRF87VrLrtM",
-      "metrics": {
-        "views": 256754,
-        "likes": 5604,
-        "comments": 380
-      },
-      "category": "20",
-      "regionCode": "US",
-      "timestamp": "2026-12-25T13:49:20.847Z",
-      "fetchedAt": "2026-12-25T13:49:20.847Z",
-      "views": 256754
+      "timestamp": "2026-12-25T22:57:06.390Z",
+      "fetchedAt": "2026-12-25T22:57:06.390Z",
+      "views": 1011770
     },
     {
       "platform": "Youtube",
@@ -572,127 +236,143 @@
       "title": "Harry Potter and the Philosopher's Stone | Weeks Ahead Trailer | HBO Max",
       "url": "https://www.youtube.com/watch?v=DgVW9W2AfUk",
       "metrics": {
-        "views": 228203,
-        "likes": 7157,
-        "comments": 851
+        "views": 1006742,
+        "likes": 14877,
+        "comments": 1824
       },
       "category": "24",
       "regionCode": "US",
-      "timestamp": "2026-12-25T13:49:20.847Z",
-      "fetchedAt": "2026-12-25T13:49:20.847Z",
-      "views": 228203
+      "timestamp": "2026-12-25T22:57:06.390Z",
+      "fetchedAt": "2026-12-25T22:57:06.390Z",
+      "views": 1006742
     },
     {
       "platform": "Youtube",
-      "topicId": "itcR5De6YiQ",
-      "title": "Unstuck - A Noelle Song (ft. @starxrayne)",
-      "url": "https://www.youtube.com/watch?v=itcR5De6YiQ",
+      "topicId": "Q0OmqicxbPU",
+      "title": "Michael Bublé - Silent Night | Live at the Vatican (2025)",
+      "url": "https://www.youtube.com/watch?v=Q0OmqicxbPU",
       "metrics": {
-        "views": 220129,
-        "likes": 33515,
-        "comments": 1631
-      },
-      "category": "1",
-      "regionCode": "US",
-      "timestamp": "2026-12-25T13:49:20.847Z",
-      "fetchedAt": "2026-12-25T13:49:20.847Z",
-      "views": 220129
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "ctGhvdbpQbA",
-      "title": "Freddie Mack – “The Christmases We Had”🎄❤️ | Nostalgic Christmas Soul",
-      "url": "https://www.youtube.com/watch?v=ctGhvdbpQbA",
-      "metrics": {
-        "views": 214552,
-        "likes": 1251,
-        "comments": 7
+        "views": 963067,
+        "likes": 3455,
+        "comments": 113
       },
       "category": "10",
       "regionCode": "US",
-      "timestamp": "2026-12-25T13:49:20.847Z",
-      "fetchedAt": "2026-12-25T13:49:20.847Z",
-      "views": 214552
+      "timestamp": "2026-12-25T22:57:06.390Z",
+      "fetchedAt": "2026-12-25T22:57:06.390Z",
+      "views": 963067
     },
     {
       "platform": "Youtube",
-      "topicId": "hszft1Y5atQ",
-      "title": "Meek Mill - AK47 (Official Video)",
-      "url": "https://www.youtube.com/watch?v=hszft1Y5atQ",
+      "topicId": "qX2ctZqE4yc",
+      "title": "Popurri Navideño - Los Viejones de Linares (Video Oficial)",
+      "url": "https://www.youtube.com/watch?v=qX2ctZqE4yc",
       "metrics": {
-        "views": 159348,
-        "likes": 10886,
-        "comments": 1620
+        "views": 779523,
+        "likes": 2335,
+        "comments": 36
       },
       "category": "10",
       "regionCode": "US",
-      "timestamp": "2026-12-25T13:49:20.847Z",
-      "fetchedAt": "2026-12-25T13:49:20.847Z",
-      "views": 159348
+      "timestamp": "2026-12-25T22:57:06.390Z",
+      "fetchedAt": "2026-12-25T22:57:06.390Z",
+      "views": 779523
     },
     {
       "platform": "Youtube",
-      "topicId": "YH9TgHhzSf8",
-      "title": "Vicente Fernández - Los Mandados (Texto/Lyrics)",
-      "url": "https://www.youtube.com/watch?v=YH9TgHhzSf8",
+      "topicId": "EOEVYQpW7Ko",
+      "title": "I Can't Stop Playing This",
+      "url": "https://www.youtube.com/watch?v=EOEVYQpW7Ko",
       "metrics": {
-        "views": 146071,
-        "likes": 451,
-        "comments": 3
+        "views": 765116,
+        "likes": 23943,
+        "comments": 3167
       },
-      "category": "22",
+      "category": "24",
       "regionCode": "US",
-      "timestamp": "2026-12-25T13:49:20.847Z",
-      "fetchedAt": "2026-12-25T13:49:20.847Z",
-      "views": 146071
+      "timestamp": "2026-12-25T22:57:06.390Z",
+      "fetchedAt": "2026-12-25T22:57:06.390Z",
+      "views": 765116
     },
     {
       "platform": "Youtube",
-      "topicId": "tpN7m62Ab-c",
-      "title": "Jane Remover — Push",
-      "url": "https://www.youtube.com/watch?v=tpN7m62Ab-c",
+      "topicId": "-u5rvIy4paQ",
+      "title": "JINGLE BELLS CHRISTMAS SONG",
+      "url": "https://www.youtube.com/watch?v=-u5rvIy4paQ",
       "metrics": {
-        "views": 129519,
-        "likes": 18133,
-        "comments": 2071
+        "views": 750311,
+        "likes": 2738,
+        "comments": 159
+      },
+      "category": "24",
+      "regionCode": "US",
+      "timestamp": "2026-12-25T22:57:06.390Z",
+      "fetchedAt": "2026-12-25T22:57:06.390Z",
+      "views": 750311
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "r-ZDt-jTTP4",
+      "title": "The Bagman…",
+      "url": "https://www.youtube.com/watch?v=r-ZDt-jTTP4",
+      "metrics": {
+        "views": 701822,
+        "likes": 14846,
+        "comments": 1134
+      },
+      "category": "20",
+      "regionCode": "US",
+      "timestamp": "2026-12-25T22:57:06.390Z",
+      "fetchedAt": "2026-12-25T22:57:06.390Z",
+      "views": 701822
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "Cu2Le1GsOzM",
+      "title": "Krillion But Every Plankton = Punishment",
+      "url": "https://www.youtube.com/watch?v=Cu2Le1GsOzM",
+      "metrics": {
+        "views": 631353,
+        "likes": 14698,
+        "comments": 701
+      },
+      "category": "20",
+      "regionCode": "US",
+      "timestamp": "2026-12-25T22:57:06.390Z",
+      "fetchedAt": "2026-12-25T22:57:06.390Z",
+      "views": 631353
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "Z1jtavBTw7U",
+      "title": "Sean Rii - Meme Tonight (Official Music Video)",
+      "url": "https://www.youtube.com/watch?v=Z1jtavBTw7U",
+      "metrics": {
+        "views": 617477,
+        "likes": 8661,
+        "comments": 297
       },
       "category": "10",
       "regionCode": "US",
-      "timestamp": "2026-12-25T13:49:20.847Z",
-      "fetchedAt": "2026-12-25T13:49:20.847Z",
-      "views": 129519
+      "timestamp": "2026-12-25T22:57:06.390Z",
+      "fetchedAt": "2026-12-25T22:57:06.390Z",
+      "views": 617477
     },
     {
       "platform": "Youtube",
-      "topicId": "TSHH2_DrNJA",
-      "title": "Nirvanna The Band The Show Season 3 Trailer",
-      "url": "https://www.youtube.com/watch?v=TSHH2_DrNJA",
+      "topicId": "xaNsmsON4fM",
+      "title": "7 Days DOG Sitting With Moody! (Roblox)",
+      "url": "https://www.youtube.com/watch?v=xaNsmsON4fM",
       "metrics": {
-        "views": 125324,
-        "likes": 3932,
-        "comments": 268
+        "views": 514333,
+        "likes": 418,
+        "comments": 67
       },
-      "category": "23",
+      "category": "20",
       "regionCode": "US",
-      "timestamp": "2026-12-25T13:49:20.847Z",
-      "fetchedAt": "2026-12-25T13:49:20.847Z",
-      "views": 125324
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "S5_JmkmvCZ8",
-      "title": "Bears-Packers Christmas Day hype trailer | Bears Buzz | Chicago Bears",
-      "url": "https://www.youtube.com/watch?v=S5_JmkmvCZ8",
-      "metrics": {
-        "views": 84558,
-        "likes": 1646,
-        "comments": 100
-      },
-      "category": "17",
-      "regionCode": "US",
-      "timestamp": "2026-12-25T13:49:20.847Z",
-      "fetchedAt": "2026-12-25T13:49:20.847Z",
-      "views": 84558
+      "timestamp": "2026-12-25T22:57:06.390Z",
+      "fetchedAt": "2026-12-25T22:57:06.390Z",
+      "views": 514333
     },
     {
       "platform": "Youtube",
@@ -700,31 +380,319 @@
       "title": "Rod Wave - Heaven or Hell (Official Video)",
       "url": "https://www.youtube.com/watch?v=3Wa68E2ZtnY",
       "metrics": {
-        "views": 45831,
-        "likes": 11192,
-        "comments": 1051
+        "views": 505706,
+        "likes": 36557,
+        "comments": 1926
       },
       "category": "10",
       "regionCode": "US",
-      "timestamp": "2026-12-25T13:49:20.847Z",
-      "fetchedAt": "2026-12-25T13:49:20.847Z",
-      "views": 45831
+      "timestamp": "2026-12-25T22:57:06.390Z",
+      "fetchedAt": "2026-12-25T22:57:06.390Z",
+      "views": 505706
     },
     {
       "platform": "Youtube",
-      "topicId": "gfKfbhT-3Xg",
-      "title": "Liku Piku",
-      "url": "https://www.youtube.com/watch?v=gfKfbhT-3Xg",
+      "topicId": "itcR5De6YiQ",
+      "title": "Unstuck - A Noelle Song (ft. @starxrayne)",
+      "url": "https://www.youtube.com/watch?v=itcR5De6YiQ",
       "metrics": {
-        "views": 42754,
-        "likes": 1188,
-        "comments": 0
+        "views": 400702,
+        "likes": 49900,
+        "comments": 2019
+      },
+      "category": "1",
+      "regionCode": "US",
+      "timestamp": "2026-12-25T22:57:06.390Z",
+      "fetchedAt": "2026-12-25T22:57:06.390Z",
+      "views": 400702
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "S9CttoKQVNU",
+      "title": "We Celebrated Christmas In GTA 5…",
+      "url": "https://www.youtube.com/watch?v=S9CttoKQVNU",
+      "metrics": {
+        "views": 399747,
+        "likes": 5717,
+        "comments": 1216
+      },
+      "category": "20",
+      "regionCode": "US",
+      "timestamp": "2026-12-25T22:57:06.390Z",
+      "fetchedAt": "2026-12-25T22:57:06.390Z",
+      "views": 399747
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "g9E5O4jczjA",
+      "title": "GREEN BAY PACKERS vs CHICAGO BEARS LIVE | Christmas Day | Play by Play & Reaction",
+      "url": "https://www.youtube.com/watch?v=g9E5O4jczjA",
+      "metrics": {
+        "views": 389258,
+        "likes": 5249,
+        "comments": 2
+      },
+      "category": "24",
+      "regionCode": "US",
+      "timestamp": "2026-12-25T22:57:06.390Z",
+      "fetchedAt": "2026-12-25T22:57:06.390Z",
+      "views": 389258
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "hszft1Y5atQ",
+      "title": "Meek Mill - AK47 (Official Video)",
+      "url": "https://www.youtube.com/watch?v=hszft1Y5atQ",
+      "metrics": {
+        "views": 375892,
+        "likes": 19642,
+        "comments": 2677
       },
       "category": "10",
       "regionCode": "US",
-      "timestamp": "2026-12-25T13:49:20.847Z",
-      "fetchedAt": "2026-12-25T13:49:20.847Z",
-      "views": 42754
+      "timestamp": "2026-12-25T22:57:06.390Z",
+      "fetchedAt": "2026-12-25T22:57:06.390Z",
+      "views": 375892
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "pI5i_KAwK1o",
+      "title": "🎅 Frank Sinatra, Nat King Cole,  Bings Crosby, Dean Martin 🎄 Classic Christmas Songs with Fireplace",
+      "url": "https://www.youtube.com/watch?v=pI5i_KAwK1o",
+      "metrics": {
+        "views": 289514,
+        "likes": 398,
+        "comments": 3
+      },
+      "category": "10",
+      "regionCode": "US",
+      "timestamp": "2026-12-25T22:57:06.390Z",
+      "fetchedAt": "2026-12-25T22:57:06.390Z",
+      "views": 289514
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "ctGhvdbpQbA",
+      "title": "Freddie Mack – “The Christmases We Had”🎄❤️ | Nostalgic Christmas Soul",
+      "url": "https://www.youtube.com/watch?v=ctGhvdbpQbA",
+      "metrics": {
+        "views": 262878,
+        "likes": 1442,
+        "comments": 7
+      },
+      "category": "10",
+      "regionCode": "US",
+      "timestamp": "2026-12-25T22:57:06.390Z",
+      "fetchedAt": "2026-12-25T22:57:06.390Z",
+      "views": 262878
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "IheUzodzG3w",
+      "title": "Ken Carson - deaf note (ft. Playboi Carti) [Official Video]",
+      "url": "https://www.youtube.com/watch?v=IheUzodzG3w",
+      "metrics": {
+        "views": 262675,
+        "likes": 29559,
+        "comments": 2135
+      },
+      "category": "10",
+      "regionCode": "US",
+      "timestamp": "2026-12-25T22:57:06.390Z",
+      "fetchedAt": "2026-12-25T22:57:06.390Z",
+      "views": 262675
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "EHLDRKzTg50",
+      "title": "Irradiating Minecraft with Create",
+      "url": "https://www.youtube.com/watch?v=EHLDRKzTg50",
+      "metrics": {
+        "views": 239212,
+        "likes": 10931,
+        "comments": 1217
+      },
+      "category": "20",
+      "regionCode": "US",
+      "timestamp": "2026-12-25T22:57:06.390Z",
+      "fetchedAt": "2026-12-25T22:57:06.390Z",
+      "views": 239212
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "uR1g1d_n25Q",
+      "title": "Minecraft, but I CAN’T TOUCH THE COLOR BLUE!",
+      "url": "https://www.youtube.com/watch?v=uR1g1d_n25Q",
+      "metrics": {
+        "views": 233193,
+        "likes": 2288,
+        "comments": 464
+      },
+      "category": "24",
+      "regionCode": "US",
+      "timestamp": "2026-12-25T22:57:06.390Z",
+      "fetchedAt": "2026-12-25T22:57:06.390Z",
+      "views": 233193
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "o9jJsY6pskA",
+      "title": "We Survived The Minecraft 2011 Jupiter Incident…",
+      "url": "https://www.youtube.com/watch?v=o9jJsY6pskA",
+      "metrics": {
+        "views": 232545,
+        "likes": 3481,
+        "comments": 675
+      },
+      "category": "20",
+      "regionCode": "US",
+      "timestamp": "2026-12-25T22:57:06.390Z",
+      "fetchedAt": "2026-12-25T22:57:06.390Z",
+      "views": 232545
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "tpN7m62Ab-c",
+      "title": "Jane Remover — Push",
+      "url": "https://www.youtube.com/watch?v=tpN7m62Ab-c",
+      "metrics": {
+        "views": 222623,
+        "likes": 24762,
+        "comments": 2367
+      },
+      "category": "10",
+      "regionCode": "US",
+      "timestamp": "2026-12-25T22:57:06.390Z",
+      "fetchedAt": "2026-12-25T22:57:06.390Z",
+      "views": 222623
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "v2avfoHJaJ4",
+      "title": "Old Soul and Danni - Southern Soul Christmas (Live) Feat. Ma'Dear [Official Music Video]",
+      "url": "https://www.youtube.com/watch?v=v2avfoHJaJ4",
+      "metrics": {
+        "views": 222181,
+        "likes": 2345,
+        "comments": 17
+      },
+      "category": "10",
+      "regionCode": "US",
+      "timestamp": "2026-12-25T22:57:06.390Z",
+      "fetchedAt": "2026-12-25T22:57:06.390Z",
+      "views": 222181
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "Du7TRQ9i2pY",
+      "title": "I let nearly 4,000,000 people create a Pokémon game",
+      "url": "https://www.youtube.com/watch?v=Du7TRQ9i2pY",
+      "metrics": {
+        "views": 201678,
+        "likes": 8048,
+        "comments": 431
+      },
+      "category": "20",
+      "regionCode": "US",
+      "timestamp": "2026-12-25T22:57:06.390Z",
+      "fetchedAt": "2026-12-25T22:57:06.390Z",
+      "views": 201678
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "dxuckUJV-Uk",
+      "title": "WE FOUND THE NEW GILLA MONSTERS...",
+      "url": "https://www.youtube.com/watch?v=dxuckUJV-Uk",
+      "metrics": {
+        "views": 192102,
+        "likes": 2841,
+        "comments": 528
+      },
+      "category": "20",
+      "regionCode": "US",
+      "timestamp": "2026-12-25T22:57:06.390Z",
+      "fetchedAt": "2026-12-25T22:57:06.390Z",
+      "views": 192102
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "kn39z3PzCCk",
+      "title": "Christmas Morning",
+      "url": "https://www.youtube.com/watch?v=kn39z3PzCCk",
+      "metrics": {
+        "views": 168106,
+        "likes": 9451,
+        "comments": 647
+      },
+      "category": "20",
+      "regionCode": "US",
+      "timestamp": "2026-12-25T22:57:06.390Z",
+      "fetchedAt": "2026-12-25T22:57:06.390Z",
+      "views": 168106
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "_gCiby6eXCs",
+      "title": "Did we just spot Godzilla Junior in the GxK Supernova Trailer?",
+      "url": "https://www.youtube.com/watch?v=_gCiby6eXCs",
+      "metrics": {
+        "views": 156391,
+        "likes": 5701,
+        "comments": 594
+      },
+      "category": "28",
+      "regionCode": "US",
+      "timestamp": "2026-12-25T22:57:06.390Z",
+      "fetchedAt": "2026-12-25T22:57:06.390Z",
+      "views": 156391
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "8XLwIdatlpg",
+      "title": "I Opened The ULTIMATE School in Gilla",
+      "url": "https://www.youtube.com/watch?v=8XLwIdatlpg",
+      "metrics": {
+        "views": 116854,
+        "likes": 2444,
+        "comments": 608
+      },
+      "category": "20",
+      "regionCode": "US",
+      "timestamp": "2026-12-25T22:57:06.390Z",
+      "fetchedAt": "2026-12-25T22:57:06.390Z",
+      "views": 116854
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "acsdRjJZpRI",
+      "title": "(2027) DRAGON BALL: Kakumei – New Trailer",
+      "url": "https://www.youtube.com/watch?v=acsdRjJZpRI",
+      "metrics": {
+        "views": 112546,
+        "likes": 1527,
+        "comments": 131
+      },
+      "category": "20",
+      "regionCode": "US",
+      "timestamp": "2026-12-25T22:57:06.390Z",
+      "fetchedAt": "2026-12-25T22:57:06.390Z",
+      "views": 112546
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "9ELW3-dMBUM",
+      "title": "Malie Donn, Squash - 6ixmuss (Official Music Video)",
+      "url": "https://www.youtube.com/watch?v=9ELW3-dMBUM",
+      "metrics": {
+        "views": 85343,
+        "likes": 17085,
+        "comments": 1236
+      },
+      "category": "10",
+      "regionCode": "US",
+      "timestamp": "2026-12-25T22:57:06.390Z",
+      "fetchedAt": "2026-12-25T22:57:06.390Z",
+      "views": 85343
     },
     {
       "platform": "Youtube",
@@ -732,22 +700,70 @@
       "title": "A Not So Silent Night | Seahawks vs. Rams Game Trailer Featuring Marshawn Lynch | Seattle Seahawks",
       "url": "https://www.youtube.com/watch?v=ChVZlFCnQVc",
       "metrics": {
-        "views": 39410,
-        "likes": 1814,
-        "comments": 116
+        "views": 79449,
+        "likes": 2938,
+        "comments": 188
       },
       "category": "17",
       "regionCode": "US",
-      "timestamp": "2026-12-25T13:49:20.847Z",
-      "fetchedAt": "2026-12-25T13:49:20.847Z",
-      "views": 39410
+      "timestamp": "2026-12-25T22:57:06.390Z",
+      "fetchedAt": "2026-12-25T22:57:06.390Z",
+      "views": 79449
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "-2mqMI25FjU",
+      "title": "En Vogue - \"Have Yourself A Merry Little Christmas\" (Live)",
+      "url": "https://www.youtube.com/watch?v=-2mqMI25FjU",
+      "metrics": {
+        "views": 63495,
+        "likes": 690,
+        "comments": 83
+      },
+      "category": "24",
+      "regionCode": "US",
+      "timestamp": "2026-12-25T22:57:06.390Z",
+      "fetchedAt": "2026-12-25T22:57:06.390Z",
+      "views": 63495
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "9yvAC-USaXk",
+      "title": "8 Years Later",
+      "url": "https://www.youtube.com/watch?v=9yvAC-USaXk",
+      "metrics": {
+        "views": 20228,
+        "likes": 1223,
+        "comments": 8
+      },
+      "category": "10",
+      "regionCode": "US",
+      "timestamp": "2026-12-25T22:57:06.390Z",
+      "fetchedAt": "2026-12-25T22:57:06.390Z",
+      "views": 20228
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "9zBtKbbUeuU",
+      "title": "Che - MILLION DOLLAR MANSION",
+      "url": "https://www.youtube.com/watch?v=9zBtKbbUeuU",
+      "metrics": {
+        "views": 16925,
+        "likes": 14267,
+        "comments": 1371
+      },
+      "category": "22",
+      "regionCode": "US",
+      "timestamp": "2026-12-25T22:57:06.390Z",
+      "fetchedAt": "2026-12-25T22:57:06.390Z",
+      "views": 16925
     }
   ],
   "meta": {
     "region": "US",
-    "generatedAt": "2026-12-25T13:49:21.780Z",
-    "fetchedAt": "2026-12-25T13:49:20.847Z",
-    "videoCount": 46,
+    "generatedAt": "2026-12-25T22:57:07.168Z",
+    "fetchedAt": "2026-12-25T22:57:06.390Z",
+    "videoCount": 47,
     "cached": false,
     "source": "render-backend"
   }
