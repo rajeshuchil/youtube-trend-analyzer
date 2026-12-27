@@ -4,7 +4,7 @@
   "refreshed": true,
   "page": 1,
   "limit": 50,
-  "count": 49,
+  "count": 50,
   "data": [
     {
       "platform": "Youtube",
@@ -12,15 +12,15 @@
       "title": "The Exorcist: Martyrs | Official Trailer 2",
       "url": "https://www.youtube.com/watch?v=G13U9iQGa0g",
       "metrics": {
-        "views": 17394575,
-        "likes": 27089,
-        "comments": 1319
+        "views": 17917009,
+        "likes": 27762,
+        "comments": 1330
       },
       "category": "24",
       "regionCode": "AU",
-      "timestamp": "2026-12-27T13:19:40.286Z",
-      "fetchedAt": "2026-12-27T13:19:40.286Z",
-      "views": 17394575
+      "timestamp": "2026-12-27T22:17:54.653Z",
+      "fetchedAt": "2026-12-27T22:17:54.653Z",
+      "views": 17917009
     },
     {
       "platform": "Youtube",
@@ -28,143 +28,15 @@
       "title": "The Legend of Zelda – Official Trailer",
       "url": "https://www.youtube.com/watch?v=nij2SeF120M",
       "metrics": {
-        "views": 17013134,
-        "likes": 417162,
-        "comments": 37828
+        "views": 17222801,
+        "likes": 418936,
+        "comments": 37949
       },
       "category": "1",
       "regionCode": "AU",
-      "timestamp": "2026-12-27T13:19:40.286Z",
-      "fetchedAt": "2026-12-27T13:19:40.286Z",
-      "views": 17013134
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "vpx3xSFXfSo",
-      "title": "Travis Scott - Burn This Shit Down (from GTAVI: The Album)",
-      "url": "https://www.youtube.com/watch?v=vpx3xSFXfSo",
-      "metrics": {
-        "views": 10283372,
-        "likes": 442367,
-        "comments": 19931
-      },
-      "category": "1",
-      "regionCode": "AU",
-      "timestamp": "2026-12-27T13:19:40.286Z",
-      "fetchedAt": "2026-12-27T13:19:40.286Z",
-      "views": 10283372
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "7xflJplL4No",
-      "title": "A FREE BRAWL PASS PLUS FOR EVERYONE!",
-      "url": "https://www.youtube.com/watch?v=7xflJplL4No",
-      "metrics": {
-        "views": 9214596,
-        "likes": 274901,
-        "comments": 79270
-      },
-      "category": "20",
-      "regionCode": "AU",
-      "timestamp": "2026-12-27T13:19:40.286Z",
-      "fetchedAt": "2026-12-27T13:19:40.286Z",
-      "views": 9214596
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "4uzj1c_PFMM",
-      "title": "ANYTHING BUT GHOSTS - Official Trailer [HD] - Only In Theaters May 7",
-      "url": "https://www.youtube.com/watch?v=4uzj1c_PFMM",
-      "metrics": {
-        "views": 6554656,
-        "likes": 70619,
-        "comments": 2901
-      },
-      "category": "1",
-      "regionCode": "AU",
-      "timestamp": "2026-12-27T13:19:40.286Z",
-      "fetchedAt": "2026-12-27T13:19:40.286Z",
-      "views": 6554656
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "CEJm5_Rj8VY",
-      "title": "Hollow Knight: Silksong - Steelslayer Teaser",
-      "url": "https://www.youtube.com/watch?v=CEJm5_Rj8VY",
-      "metrics": {
-        "views": 5553975,
-        "likes": 311695,
-        "comments": 21669
-      },
-      "category": "20",
-      "regionCode": "AU",
-      "timestamp": "2026-12-27T13:19:40.286Z",
-      "fetchedAt": "2026-12-27T13:19:40.286Z",
-      "views": 5553975
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "NJI21Rwx64Y",
-      "title": "Christmas Songs Playlist 🎅 Top Christmas Songs of All Time Playlist 2026 🎄 Best Christmas Music",
-      "url": "https://www.youtube.com/watch?v=NJI21Rwx64Y",
-      "metrics": {
-        "views": 5369309,
-        "likes": 10858,
-        "comments": 1046
-      },
-      "category": "10",
-      "regionCode": "AU",
-      "timestamp": "2026-12-27T13:19:40.286Z",
-      "fetchedAt": "2026-12-27T13:19:40.286Z",
-      "views": 5369309
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "HWVF5TjFNVY",
-      "title": "José Feliciano - Feliz Navidad (Letra/Lyrics)",
-      "url": "https://www.youtube.com/watch?v=HWVF5TjFNVY",
-      "metrics": {
-        "views": 4457775,
-        "likes": 7493,
-        "comments": 286
-      },
-      "category": "10",
-      "regionCode": "AU",
-      "timestamp": "2026-12-27T13:19:40.286Z",
-      "fetchedAt": "2026-12-27T13:19:40.286Z",
-      "views": 4457775
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "y5Bs4Wzvc2U",
-      "title": "SIDEMEN AMONG US DOOMSDAY",
-      "url": "https://www.youtube.com/watch?v=y5Bs4Wzvc2U",
-      "metrics": {
-        "views": 4280580,
-        "likes": 78004,
-        "comments": 4559
-      },
-      "category": "24",
-      "regionCode": "AU",
-      "timestamp": "2026-12-27T13:19:40.286Z",
-      "fetchedAt": "2026-12-27T13:19:40.286Z",
-      "views": 4280580
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "d5Vr5VhYBZA",
-      "title": "Anything But Ghosts - Official Trailer (2027) Curry Barker, Aaron Paul, Bryce Dallas Howard",
-      "url": "https://www.youtube.com/watch?v=d5Vr5VhYBZA",
-      "metrics": {
-        "views": 3989768,
-        "likes": 36121,
-        "comments": 1419
-      },
-      "category": "24",
-      "regionCode": "AU",
-      "timestamp": "2026-12-27T13:19:40.286Z",
-      "fetchedAt": "2026-12-27T13:19:40.286Z",
-      "views": 3989768
+      "timestamp": "2026-12-27T22:17:54.653Z",
+      "fetchedAt": "2026-12-27T22:17:54.653Z",
+      "views": 17222801
     },
     {
       "platform": "Youtube",
@@ -172,15 +44,127 @@
       "title": "Monster Title Glimpse - Salman Khan | Nayanthara | Vamshi Paidipally | Vishal Mishra | Dil Raju",
       "url": "https://www.youtube.com/watch?v=GYgYqnsIUnU",
       "metrics": {
-        "views": 3939170,
-        "likes": 193217,
-        "comments": 21801
+        "views": 15465886,
+        "likes": 264669,
+        "comments": 26750
       },
       "category": "24",
       "regionCode": "AU",
-      "timestamp": "2026-12-27T13:19:40.286Z",
-      "fetchedAt": "2026-12-27T13:19:40.286Z",
-      "views": 3939170
+      "timestamp": "2026-12-27T22:17:54.653Z",
+      "fetchedAt": "2026-12-27T22:17:54.653Z",
+      "views": 15465886
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "vpx3xSFXfSo",
+      "title": "Travis Scott - Burn This Shit Down (from GTAVI: The Album)",
+      "url": "https://www.youtube.com/watch?v=vpx3xSFXfSo",
+      "metrics": {
+        "views": 11012755,
+        "likes": 456050,
+        "comments": 20216
+      },
+      "category": "1",
+      "regionCode": "AU",
+      "timestamp": "2026-12-27T22:17:54.653Z",
+      "fetchedAt": "2026-12-27T22:17:54.653Z",
+      "views": 11012755
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "7xflJplL4No",
+      "title": "A FREE BRAWL PASS PLUS FOR EVERYONE!",
+      "url": "https://www.youtube.com/watch?v=7xflJplL4No",
+      "metrics": {
+        "views": 10364376,
+        "likes": 291456,
+        "comments": 84584
+      },
+      "category": "20",
+      "regionCode": "AU",
+      "timestamp": "2026-12-27T22:17:54.653Z",
+      "fetchedAt": "2026-12-27T22:17:54.653Z",
+      "views": 10364376
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "4uzj1c_PFMM",
+      "title": "ANYTHING BUT GHOSTS - Official Trailer [HD] - Only In Theaters May 7",
+      "url": "https://www.youtube.com/watch?v=4uzj1c_PFMM",
+      "metrics": {
+        "views": 6622732,
+        "likes": 71169,
+        "comments": 2922
+      },
+      "category": "1",
+      "regionCode": "AU",
+      "timestamp": "2026-12-27T22:17:54.653Z",
+      "fetchedAt": "2026-12-27T22:17:54.653Z",
+      "views": 6622732
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "CEJm5_Rj8VY",
+      "title": "Hollow Knight: Silksong - Steelslayer Teaser",
+      "url": "https://www.youtube.com/watch?v=CEJm5_Rj8VY",
+      "metrics": {
+        "views": 5605796,
+        "likes": 312620,
+        "comments": 21691
+      },
+      "category": "20",
+      "regionCode": "AU",
+      "timestamp": "2026-12-27T22:17:54.653Z",
+      "fetchedAt": "2026-12-27T22:17:54.653Z",
+      "views": 5605796
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "NJI21Rwx64Y",
+      "title": "Christmas Songs Playlist 🎅 Top Christmas Songs of All Time Playlist 2026 🎄 Best Christmas Music",
+      "url": "https://www.youtube.com/watch?v=NJI21Rwx64Y",
+      "metrics": {
+        "views": 5419189,
+        "likes": 10988,
+        "comments": 1039
+      },
+      "category": "10",
+      "regionCode": "AU",
+      "timestamp": "2026-12-27T22:17:54.653Z",
+      "fetchedAt": "2026-12-27T22:17:54.653Z",
+      "views": 5419189
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "HWVF5TjFNVY",
+      "title": "José Feliciano - Feliz Navidad (Letra/Lyrics)",
+      "url": "https://www.youtube.com/watch?v=HWVF5TjFNVY",
+      "metrics": {
+        "views": 4549793,
+        "likes": 7573,
+        "comments": 290
+      },
+      "category": "10",
+      "regionCode": "AU",
+      "timestamp": "2026-12-27T22:17:54.653Z",
+      "fetchedAt": "2026-12-27T22:17:54.653Z",
+      "views": 4549793
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "y5Bs4Wzvc2U",
+      "title": "SIDEMEN AMONG US DOOMSDAY",
+      "url": "https://www.youtube.com/watch?v=y5Bs4Wzvc2U",
+      "metrics": {
+        "views": 4537637,
+        "likes": 80417,
+        "comments": 4625
+      },
+      "category": "24",
+      "regionCode": "AU",
+      "timestamp": "2026-12-27T22:17:54.653Z",
+      "fetchedAt": "2026-12-27T22:17:54.653Z",
+      "views": 4537637
     },
     {
       "platform": "Youtube",
@@ -188,15 +172,31 @@
       "title": "Oswald | Official Trailer | Streaming on Disney+ February 17",
       "url": "https://www.youtube.com/watch?v=RUEoBAXjhls",
       "metrics": {
-        "views": 3920156,
-        "likes": 52267,
-        "comments": 3395
+        "views": 4192671,
+        "likes": 55356,
+        "comments": 3523
       },
       "category": "24",
       "regionCode": "AU",
-      "timestamp": "2026-12-27T13:19:40.286Z",
-      "fetchedAt": "2026-12-27T13:19:40.286Z",
-      "views": 3920156
+      "timestamp": "2026-12-27T22:17:54.653Z",
+      "fetchedAt": "2026-12-27T22:17:54.653Z",
+      "views": 4192671
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "d5Vr5VhYBZA",
+      "title": "Anything But Ghosts - Official Trailer (2027) Curry Barker, Aaron Paul, Bryce Dallas Howard",
+      "url": "https://www.youtube.com/watch?v=d5Vr5VhYBZA",
+      "metrics": {
+        "views": 4110295,
+        "likes": 37121,
+        "comments": 1431
+      },
+      "category": "24",
+      "regionCode": "AU",
+      "timestamp": "2026-12-27T22:17:54.653Z",
+      "fetchedAt": "2026-12-27T22:17:54.653Z",
+      "views": 4110295
     },
     {
       "platform": "Youtube",
@@ -204,15 +204,15 @@
       "title": "FUNNIEST GUESS THE ELO OF ALL TIME",
       "url": "https://www.youtube.com/watch?v=MjadgkqoWzs",
       "metrics": {
-        "views": 3439144,
-        "likes": 92521,
-        "comments": 5783
+        "views": 3609883,
+        "likes": 96073,
+        "comments": 5902
       },
       "category": "24",
       "regionCode": "AU",
-      "timestamp": "2026-12-27T13:19:40.286Z",
-      "fetchedAt": "2026-12-27T13:19:40.286Z",
-      "views": 3439144
+      "timestamp": "2026-12-27T22:17:54.653Z",
+      "fetchedAt": "2026-12-27T22:17:54.653Z",
+      "views": 3609883
     },
     {
       "platform": "Youtube",
@@ -220,15 +220,15 @@
       "title": "Asareeri - Official Trailer | Fahadh Faasil |C. Premkumar|Govind Vasantha | Dr Ishari K Ganesh |VELS",
       "url": "https://www.youtube.com/watch?v=Qv9jUuDRHMA",
       "metrics": {
-        "views": 3296382,
-        "likes": 47607,
-        "comments": 978
+        "views": 3419836,
+        "likes": 48378,
+        "comments": 983
       },
       "category": "10",
       "regionCode": "AU",
-      "timestamp": "2026-12-27T13:19:40.286Z",
-      "fetchedAt": "2026-12-27T13:19:40.286Z",
-      "views": 3296382
+      "timestamp": "2026-12-27T22:17:54.653Z",
+      "fetchedAt": "2026-12-27T22:17:54.653Z",
+      "views": 3419836
     },
     {
       "platform": "Youtube",
@@ -236,111 +236,15 @@
       "title": "Krillion But Every Plankton = Punishment",
       "url": "https://www.youtube.com/watch?v=Cu2Le1GsOzM",
       "metrics": {
-        "views": 3254520,
-        "likes": 42452,
-        "comments": 1401
+        "views": 3418974,
+        "likes": 44920,
+        "comments": 1453
       },
       "category": "20",
       "regionCode": "AU",
-      "timestamp": "2026-12-27T13:19:40.286Z",
-      "fetchedAt": "2026-12-27T13:19:40.286Z",
-      "views": 3254520
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "Ftf73fWgL2o",
-      "title": "Top 100 Christmas Songs of All Time 🎄 Best Christmas Music Playlist 🎅🏼 Merry Christmas Song Playlist",
-      "url": "https://www.youtube.com/watch?v=Ftf73fWgL2o",
-      "metrics": {
-        "views": 3252692,
-        "likes": 3154,
-        "comments": 58
-      },
-      "category": "22",
-      "regionCode": "AU",
-      "timestamp": "2026-12-27T13:19:40.286Z",
-      "fetchedAt": "2026-12-27T13:19:40.286Z",
-      "views": 3252692
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "SofajTYAML8",
-      "title": "Mela Official Teaser | Mammootty | Nithish Sahadev | Mammootty Kampany",
-      "url": "https://www.youtube.com/watch?v=SofajTYAML8",
-      "metrics": {
-        "views": 2861460,
-        "likes": 76317,
-        "comments": 5953
-      },
-      "category": "24",
-      "regionCode": "AU",
-      "timestamp": "2026-12-27T13:19:40.286Z",
-      "fetchedAt": "2026-12-27T13:19:40.286Z",
-      "views": 2861460
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "Fu8HvqpAkyc",
-      "title": "Shakin' Stevens - Merry Christmas Everyone (Lyrics in Polish and English)",
-      "url": "https://www.youtube.com/watch?v=Fu8HvqpAkyc",
-      "metrics": {
-        "views": 2851893,
-        "likes": 2388,
-        "comments": 88
-      },
-      "category": "10",
-      "regionCode": "AU",
-      "timestamp": "2026-12-27T13:19:40.286Z",
-      "fetchedAt": "2026-12-27T13:19:40.286Z",
-      "views": 2851893
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "emrQ86oJK7w",
-      "title": "Christmas Won’t Be Quite the Same - Vihannah | Christmas Art Music Video 4K",
-      "url": "https://www.youtube.com/watch?v=emrQ86oJK7w",
-      "metrics": {
-        "views": 2602097,
-        "likes": 3494,
-        "comments": 134
-      },
-      "category": "10",
-      "regionCode": "AU",
-      "timestamp": "2026-12-27T13:19:40.286Z",
-      "fetchedAt": "2026-12-27T13:19:40.286Z",
-      "views": 2602097
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "qKGCxBLO3FU",
-      "title": "KING | Official Trailer | Releasing at PVR INOX on Dec 24!",
-      "url": "https://www.youtube.com/watch?v=qKGCxBLO3FU",
-      "metrics": {
-        "views": 2542109,
-        "likes": 12699,
-        "comments": 813
-      },
-      "category": "24",
-      "regionCode": "AU",
-      "timestamp": "2026-12-27T13:19:40.286Z",
-      "fetchedAt": "2026-12-27T13:19:40.286Z",
-      "views": 2542109
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "DgVW9W2AfUk",
-      "title": "Harry Potter and the Philosopher's Stone | Weeks Ahead Trailer | HBO Max",
-      "url": "https://www.youtube.com/watch?v=DgVW9W2AfUk",
-      "metrics": {
-        "views": 2541246,
-        "likes": 27147,
-        "comments": 3095
-      },
-      "category": "24",
-      "regionCode": "AU",
-      "timestamp": "2026-12-27T13:19:40.286Z",
-      "fetchedAt": "2026-12-27T13:19:40.286Z",
-      "views": 2541246
+      "timestamp": "2026-12-27T22:17:54.653Z",
+      "fetchedAt": "2026-12-27T22:17:54.653Z",
+      "views": 3418974
     },
     {
       "platform": "Youtube",
@@ -348,15 +252,111 @@
       "title": "1000 Hunters vs Minecraft's Best Trappers",
       "url": "https://www.youtube.com/watch?v=F9VBvD4c7S0",
       "metrics": {
-        "views": 2417913,
-        "likes": 38174,
-        "comments": 2473
+        "views": 3412851,
+        "likes": 47406,
+        "comments": 2888
       },
       "category": "20",
       "regionCode": "AU",
-      "timestamp": "2026-12-27T13:19:40.286Z",
-      "fetchedAt": "2026-12-27T13:19:40.286Z",
-      "views": 2417913
+      "timestamp": "2026-12-27T22:17:54.653Z",
+      "fetchedAt": "2026-12-27T22:17:54.653Z",
+      "views": 3412851
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "Ftf73fWgL2o",
+      "title": "Top 100 Christmas Songs of All Time 🎄 Best Christmas Music Playlist 🎅🏼 Merry Christmas Song Playlist",
+      "url": "https://www.youtube.com/watch?v=Ftf73fWgL2o",
+      "metrics": {
+        "views": 3271866,
+        "likes": 3180,
+        "comments": 58
+      },
+      "category": "22",
+      "regionCode": "AU",
+      "timestamp": "2026-12-27T22:17:54.653Z",
+      "fetchedAt": "2026-12-27T22:17:54.653Z",
+      "views": 3271866
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "SofajTYAML8",
+      "title": "Mela Official Teaser | Mammootty | Nithish Sahadev | Mammootty Kampany",
+      "url": "https://www.youtube.com/watch?v=SofajTYAML8",
+      "metrics": {
+        "views": 3060432,
+        "likes": 77503,
+        "comments": 6053
+      },
+      "category": "24",
+      "regionCode": "AU",
+      "timestamp": "2026-12-27T22:17:54.653Z",
+      "fetchedAt": "2026-12-27T22:17:54.653Z",
+      "views": 3060432
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "Fu8HvqpAkyc",
+      "title": "Shakin' Stevens - Merry Christmas Everyone (Lyrics in Polish and English)",
+      "url": "https://www.youtube.com/watch?v=Fu8HvqpAkyc",
+      "metrics": {
+        "views": 2915398,
+        "likes": 2416,
+        "comments": 88
+      },
+      "category": "10",
+      "regionCode": "AU",
+      "timestamp": "2026-12-27T22:17:54.653Z",
+      "fetchedAt": "2026-12-27T22:17:54.653Z",
+      "views": 2915398
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "DgVW9W2AfUk",
+      "title": "Harry Potter and the Philosopher's Stone | Weeks Ahead Trailer | HBO Max",
+      "url": "https://www.youtube.com/watch?v=DgVW9W2AfUk",
+      "metrics": {
+        "views": 2749066,
+        "likes": 28860,
+        "comments": 3265
+      },
+      "category": "24",
+      "regionCode": "AU",
+      "timestamp": "2026-12-27T22:17:54.653Z",
+      "fetchedAt": "2026-12-27T22:17:54.653Z",
+      "views": 2749066
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "qKGCxBLO3FU",
+      "title": "KING | Official Trailer | Releasing at PVR INOX on Dec 24!",
+      "url": "https://www.youtube.com/watch?v=qKGCxBLO3FU",
+      "metrics": {
+        "views": 2674762,
+        "likes": 13135,
+        "comments": 864
+      },
+      "category": "24",
+      "regionCode": "AU",
+      "timestamp": "2026-12-27T22:17:54.653Z",
+      "fetchedAt": "2026-12-27T22:17:54.653Z",
+      "views": 2674762
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "emrQ86oJK7w",
+      "title": "Christmas Won’t Be Quite the Same - Vihannah | Christmas Art Music Video 4K",
+      "url": "https://www.youtube.com/watch?v=emrQ86oJK7w",
+      "metrics": {
+        "views": 2631335,
+        "likes": 3527,
+        "comments": 135
+      },
+      "category": "10",
+      "regionCode": "AU",
+      "timestamp": "2026-12-27T22:17:54.653Z",
+      "fetchedAt": "2026-12-27T22:17:54.653Z",
+      "views": 2631335
     },
     {
       "platform": "Youtube",
@@ -364,15 +364,15 @@
       "title": "3 Body Problem: Season 2 | Official Trailer | Netflix",
       "url": "https://www.youtube.com/watch?v=_7NcHgMewJk",
       "metrics": {
-        "views": 2407757,
-        "likes": 22575,
-        "comments": 1913
+        "views": 2462923,
+        "likes": 22971,
+        "comments": 1934
       },
       "category": "24",
       "regionCode": "AU",
-      "timestamp": "2026-12-27T13:19:40.286Z",
-      "fetchedAt": "2026-12-27T13:19:40.286Z",
-      "views": 2407757
+      "timestamp": "2026-12-27T22:17:54.653Z",
+      "fetchedAt": "2026-12-27T22:17:54.653Z",
+      "views": 2462923
     },
     {
       "platform": "Youtube",
@@ -380,63 +380,15 @@
       "title": "Céline Dion - Happy Xmas (War Is Over) (Official Lyric Video)",
       "url": "https://www.youtube.com/watch?v=6hOdnQeIovM",
       "metrics": {
-        "views": 2216120,
-        "likes": 6867,
-        "comments": 313
+        "views": 2276737,
+        "likes": 6938,
+        "comments": 314
       },
       "category": "10",
       "regionCode": "AU",
-      "timestamp": "2026-12-27T13:19:40.286Z",
-      "fetchedAt": "2026-12-27T13:19:40.286Z",
-      "views": 2216120
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "th3Zpc5jsmY",
-      "title": "🔴LIVE | NEW Tarkov Season | Hutch X Cloakzy | SLUR SATURDAY | #BUNGULATE",
-      "url": "https://www.youtube.com/watch?v=th3Zpc5jsmY",
-      "metrics": {
-        "views": 2083526,
-        "likes": 17397,
-        "comments": 51
-      },
-      "category": "20",
-      "regionCode": "AU",
-      "timestamp": "2026-12-27T13:19:40.286Z",
-      "fetchedAt": "2026-12-27T13:19:40.286Z",
-      "views": 2083526
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "CdrhhM3_RVU",
-      "title": "Queen - Thank God It's Christmas... Again! (Official Video)",
-      "url": "https://www.youtube.com/watch?v=CdrhhM3_RVU",
-      "metrics": {
-        "views": 1730864,
-        "likes": 22221,
-        "comments": 1061
-      },
-      "category": "10",
-      "regionCode": "AU",
-      "timestamp": "2026-12-27T13:19:40.286Z",
-      "fetchedAt": "2026-12-27T13:19:40.286Z",
-      "views": 1730864
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "xwPgWT-bgLE",
-      "title": "Happier",
-      "url": "https://www.youtube.com/watch?v=xwPgWT-bgLE",
-      "metrics": {
-        "views": 1718498,
-        "likes": 17816,
-        "comments": 120
-      },
-      "category": "10",
-      "regionCode": "AU",
-      "timestamp": "2026-12-27T13:19:40.286Z",
-      "fetchedAt": "2026-12-27T13:19:40.286Z",
-      "views": 1718498
+      "timestamp": "2026-12-27T22:17:54.653Z",
+      "fetchedAt": "2026-12-27T22:17:54.653Z",
+      "views": 2276737
     },
     {
       "platform": "Youtube",
@@ -444,15 +396,47 @@
       "title": "Daddy Cool (KING Version)(Lyrical) |Shah Rukh Khan,Kareena|Sachin-Jigar,Arijit,Boney M,Shilpa,Kumaar",
       "url": "https://www.youtube.com/watch?v=unrCOPsPP7E",
       "metrics": {
-        "views": 1543979,
-        "likes": 14631,
-        "comments": 424
+        "views": 2072668,
+        "likes": 17739,
+        "comments": 479
       },
       "category": "10",
       "regionCode": "AU",
-      "timestamp": "2026-12-27T13:19:40.286Z",
-      "fetchedAt": "2026-12-27T13:19:40.286Z",
-      "views": 1543979
+      "timestamp": "2026-12-27T22:17:54.653Z",
+      "fetchedAt": "2026-12-27T22:17:54.653Z",
+      "views": 2072668
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "xwPgWT-bgLE",
+      "title": "Happier",
+      "url": "https://www.youtube.com/watch?v=xwPgWT-bgLE",
+      "metrics": {
+        "views": 1818488,
+        "likes": 19085,
+        "comments": 127
+      },
+      "category": "10",
+      "regionCode": "AU",
+      "timestamp": "2026-12-27T22:17:54.653Z",
+      "fetchedAt": "2026-12-27T22:17:54.653Z",
+      "views": 1818488
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "CdrhhM3_RVU",
+      "title": "Queen - Thank God It's Christmas... Again! (Official Video)",
+      "url": "https://www.youtube.com/watch?v=CdrhhM3_RVU",
+      "metrics": {
+        "views": 1751405,
+        "likes": 22288,
+        "comments": 1065
+      },
+      "category": "10",
+      "regionCode": "AU",
+      "timestamp": "2026-12-27T22:17:54.653Z",
+      "fetchedAt": "2026-12-27T22:17:54.653Z",
+      "views": 1751405
     },
     {
       "platform": "Youtube",
@@ -460,31 +444,15 @@
       "title": "O Holy Night – A Powerful & Heavenly Christmas Worship Song",
       "url": "https://www.youtube.com/watch?v=14QdQHHc7B0",
       "metrics": {
-        "views": 1524717,
-        "likes": 1734,
-        "comments": 48
+        "views": 1560593,
+        "likes": 1769,
+        "comments": 52
       },
       "category": "24",
       "regionCode": "AU",
-      "timestamp": "2026-12-27T13:19:40.286Z",
-      "fetchedAt": "2026-12-27T13:19:40.286Z",
-      "views": 1524717
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "K02Jpxrm_UI",
-      "title": "🎬🎵  | Magical Prague at Christmas | Original Christmas Song – Memento Pulse",
-      "url": "https://www.youtube.com/watch?v=K02Jpxrm_UI",
-      "metrics": {
-        "views": 1291197,
-        "likes": 801,
-        "comments": 14
-      },
-      "category": "10",
-      "regionCode": "AU",
-      "timestamp": "2026-12-27T13:19:40.286Z",
-      "fetchedAt": "2026-12-27T13:19:40.286Z",
-      "views": 1291197
+      "timestamp": "2026-12-27T22:17:54.653Z",
+      "fetchedAt": "2026-12-27T22:17:54.653Z",
+      "views": 1560593
     },
     {
       "platform": "Youtube",
@@ -492,15 +460,31 @@
       "title": "7 Days DOG Sitting With Moody! (Roblox)",
       "url": "https://www.youtube.com/watch?v=xaNsmsON4fM",
       "metrics": {
-        "views": 1289139,
-        "likes": 466,
+        "views": 1548888,
+        "likes": 480,
         "comments": 73
       },
       "category": "20",
       "regionCode": "AU",
-      "timestamp": "2026-12-27T13:19:40.286Z",
-      "fetchedAt": "2026-12-27T13:19:40.286Z",
-      "views": 1289139
+      "timestamp": "2026-12-27T22:17:54.653Z",
+      "fetchedAt": "2026-12-27T22:17:54.653Z",
+      "views": 1548888
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "K02Jpxrm_UI",
+      "title": "🎬🎵  | Magical Prague at Christmas | Original Christmas Song – Memento Pulse",
+      "url": "https://www.youtube.com/watch?v=K02Jpxrm_UI",
+      "metrics": {
+        "views": 1346889,
+        "likes": 838,
+        "comments": 15
+      },
+      "category": "10",
+      "regionCode": "AU",
+      "timestamp": "2026-12-27T22:17:54.653Z",
+      "fetchedAt": "2026-12-27T22:17:54.653Z",
+      "views": 1346889
     },
     {
       "platform": "Youtube",
@@ -508,15 +492,15 @@
       "title": "AVENGERS DOOMSDAY Deleted Scenes | Original Version | RussoCut Breakdown",
       "url": "https://www.youtube.com/watch?v=7nvgbJi1cqE",
       "metrics": {
-        "views": 1262450,
-        "likes": 19111,
-        "comments": 1296
+        "views": 1274323,
+        "likes": 19306,
+        "comments": 1303
       },
       "category": "24",
       "regionCode": "AU",
-      "timestamp": "2026-12-27T13:19:40.286Z",
-      "fetchedAt": "2026-12-27T13:19:40.286Z",
-      "views": 1262450
+      "timestamp": "2026-12-27T22:17:54.653Z",
+      "fetchedAt": "2026-12-27T22:17:54.653Z",
+      "views": 1274323
     },
     {
       "platform": "Youtube",
@@ -524,63 +508,15 @@
       "title": "Michael Bublé - Silent Night | Live at the Vatican (2025)",
       "url": "https://www.youtube.com/watch?v=Q0OmqicxbPU",
       "metrics": {
-        "views": 1212353,
-        "likes": 3867,
-        "comments": 118
+        "views": 1247944,
+        "likes": 3915,
+        "comments": 120
       },
       "category": "10",
       "regionCode": "AU",
-      "timestamp": "2026-12-27T13:19:40.286Z",
-      "fetchedAt": "2026-12-27T13:19:40.286Z",
-      "views": 1212353
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "Xsl3fPhL9Ug",
-      "title": "BOB DAI (बब डाइ) - Official Teaser | Saugat Malla, Simran Pant, Kushal Pokhrel | New Nepali Movie",
-      "url": "https://www.youtube.com/watch?v=Xsl3fPhL9Ug",
-      "metrics": {
-        "views": 1087632,
-        "likes": 3374,
-        "comments": 208
-      },
-      "category": "1",
-      "regionCode": "AU",
-      "timestamp": "2026-12-27T13:19:40.286Z",
-      "fetchedAt": "2026-12-27T13:19:40.286Z",
-      "views": 1087632
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "_YAo0Ug1O9A",
-      "title": "Top 50 Christmas Songs of All Time 🎅🏼 Best Christmas Music with Fireplace 🎄 Christmas Songs Playlist",
-      "url": "https://www.youtube.com/watch?v=_YAo0Ug1O9A",
-      "metrics": {
-        "views": 1073490,
-        "likes": 1264,
-        "comments": 46
-      },
-      "category": "10",
-      "regionCode": "AU",
-      "timestamp": "2026-12-27T13:19:40.286Z",
-      "fetchedAt": "2026-12-27T13:19:40.286Z",
-      "views": 1073490
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "CNSiuTnb0Aw",
-      "title": "TV Royale | EVO Sparky, HERO Zappies, NEW Game Mode & MORE...?!",
-      "url": "https://www.youtube.com/watch?v=CNSiuTnb0Aw",
-      "metrics": {
-        "views": 974482,
-        "likes": 26156,
-        "comments": 1559
-      },
-      "category": "20",
-      "regionCode": "AU",
-      "timestamp": "2026-12-27T13:19:40.286Z",
-      "fetchedAt": "2026-12-27T13:19:40.286Z",
-      "views": 974482
+      "timestamp": "2026-12-27T22:17:54.653Z",
+      "fetchedAt": "2026-12-27T22:17:54.653Z",
+      "views": 1247944
     },
     {
       "platform": "Youtube",
@@ -588,47 +524,47 @@
       "title": "This Pokemon Tournament Forces You To Use ONE Type",
       "url": "https://www.youtube.com/watch?v=DeR53ltwhnk",
       "metrics": {
-        "views": 941539,
-        "likes": 22499,
-        "comments": 1201
+        "views": 1225316,
+        "likes": 26246,
+        "comments": 1351
       },
       "category": "20",
       "regionCode": "AU",
-      "timestamp": "2026-12-27T13:19:40.286Z",
-      "fetchedAt": "2026-12-27T13:19:40.286Z",
-      "views": 941539
+      "timestamp": "2026-12-27T22:17:54.653Z",
+      "fetchedAt": "2026-12-27T22:17:54.653Z",
+      "views": 1225316
     },
     {
       "platform": "Youtube",
-      "topicId": "shTUKuhuO-8",
-      "title": "Everybody (Frog Leap´s Back) Metal Cover",
-      "url": "https://www.youtube.com/watch?v=shTUKuhuO-8",
+      "topicId": "Xsl3fPhL9Ug",
+      "title": "BOB DAI (बब डाइ) - Official Teaser | Saugat Malla, Simran Pant, Kushal Pokhrel | New Nepali Movie",
+      "url": "https://www.youtube.com/watch?v=Xsl3fPhL9Ug",
       "metrics": {
-        "views": 830254,
-        "likes": 45255,
-        "comments": 3521
+        "views": 1177191,
+        "likes": 3478,
+        "comments": 213
+      },
+      "category": "1",
+      "regionCode": "AU",
+      "timestamp": "2026-12-27T22:17:54.653Z",
+      "fetchedAt": "2026-12-27T22:17:54.653Z",
+      "views": 1177191
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "_YAo0Ug1O9A",
+      "title": "Top 50 Christmas Songs of All Time 🎅🏼 Best Christmas Music with Fireplace 🎄 Christmas Songs Playlist",
+      "url": "https://www.youtube.com/watch?v=_YAo0Ug1O9A",
+      "metrics": {
+        "views": 1138256,
+        "likes": 1330,
+        "comments": 47
       },
       "category": "10",
       "regionCode": "AU",
-      "timestamp": "2026-12-27T13:19:40.286Z",
-      "fetchedAt": "2026-12-27T13:19:40.286Z",
-      "views": 830254
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "kn39z3PzCCk",
-      "title": "Christmas Morning",
-      "url": "https://www.youtube.com/watch?v=kn39z3PzCCk",
-      "metrics": {
-        "views": 820166,
-        "likes": 24116,
-        "comments": 1235
-      },
-      "category": "20",
-      "regionCode": "AU",
-      "timestamp": "2026-12-27T13:19:40.286Z",
-      "fetchedAt": "2026-12-27T13:19:40.286Z",
-      "views": 820166
+      "timestamp": "2026-12-27T22:17:54.653Z",
+      "fetchedAt": "2026-12-27T22:17:54.653Z",
+      "views": 1138256
     },
     {
       "platform": "Youtube",
@@ -636,15 +572,31 @@
       "title": "ROBLOX HE ATE THEM CHAPTER 3..",
       "url": "https://www.youtube.com/watch?v=frVbQXmDiOQ",
       "metrics": {
-        "views": 752859,
-        "likes": 10152,
-        "comments": 1938
+        "views": 1094258,
+        "likes": 13645,
+        "comments": 2399
       },
       "category": "20",
       "regionCode": "AU",
-      "timestamp": "2026-12-27T13:19:40.286Z",
-      "fetchedAt": "2026-12-27T13:19:40.286Z",
-      "views": 752859
+      "timestamp": "2026-12-27T22:17:54.653Z",
+      "fetchedAt": "2026-12-27T22:17:54.653Z",
+      "views": 1094258
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "CNSiuTnb0Aw",
+      "title": "TV Royale | EVO Sparky, HERO Zappies, NEW Game Mode & MORE...?!",
+      "url": "https://www.youtube.com/watch?v=CNSiuTnb0Aw",
+      "metrics": {
+        "views": 1026888,
+        "likes": 26811,
+        "comments": 1587
+      },
+      "category": "20",
+      "regionCode": "AU",
+      "timestamp": "2026-12-27T22:17:54.653Z",
+      "fetchedAt": "2026-12-27T22:17:54.653Z",
+      "views": 1026888
     },
     {
       "platform": "Youtube",
@@ -652,63 +604,31 @@
       "title": "Digga - Censored Greeze (Official Music Video)",
       "url": "https://www.youtube.com/watch?v=RWpby40_HFE",
       "metrics": {
-        "views": 748336,
-        "likes": 20778,
-        "comments": 1679
+        "views": 902992,
+        "likes": 21666,
+        "comments": 1703
       },
       "category": "24",
       "regionCode": "AU",
-      "timestamp": "2026-12-27T13:19:40.286Z",
-      "fetchedAt": "2026-12-27T13:19:40.286Z",
-      "views": 748336
+      "timestamp": "2026-12-27T22:17:54.653Z",
+      "fetchedAt": "2026-12-27T22:17:54.653Z",
+      "views": 902992
     },
     {
       "platform": "Youtube",
-      "topicId": "kaStXBD_sbQ",
-      "title": "I made a gameshow that lets them use ANY GAME",
-      "url": "https://www.youtube.com/watch?v=kaStXBD_sbQ",
+      "topicId": "shTUKuhuO-8",
+      "title": "Everybody (Frog Leap´s Back) Metal Cover",
+      "url": "https://www.youtube.com/watch?v=shTUKuhuO-8",
       "metrics": {
-        "views": 680032,
-        "likes": 14744,
-        "comments": 704
+        "views": 881924,
+        "likes": 47036,
+        "comments": 3632
       },
-      "category": "20",
+      "category": "10",
       "regionCode": "AU",
-      "timestamp": "2026-12-27T13:19:40.286Z",
-      "fetchedAt": "2026-12-27T13:19:40.286Z",
-      "views": 680032
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "NEKqK3rkTqQ",
-      "title": "ONE NINJA Trapped On A GIRLS ONLY Island!",
-      "url": "https://www.youtube.com/watch?v=NEKqK3rkTqQ",
-      "metrics": {
-        "views": 624406,
-        "likes": 4214,
-        "comments": 713
-      },
-      "category": "24",
-      "regionCode": "AU",
-      "timestamp": "2026-12-27T13:19:40.286Z",
-      "fetchedAt": "2026-12-27T13:19:40.286Z",
-      "views": 624406
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "vS72xO4U9Xs",
-      "title": "SIDEMEN $20 CHRISTMAS SONG DRAFT",
-      "url": "https://www.youtube.com/watch?v=vS72xO4U9Xs",
-      "metrics": {
-        "views": 599491,
-        "likes": 10920,
-        "comments": 522
-      },
-      "category": "24",
-      "regionCode": "AU",
-      "timestamp": "2026-12-27T13:19:40.286Z",
-      "fetchedAt": "2026-12-27T13:19:40.286Z",
-      "views": 599491
+      "timestamp": "2026-12-27T22:17:54.653Z",
+      "fetchedAt": "2026-12-27T22:17:54.653Z",
+      "views": 881924
     },
     {
       "platform": "Youtube",
@@ -716,15 +636,111 @@
       "title": "AVENGERS SECRET WARS TEASER 2027 Every New Confirmed Character!",
       "url": "https://www.youtube.com/watch?v=3Z2501J8lYY",
       "metrics": {
-        "views": 589603,
-        "likes": 6026,
-        "comments": 1259
+        "views": 874540,
+        "likes": 8062,
+        "comments": 1586
       },
       "category": "24",
       "regionCode": "AU",
-      "timestamp": "2026-12-27T13:19:40.286Z",
-      "fetchedAt": "2026-12-27T13:19:40.286Z",
-      "views": 589603
+      "timestamp": "2026-12-27T22:17:54.653Z",
+      "fetchedAt": "2026-12-27T22:17:54.653Z",
+      "views": 874540
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "kn39z3PzCCk",
+      "title": "Christmas Morning",
+      "url": "https://www.youtube.com/watch?v=kn39z3PzCCk",
+      "metrics": {
+        "views": 861433,
+        "likes": 25176,
+        "comments": 1272
+      },
+      "category": "20",
+      "regionCode": "AU",
+      "timestamp": "2026-12-27T22:17:54.653Z",
+      "fetchedAt": "2026-12-27T22:17:54.653Z",
+      "views": 861433
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "kaStXBD_sbQ",
+      "title": "I made a gameshow that lets them use ANY GAME",
+      "url": "https://www.youtube.com/watch?v=kaStXBD_sbQ",
+      "metrics": {
+        "views": 751748,
+        "likes": 15975,
+        "comments": 758
+      },
+      "category": "20",
+      "regionCode": "AU",
+      "timestamp": "2026-12-27T22:17:54.653Z",
+      "fetchedAt": "2026-12-27T22:17:54.653Z",
+      "views": 751748
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "NEKqK3rkTqQ",
+      "title": "ONE NINJA Trapped On A GIRLS ONLY Island!",
+      "url": "https://www.youtube.com/watch?v=NEKqK3rkTqQ",
+      "metrics": {
+        "views": 720281,
+        "likes": 4719,
+        "comments": 777
+      },
+      "category": "24",
+      "regionCode": "AU",
+      "timestamp": "2026-12-27T22:17:54.653Z",
+      "fetchedAt": "2026-12-27T22:17:54.653Z",
+      "views": 720281
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "vS72xO4U9Xs",
+      "title": "SIDEMEN $20 CHRISTMAS SONG DRAFT",
+      "url": "https://www.youtube.com/watch?v=vS72xO4U9Xs",
+      "metrics": {
+        "views": 627375,
+        "likes": 11333,
+        "comments": 532
+      },
+      "category": "24",
+      "regionCode": "AU",
+      "timestamp": "2026-12-27T22:17:54.653Z",
+      "fetchedAt": "2026-12-27T22:17:54.653Z",
+      "views": 627375
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "NJNkBJOuEuA",
+      "title": "I lived solo underneath the largest clans in rust...",
+      "url": "https://www.youtube.com/watch?v=NJNkBJOuEuA",
+      "metrics": {
+        "views": 553086,
+        "likes": 12018,
+        "comments": 752
+      },
+      "category": "20",
+      "regionCode": "AU",
+      "timestamp": "2026-12-27T22:17:54.653Z",
+      "fetchedAt": "2026-12-27T22:17:54.653Z",
+      "views": 553086
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "57MUKsfUIPE",
+      "title": "I 400%'d Cult Of The Lamb. It was BRUTAL.",
+      "url": "https://www.youtube.com/watch?v=57MUKsfUIPE",
+      "metrics": {
+        "views": 488425,
+        "likes": 13347,
+        "comments": 1502
+      },
+      "category": "20",
+      "regionCode": "AU",
+      "timestamp": "2026-12-27T22:17:54.653Z",
+      "fetchedAt": "2026-12-27T22:17:54.653Z",
+      "views": 488425
     },
     {
       "platform": "Youtube",
@@ -732,15 +748,15 @@
       "title": "Escape from Tarkov - UNTAR Control Trailer",
       "url": "https://www.youtube.com/watch?v=hfADvpJeGmQ",
       "metrics": {
-        "views": 419480,
-        "likes": 11038,
-        "comments": 531
+        "views": 440874,
+        "likes": 11233,
+        "comments": 537
       },
       "category": "20",
       "regionCode": "AU",
-      "timestamp": "2026-12-27T13:19:40.286Z",
-      "fetchedAt": "2026-12-27T13:19:40.286Z",
-      "views": 419480
+      "timestamp": "2026-12-27T22:17:54.653Z",
+      "fetchedAt": "2026-12-27T22:17:54.653Z",
+      "views": 440874
     },
     {
       "platform": "Youtube",
@@ -748,15 +764,15 @@
       "title": "Best of Stimpee 2026",
       "url": "https://www.youtube.com/watch?v=os_P-_sM0Pc",
       "metrics": {
-        "views": 303733,
-        "likes": 10117,
-        "comments": 876
+        "views": 383505,
+        "likes": 11884,
+        "comments": 958
       },
       "category": "20",
       "regionCode": "AU",
-      "timestamp": "2026-12-27T13:19:40.286Z",
-      "fetchedAt": "2026-12-27T13:19:40.286Z",
-      "views": 303733
+      "timestamp": "2026-12-27T22:17:54.653Z",
+      "fetchedAt": "2026-12-27T22:17:54.653Z",
+      "views": 383505
     },
     {
       "platform": "Youtube",
@@ -764,15 +780,15 @@
       "title": "Nirvanna The Band The Show Season 3 Trailer",
       "url": "https://www.youtube.com/watch?v=TSHH2_DrNJA",
       "metrics": {
-        "views": 232685,
-        "likes": 6192,
-        "comments": 357
+        "views": 239085,
+        "likes": 6326,
+        "comments": 362
       },
       "category": "23",
       "regionCode": "AU",
-      "timestamp": "2026-12-27T13:19:40.286Z",
-      "fetchedAt": "2026-12-27T13:19:40.286Z",
-      "views": 232685
+      "timestamp": "2026-12-27T22:17:54.653Z",
+      "fetchedAt": "2026-12-27T22:17:54.653Z",
+      "views": 239085
     },
     {
       "platform": "Youtube",
@@ -780,22 +796,22 @@
       "title": "'Reminiscing' (LITTLE RIVER BAND) Cover by The HSCC",
       "url": "https://www.youtube.com/watch?v=80f7Abw401I",
       "metrics": {
-        "views": 221239,
-        "likes": 3936,
-        "comments": 417
+        "views": 232592,
+        "likes": 4025,
+        "comments": 426
       },
       "category": "10",
       "regionCode": "AU",
-      "timestamp": "2026-12-27T13:19:40.286Z",
-      "fetchedAt": "2026-12-27T13:19:40.286Z",
-      "views": 221239
+      "timestamp": "2026-12-27T22:17:54.653Z",
+      "fetchedAt": "2026-12-27T22:17:54.653Z",
+      "views": 232592
     }
   ],
   "meta": {
     "region": "AU",
-    "generatedAt": "2026-12-27T13:19:40.823Z",
-    "fetchedAt": "2026-12-27T13:19:40.286Z",
-    "videoCount": 49,
+    "generatedAt": "2026-12-27T22:17:55.439Z",
+    "fetchedAt": "2026-12-27T22:17:54.653Z",
+    "videoCount": 50,
     "cached": false,
     "source": "render-backend"
   }

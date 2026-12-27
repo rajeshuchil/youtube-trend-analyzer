@@ -8,35 +8,51 @@
   "data": [
     {
       "platform": "Youtube",
-      "topicId": "7xflJplL4No",
-      "title": "A FREE BRAWL PASS PLUS FOR EVERYONE!",
-      "url": "https://www.youtube.com/watch?v=7xflJplL4No",
-      "metrics": {
-        "views": 9214596,
-        "likes": 274895,
-        "comments": 79265
-      },
-      "category": "20",
-      "regionCode": "US",
-      "timestamp": "2026-12-27T13:19:29.727Z",
-      "fetchedAt": "2026-12-27T13:19:29.727Z",
-      "views": 9214596
-    },
-    {
-      "platform": "Youtube",
       "topicId": "GYgYqnsIUnU",
       "title": "Monster Title Glimpse - Salman Khan | Nayanthara | Vamshi Paidipally | Vishal Mishra | Dil Raju",
       "url": "https://www.youtube.com/watch?v=GYgYqnsIUnU",
       "metrics": {
-        "views": 3939170,
-        "likes": 193178,
-        "comments": 21797
+        "views": 15465886,
+        "likes": 264664,
+        "comments": 26750
       },
       "category": "24",
       "regionCode": "US",
-      "timestamp": "2026-12-27T13:19:29.727Z",
-      "fetchedAt": "2026-12-27T13:19:29.727Z",
-      "views": 3939170
+      "timestamp": "2026-12-27T22:17:43.897Z",
+      "fetchedAt": "2026-12-27T22:17:43.898Z",
+      "views": 15465886
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "7xflJplL4No",
+      "title": "A FREE BRAWL PASS PLUS FOR EVERYONE!",
+      "url": "https://www.youtube.com/watch?v=7xflJplL4No",
+      "metrics": {
+        "views": 10364376,
+        "likes": 291450,
+        "comments": 84583
+      },
+      "category": "20",
+      "regionCode": "US",
+      "timestamp": "2026-12-27T22:17:43.897Z",
+      "fetchedAt": "2026-12-27T22:17:43.898Z",
+      "views": 10364376
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "q6lxpNWDMlo",
+      "title": "WHO IS AT THE DOOR?! | Elevator Horror #10",
+      "url": "https://www.youtube.com/watch?v=q6lxpNWDMlo",
+      "metrics": {
+        "views": 6406417,
+        "likes": 5500,
+        "comments": 0
+      },
+      "category": "20",
+      "regionCode": "US",
+      "timestamp": "2026-12-27T22:17:43.897Z",
+      "fetchedAt": "2026-12-27T22:17:43.898Z",
+      "views": 6406417
     },
     {
       "platform": "Youtube",
@@ -44,31 +60,15 @@
       "title": "Oswald | Official Trailer | Streaming on Disney+ February 17",
       "url": "https://www.youtube.com/watch?v=RUEoBAXjhls",
       "metrics": {
-        "views": 3920156,
-        "likes": 52265,
-        "comments": 3395
+        "views": 4192671,
+        "likes": 55356,
+        "comments": 3523
       },
       "category": "24",
       "regionCode": "US",
-      "timestamp": "2026-12-27T13:19:29.727Z",
-      "fetchedAt": "2026-12-27T13:19:29.727Z",
-      "views": 3920156
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "DgVW9W2AfUk",
-      "title": "Harry Potter and the Philosopher's Stone | Weeks Ahead Trailer | HBO Max",
-      "url": "https://www.youtube.com/watch?v=DgVW9W2AfUk",
-      "metrics": {
-        "views": 2541246,
-        "likes": 27147,
-        "comments": 3095
-      },
-      "category": "24",
-      "regionCode": "US",
-      "timestamp": "2026-12-27T13:19:29.727Z",
-      "fetchedAt": "2026-12-27T13:19:29.727Z",
-      "views": 2541246
+      "timestamp": "2026-12-27T22:17:43.897Z",
+      "fetchedAt": "2026-12-27T22:17:43.898Z",
+      "views": 4192671
     },
     {
       "platform": "Youtube",
@@ -76,15 +76,47 @@
       "title": "1000 Hunters vs Minecraft's Best Trappers",
       "url": "https://www.youtube.com/watch?v=F9VBvD4c7S0",
       "metrics": {
-        "views": 2417845,
-        "likes": 38167,
-        "comments": 2473
+        "views": 3412851,
+        "likes": 47405,
+        "comments": 2888
       },
       "category": "20",
       "regionCode": "US",
-      "timestamp": "2026-12-27T13:19:29.727Z",
-      "fetchedAt": "2026-12-27T13:19:29.727Z",
-      "views": 2417845
+      "timestamp": "2026-12-27T22:17:43.897Z",
+      "fetchedAt": "2026-12-27T22:17:43.898Z",
+      "views": 3412851
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "JUGENldbyPA",
+      "title": "Gilla VR with VIEWERS!",
+      "url": "https://www.youtube.com/watch?v=JUGENldbyPA",
+      "metrics": {
+        "views": 3265479,
+        "likes": 8960,
+        "comments": 31
+      },
+      "category": "20",
+      "regionCode": "US",
+      "timestamp": "2026-12-27T22:17:43.897Z",
+      "fetchedAt": "2026-12-27T22:17:43.898Z",
+      "views": 3265479
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "DgVW9W2AfUk",
+      "title": "Harry Potter and the Philosopher's Stone | Weeks Ahead Trailer | HBO Max",
+      "url": "https://www.youtube.com/watch?v=DgVW9W2AfUk",
+      "metrics": {
+        "views": 2749066,
+        "likes": 28859,
+        "comments": 3265
+      },
+      "category": "24",
+      "regionCode": "US",
+      "timestamp": "2026-12-27T22:17:43.897Z",
+      "fetchedAt": "2026-12-27T22:17:43.898Z",
+      "views": 2749066
     },
     {
       "platform": "Youtube",
@@ -92,15 +124,15 @@
       "title": "Top Christmas Songs of All Time Playlist 🎄 Best Christmas Music 2026",
       "url": "https://www.youtube.com/watch?v=sYpGJoqr3T8",
       "metrics": {
-        "views": 2233677,
-        "likes": 4542,
-        "comments": 199
+        "views": 2253208,
+        "likes": 4579,
+        "comments": 201
       },
       "category": "10",
       "regionCode": "US",
-      "timestamp": "2026-12-27T13:19:29.727Z",
-      "fetchedAt": "2026-12-27T13:19:29.727Z",
-      "views": 2233677
+      "timestamp": "2026-12-27T22:17:43.897Z",
+      "fetchedAt": "2026-12-27T22:17:43.898Z",
+      "views": 2253208
     },
     {
       "platform": "Youtube",
@@ -108,15 +140,15 @@
       "title": "🔴LIVE | NEW Tarkov Season | Hutch X Cloakzy | SLUR SATURDAY | #BUNGULATE",
       "url": "https://www.youtube.com/watch?v=th3Zpc5jsmY",
       "metrics": {
-        "views": 2083526,
-        "likes": 17397,
-        "comments": 51
+        "views": 2158100,
+        "likes": 17834,
+        "comments": 105
       },
       "category": "20",
       "regionCode": "US",
-      "timestamp": "2026-12-27T13:19:29.727Z",
-      "fetchedAt": "2026-12-27T13:19:29.727Z",
-      "views": 2083526
+      "timestamp": "2026-12-27T22:17:43.897Z",
+      "fetchedAt": "2026-12-27T22:17:43.898Z",
+      "views": 2158100
     },
     {
       "platform": "Youtube",
@@ -124,15 +156,15 @@
       "title": "Top 50 Christmas Songs of All Time 🎄 2 Hours of Christmas Music with Fireplace 🎅",
       "url": "https://www.youtube.com/watch?v=7-RuG9Lu3sY",
       "metrics": {
-        "views": 1528789,
-        "likes": 1462,
+        "views": 1544433,
+        "likes": 1481,
         "comments": 30
       },
       "category": "22",
       "regionCode": "US",
-      "timestamp": "2026-12-27T13:19:29.727Z",
-      "fetchedAt": "2026-12-27T13:19:29.727Z",
-      "views": 1528789
+      "timestamp": "2026-12-27T22:17:43.897Z",
+      "fetchedAt": "2026-12-27T22:17:43.898Z",
+      "views": 1544433
     },
     {
       "platform": "Youtube",
@@ -140,47 +172,15 @@
       "title": "Rod Wave - Heaven or Hell (Official Video)",
       "url": "https://www.youtube.com/watch?v=3Wa68E2ZtnY",
       "metrics": {
-        "views": 1190045,
-        "likes": 54721,
-        "comments": 2404
+        "views": 1293275,
+        "likes": 57243,
+        "comments": 2462
       },
       "category": "10",
       "regionCode": "US",
-      "timestamp": "2026-12-27T13:19:29.727Z",
-      "fetchedAt": "2026-12-27T13:19:29.727Z",
-      "views": 1190045
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "hwQcpNVA9fY",
-      "title": "WORLD CHESS CHAMPIONSHIP DRAMA",
-      "url": "https://www.youtube.com/watch?v=hwQcpNVA9fY",
-      "metrics": {
-        "views": 1160021,
-        "likes": 20045,
-        "comments": 2099
-      },
-      "category": "24",
-      "regionCode": "US",
-      "timestamp": "2026-12-27T13:19:29.727Z",
-      "fetchedAt": "2026-12-27T13:19:29.727Z",
-      "views": 1160021
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "uSMa6fEdwfE",
-      "title": "JOY TO THE WORLD (Isaac Watts) Female Cover Classic Country Cha-Cha Dance | AWINmusic",
-      "url": "https://www.youtube.com/watch?v=uSMa6fEdwfE",
-      "metrics": {
-        "views": 1157841,
-        "likes": 2326,
-        "comments": 57
-      },
-      "category": "22",
-      "regionCode": "US",
-      "timestamp": "2026-12-27T13:19:29.727Z",
-      "fetchedAt": "2026-12-27T13:19:29.727Z",
-      "views": 1157841
+      "timestamp": "2026-12-27T22:17:43.897Z",
+      "fetchedAt": "2026-12-27T22:17:43.898Z",
+      "views": 1293275
     },
     {
       "platform": "Youtube",
@@ -188,47 +188,15 @@
       "title": "Malie Donn, Squash - 6ixmuss (Official Music Video)",
       "url": "https://www.youtube.com/watch?v=9ELW3-dMBUM",
       "metrics": {
-        "views": 1143152,
-        "likes": 46669,
-        "comments": 2400
+        "views": 1280563,
+        "likes": 49408,
+        "comments": 2502
       },
       "category": "10",
       "regionCode": "US",
-      "timestamp": "2026-12-27T13:19:29.727Z",
-      "fetchedAt": "2026-12-27T13:19:29.727Z",
-      "views": 1143152
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "mpY1sozoM7c",
-      "title": "Cosculluela - Santa Cos 2026",
-      "url": "https://www.youtube.com/watch?v=mpY1sozoM7c",
-      "metrics": {
-        "views": 1000520,
-        "likes": 55953,
-        "comments": 5421
-      },
-      "category": "10",
-      "regionCode": "US",
-      "timestamp": "2026-12-27T13:19:29.727Z",
-      "fetchedAt": "2026-12-27T13:19:29.727Z",
-      "views": 1000520
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "CNSiuTnb0Aw",
-      "title": "TV Royale | EVO Sparky, HERO Zappies, NEW Game Mode & MORE...?!",
-      "url": "https://www.youtube.com/watch?v=CNSiuTnb0Aw",
-      "metrics": {
-        "views": 974482,
-        "likes": 26156,
-        "comments": 1559
-      },
-      "category": "20",
-      "regionCode": "US",
-      "timestamp": "2026-12-27T13:19:29.727Z",
-      "fetchedAt": "2026-12-27T13:19:29.727Z",
-      "views": 974482
+      "timestamp": "2026-12-27T22:17:43.897Z",
+      "fetchedAt": "2026-12-27T22:17:43.898Z",
+      "views": 1280563
     },
     {
       "platform": "Youtube",
@@ -236,95 +204,47 @@
       "title": "This Pokemon Tournament Forces You To Use ONE Type",
       "url": "https://www.youtube.com/watch?v=DeR53ltwhnk",
       "metrics": {
-        "views": 941514,
-        "likes": 22497,
-        "comments": 1201
+        "views": 1225316,
+        "likes": 26245,
+        "comments": 1351
       },
       "category": "20",
       "regionCode": "US",
-      "timestamp": "2026-12-27T13:19:29.727Z",
-      "fetchedAt": "2026-12-27T13:19:29.727Z",
-      "views": 941514
+      "timestamp": "2026-12-27T22:17:43.897Z",
+      "fetchedAt": "2026-12-27T22:17:43.898Z",
+      "views": 1225316
     },
     {
       "platform": "Youtube",
-      "topicId": "IheUzodzG3w",
-      "title": "Ken Carson - deaf note (ft. Playboi Carti) [Official Video]",
-      "url": "https://www.youtube.com/watch?v=IheUzodzG3w",
+      "topicId": "uSMa6fEdwfE",
+      "title": "JOY TO THE WORLD (Isaac Watts) Female Cover Classic Country Cha-Cha Dance | AWINmusic",
+      "url": "https://www.youtube.com/watch?v=uSMa6fEdwfE",
       "metrics": {
-        "views": 931707,
-        "likes": 51335,
-        "comments": 2734
+        "views": 1169409,
+        "likes": 2337,
+        "comments": 58
+      },
+      "category": "22",
+      "regionCode": "US",
+      "timestamp": "2026-12-27T22:17:43.897Z",
+      "fetchedAt": "2026-12-27T22:17:43.898Z",
+      "views": 1169409
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "mpY1sozoM7c",
+      "title": "Cosculluela - Santa Cos 2026",
+      "url": "https://www.youtube.com/watch?v=mpY1sozoM7c",
+      "metrics": {
+        "views": 1120455,
+        "likes": 59499,
+        "comments": 5661
       },
       "category": "10",
       "regionCode": "US",
-      "timestamp": "2026-12-27T13:19:29.727Z",
-      "fetchedAt": "2026-12-27T13:19:29.727Z",
-      "views": 931707
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "TuiFBA4w9W8",
-      "title": "HE ATE THEM CHAPTER 4.. (FANMADE)",
-      "url": "https://www.youtube.com/watch?v=TuiFBA4w9W8",
-      "metrics": {
-        "views": 812116,
-        "likes": 8945,
-        "comments": 2212
-      },
-      "category": "20",
-      "regionCode": "US",
-      "timestamp": "2026-12-27T13:19:29.727Z",
-      "fetchedAt": "2026-12-27T13:19:29.727Z",
-      "views": 812116
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "hszft1Y5atQ",
-      "title": "Meek Mill - AK47 (Official Video)",
-      "url": "https://www.youtube.com/watch?v=hszft1Y5atQ",
-      "metrics": {
-        "views": 796807,
-        "likes": 33824,
-        "comments": 4297
-      },
-      "category": "10",
-      "regionCode": "US",
-      "timestamp": "2026-12-27T13:19:29.727Z",
-      "fetchedAt": "2026-12-27T13:19:29.727Z",
-      "views": 796807
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "lZ21SCcUy_k",
-      "title": "SATURDAY STREAM",
-      "url": "https://www.youtube.com/watch?v=lZ21SCcUy_k",
-      "metrics": {
-        "views": 745706,
-        "likes": 6091,
-        "comments": 95
-      },
-      "category": "24",
-      "regionCode": "US",
-      "timestamp": "2026-12-27T13:19:29.727Z",
-      "fetchedAt": "2026-12-27T13:19:29.727Z",
-      "views": 745706
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "n9pLvDKo62g",
-      "title": "Polo G - Back In Chicago (Official Video)",
-      "url": "https://www.youtube.com/watch?v=n9pLvDKo62g",
-      "metrics": {
-        "views": 743307,
-        "likes": 33563,
-        "comments": 1887
-      },
-      "category": "10",
-      "regionCode": "US",
-      "timestamp": "2026-12-27T13:19:29.727Z",
-      "fetchedAt": "2026-12-27T13:19:29.727Z",
-      "views": 743307
+      "timestamp": "2026-12-27T22:17:43.897Z",
+      "fetchedAt": "2026-12-27T22:17:43.898Z",
+      "views": 1120455
     },
     {
       "platform": "Youtube",
@@ -332,111 +252,63 @@
       "title": "ROBLOX HE ATE THEM CHAPTER 3..",
       "url": "https://www.youtube.com/watch?v=frVbQXmDiOQ",
       "metrics": {
-        "views": 743227,
-        "likes": 10028,
-        "comments": 1926
+        "views": 1094258,
+        "likes": 13644,
+        "comments": 2399
       },
       "category": "20",
       "regionCode": "US",
-      "timestamp": "2026-12-27T13:19:29.727Z",
-      "fetchedAt": "2026-12-27T13:19:29.727Z",
-      "views": 743227
+      "timestamp": "2026-12-27T22:17:43.897Z",
+      "fetchedAt": "2026-12-27T22:17:43.898Z",
+      "views": 1094258
     },
     {
       "platform": "Youtube",
-      "topicId": "Z1jtavBTw7U",
-      "title": "Sean Rii - Meme Tonight (Official Music Video)",
-      "url": "https://www.youtube.com/watch?v=Z1jtavBTw7U",
+      "topicId": "IheUzodzG3w",
+      "title": "Ken Carson - deaf note (ft. Playboi Carti) [Official Video]",
+      "url": "https://www.youtube.com/watch?v=IheUzodzG3w",
       "metrics": {
-        "views": 664301,
-        "likes": 9001,
-        "comments": 307
+        "views": 1090284,
+        "likes": 53588,
+        "comments": 2783
       },
       "category": "10",
       "regionCode": "US",
-      "timestamp": "2026-12-27T13:19:29.727Z",
-      "fetchedAt": "2026-12-27T13:19:29.727Z",
-      "views": 664301
+      "timestamp": "2026-12-27T22:17:43.897Z",
+      "fetchedAt": "2026-12-27T22:17:43.898Z",
+      "views": 1090284
     },
     {
       "platform": "Youtube",
-      "topicId": "NEKqK3rkTqQ",
-      "title": "ONE NINJA Trapped On A GIRLS ONLY Island!",
-      "url": "https://www.youtube.com/watch?v=NEKqK3rkTqQ",
+      "topicId": "CNSiuTnb0Aw",
+      "title": "TV Royale | EVO Sparky, HERO Zappies, NEW Game Mode & MORE...?!",
+      "url": "https://www.youtube.com/watch?v=CNSiuTnb0Aw",
       "metrics": {
-        "views": 624406,
-        "likes": 4214,
-        "comments": 713
-      },
-      "category": "24",
-      "regionCode": "US",
-      "timestamp": "2026-12-27T13:19:29.727Z",
-      "fetchedAt": "2026-12-27T13:19:29.727Z",
-      "views": 624406
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "LrVT58jjeKo",
-      "title": "Christmas Again…",
-      "url": "https://www.youtube.com/watch?v=LrVT58jjeKo",
-      "metrics": {
-        "views": 613563,
-        "likes": 12301,
-        "comments": 876
+        "views": 1026888,
+        "likes": 26811,
+        "comments": 1587
       },
       "category": "20",
       "regionCode": "US",
-      "timestamp": "2026-12-27T13:19:29.727Z",
-      "fetchedAt": "2026-12-27T13:19:29.727Z",
-      "views": 613563
+      "timestamp": "2026-12-27T22:17:43.897Z",
+      "fetchedAt": "2026-12-27T22:17:43.898Z",
+      "views": 1026888
     },
     {
       "platform": "Youtube",
-      "topicId": "3Z2501J8lYY",
-      "title": "AVENGERS SECRET WARS TEASER 2027 Every New Confirmed Character!",
-      "url": "https://www.youtube.com/watch?v=3Z2501J8lYY",
+      "topicId": "TuiFBA4w9W8",
+      "title": "HE ATE THEM CHAPTER 4.. (FANMADE)",
+      "url": "https://www.youtube.com/watch?v=TuiFBA4w9W8",
       "metrics": {
-        "views": 589603,
-        "likes": 6025,
-        "comments": 1259
-      },
-      "category": "24",
-      "regionCode": "US",
-      "timestamp": "2026-12-27T13:19:29.727Z",
-      "fetchedAt": "2026-12-27T13:19:29.727Z",
-      "views": 589603
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "GMsqt81-RYY",
-      "title": "ROBLOX THE HOB CHAPTER 2...",
-      "url": "https://www.youtube.com/watch?v=GMsqt81-RYY",
-      "metrics": {
-        "views": 527239,
-        "likes": 6081,
-        "comments": 1083
+        "views": 996652,
+        "likes": 10501,
+        "comments": 2676
       },
       "category": "20",
       "regionCode": "US",
-      "timestamp": "2026-12-27T13:19:29.727Z",
-      "fetchedAt": "2026-12-27T13:19:29.727Z",
-      "views": 527239
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "G_PPnEWeSMY",
-      "title": "1-year-old baby JOINS \"Carol of the Bells\" | Street Performance - Karolina Protsenko",
-      "url": "https://www.youtube.com/watch?v=G_PPnEWeSMY",
-      "metrics": {
-        "views": 524130,
-        "likes": 3099,
-        "comments": 276
-      },
-      "category": "10",
-      "regionCode": "US",
-      "timestamp": "2026-12-27T13:19:29.727Z",
-      "fetchedAt": "2026-12-27T13:19:29.727Z",
-      "views": 524130
+      "timestamp": "2026-12-27T22:17:43.897Z",
+      "fetchedAt": "2026-12-27T22:17:43.898Z",
+      "views": 996652
     },
     {
       "platform": "Youtube",
@@ -444,95 +316,127 @@
       "title": "I SAW THE DISGUISE COME OFF..",
       "url": "https://www.youtube.com/watch?v=EUE54H9wSuA",
       "metrics": {
-        "views": 514628,
-        "likes": 17538,
-        "comments": 442
+        "views": 918523,
+        "likes": 29808,
+        "comments": 691
       },
       "category": "20",
       "regionCode": "US",
-      "timestamp": "2026-12-27T13:19:29.727Z",
-      "fetchedAt": "2026-12-27T13:19:29.727Z",
-      "views": 514628
+      "timestamp": "2026-12-27T22:17:43.897Z",
+      "fetchedAt": "2026-12-27T22:17:43.898Z",
+      "views": 918523
     },
     {
       "platform": "Youtube",
-      "topicId": "qqHiI_UJsII",
-      "title": "Pretending to be a Fake Hacker, then HACKING MY FRIENDS...",
-      "url": "https://www.youtube.com/watch?v=qqHiI_UJsII",
+      "topicId": "3Z2501J8lYY",
+      "title": "AVENGERS SECRET WARS TEASER 2027 Every New Confirmed Character!",
+      "url": "https://www.youtube.com/watch?v=3Z2501J8lYY",
       "metrics": {
-        "views": 472369,
-        "likes": 5685,
-        "comments": 534
+        "views": 874540,
+        "likes": 8062,
+        "comments": 1586
       },
-      "category": "20",
+      "category": "24",
       "regionCode": "US",
-      "timestamp": "2026-12-27T13:19:29.727Z",
-      "fetchedAt": "2026-12-27T13:19:29.727Z",
-      "views": 472369
+      "timestamp": "2026-12-27T22:17:43.897Z",
+      "fetchedAt": "2026-12-27T22:17:43.898Z",
+      "views": 874540
     },
     {
       "platform": "Youtube",
-      "topicId": "gPwAB7WvjaY",
-      "title": "they remember you…",
-      "url": "https://www.youtube.com/watch?v=gPwAB7WvjaY",
+      "topicId": "hszft1Y5atQ",
+      "title": "Meek Mill - AK47 (Official Video)",
+      "url": "https://www.youtube.com/watch?v=hszft1Y5atQ",
       "metrics": {
-        "views": 454515,
-        "likes": 4733,
-        "comments": 535
+        "views": 872578,
+        "likes": 36083,
+        "comments": 4547
       },
-      "category": "20",
+      "category": "10",
       "regionCode": "US",
-      "timestamp": "2026-12-27T13:19:29.727Z",
-      "fetchedAt": "2026-12-27T13:19:29.727Z",
-      "views": 454515
+      "timestamp": "2026-12-27T22:17:43.897Z",
+      "fetchedAt": "2026-12-27T22:17:43.898Z",
+      "views": 872578
     },
     {
       "platform": "Youtube",
-      "topicId": "hfADvpJeGmQ",
-      "title": "Escape from Tarkov - UNTAR Control Trailer",
-      "url": "https://www.youtube.com/watch?v=hfADvpJeGmQ",
+      "topicId": "n9pLvDKo62g",
+      "title": "Polo G - Back In Chicago (Official Video)",
+      "url": "https://www.youtube.com/watch?v=n9pLvDKo62g",
       "metrics": {
-        "views": 419480,
-        "likes": 11038,
-        "comments": 531
+        "views": 856036,
+        "likes": 37227,
+        "comments": 2022
       },
-      "category": "20",
+      "category": "10",
       "regionCode": "US",
-      "timestamp": "2026-12-27T13:19:29.727Z",
-      "fetchedAt": "2026-12-27T13:19:29.727Z",
-      "views": 419480
+      "timestamp": "2026-12-27T22:17:43.897Z",
+      "fetchedAt": "2026-12-27T22:17:43.898Z",
+      "views": 856036
     },
     {
       "platform": "Youtube",
-      "topicId": "gyx56EBuBP8",
-      "title": "The Most Disturbed Family Horror Imaginable [Family Manners]",
-      "url": "https://www.youtube.com/watch?v=gyx56EBuBP8",
+      "topicId": "LrVT58jjeKo",
+      "title": "Christmas Again…",
+      "url": "https://www.youtube.com/watch?v=LrVT58jjeKo",
       "metrics": {
-        "views": 367122,
-        "likes": 7472,
-        "comments": 463
+        "views": 812838,
+        "likes": 15765,
+        "comments": 1051
       },
       "category": "20",
       "regionCode": "US",
-      "timestamp": "2026-12-27T13:19:29.727Z",
-      "fetchedAt": "2026-12-27T13:19:29.727Z",
-      "views": 367122
+      "timestamp": "2026-12-27T22:17:43.897Z",
+      "fetchedAt": "2026-12-27T22:17:43.898Z",
+      "views": 812838
     },
     {
       "platform": "Youtube",
-      "topicId": "RsZgGQAaDtE",
-      "title": "How Stompn Went From Nobody To Pro League Legend *JYNXZI REACTS*",
-      "url": "https://www.youtube.com/watch?v=RsZgGQAaDtE",
+      "topicId": "p5VDPmNDJmw",
+      "title": "ARIA VEGA, Beéle - COMPA COLETO (con_el_cole)",
+      "url": "https://www.youtube.com/watch?v=p5VDPmNDJmw",
       "metrics": {
-        "views": 355654,
-        "likes": 4477,
-        "comments": 208
+        "views": 734602,
+        "likes": 14393,
+        "comments": 346
       },
-      "category": "20",
+      "category": "10",
       "regionCode": "US",
-      "timestamp": "2026-12-27T13:19:29.727Z",
-      "fetchedAt": "2026-12-27T13:19:29.727Z",
-      "views": 355654
+      "timestamp": "2026-12-27T22:17:43.897Z",
+      "fetchedAt": "2026-12-27T22:17:43.898Z",
+      "views": 734602
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "Z1jtavBTw7U",
+      "title": "Sean Rii - Meme Tonight (Official Music Video)",
+      "url": "https://www.youtube.com/watch?v=Z1jtavBTw7U",
+      "metrics": {
+        "views": 670728,
+        "likes": 9038,
+        "comments": 308
+      },
+      "category": "10",
+      "regionCode": "US",
+      "timestamp": "2026-12-27T22:17:43.897Z",
+      "fetchedAt": "2026-12-27T22:17:43.898Z",
+      "views": 670728
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "BACYGuQjvNQ",
+      "title": "ILLIT (아일릿) '체포하겠어 (You’re Under Arrest)' | PRESS START♥︎ ENCORE in JAPAN",
+      "url": "https://www.youtube.com/watch?v=BACYGuQjvNQ",
+      "metrics": {
+        "views": 651212,
+        "likes": 38086,
+        "comments": 1998
+      },
+      "category": "10",
+      "regionCode": "US",
+      "timestamp": "2026-12-27T22:17:43.897Z",
+      "fetchedAt": "2026-12-27T22:17:43.898Z",
+      "views": 651212
     },
     {
       "platform": "Youtube",
@@ -540,63 +444,63 @@
       "title": "I 400%'d Cult Of The Lamb. It was BRUTAL.",
       "url": "https://www.youtube.com/watch?v=57MUKsfUIPE",
       "metrics": {
-        "views": 353908,
-        "likes": 10945,
-        "comments": 1276
+        "views": 488425,
+        "likes": 13346,
+        "comments": 1502
       },
       "category": "20",
       "regionCode": "US",
-      "timestamp": "2026-12-27T13:19:29.727Z",
-      "fetchedAt": "2026-12-27T13:19:29.727Z",
-      "views": 353908
+      "timestamp": "2026-12-27T22:17:43.897Z",
+      "fetchedAt": "2026-12-27T22:17:43.898Z",
+      "views": 488425
     },
     {
       "platform": "Youtube",
-      "topicId": "9lLDC--LPT0",
-      "title": "DELTARUNE – Chapter 7 Trailer – Nintendo Switch 2",
-      "url": "https://www.youtube.com/watch?v=9lLDC--LPT0",
+      "topicId": "yrFqwmob69A",
+      "title": "Commanding An Army Of Shapes [We March As One]",
+      "url": "https://www.youtube.com/watch?v=yrFqwmob69A",
       "metrics": {
-        "views": 346591,
-        "likes": 7972,
-        "comments": 497
+        "views": 465758,
+        "likes": 8902,
+        "comments": 536
       },
       "category": "20",
       "regionCode": "US",
-      "timestamp": "2026-12-27T13:19:29.727Z",
-      "fetchedAt": "2026-12-27T13:19:29.727Z",
-      "views": 346591
+      "timestamp": "2026-12-27T22:17:43.897Z",
+      "fetchedAt": "2026-12-27T22:17:43.898Z",
+      "views": 465758
     },
     {
       "platform": "Youtube",
-      "topicId": "9zBtKbbUeuU",
-      "title": "Che - MILLION DOLLAR MANSION",
-      "url": "https://www.youtube.com/watch?v=9zBtKbbUeuU",
+      "topicId": "RsZgGQAaDtE",
+      "title": "How Stompn Went From Nobody To Pro League Legend *JYNXZI REACTS*",
+      "url": "https://www.youtube.com/watch?v=RsZgGQAaDtE",
       "metrics": {
-        "views": 339746,
-        "likes": 31535,
-        "comments": 1832
+        "views": 444886,
+        "likes": 5539,
+        "comments": 268
       },
-      "category": "22",
+      "category": "20",
       "regionCode": "US",
-      "timestamp": "2026-12-27T13:19:29.727Z",
-      "fetchedAt": "2026-12-27T13:19:29.727Z",
-      "views": 339746
+      "timestamp": "2026-12-27T22:17:43.897Z",
+      "fetchedAt": "2026-12-27T22:17:43.898Z",
+      "views": 444886
     },
     {
       "platform": "Youtube",
-      "topicId": "6tNOmtd6e0M",
-      "title": "Gundam RG XARX-ZERO - Official Characters and Mobile Suits Trailer (2027)",
-      "url": "https://www.youtube.com/watch?v=6tNOmtd6e0M",
+      "topicId": "cRotPwoh-FA",
+      "title": "Fullness of Joy (Psalm 16) | Peaceful Christian Worship for Rest & Refuge",
+      "url": "https://www.youtube.com/watch?v=cRotPwoh-FA",
       "metrics": {
-        "views": 339315,
-        "likes": 3613,
-        "comments": 221
+        "views": 404609,
+        "likes": 958,
+        "comments": 79
       },
-      "category": "24",
+      "category": "10",
       "regionCode": "US",
-      "timestamp": "2026-12-27T13:19:29.727Z",
-      "fetchedAt": "2026-12-27T13:19:29.727Z",
-      "views": 339315
+      "timestamp": "2026-12-27T22:17:43.897Z",
+      "fetchedAt": "2026-12-27T22:17:43.898Z",
+      "views": 404609
     },
     {
       "platform": "Youtube",
@@ -604,31 +508,15 @@
       "title": "Doja Cat - slide (Audio)",
       "url": "https://www.youtube.com/watch?v=2P2cHPDBF-A",
       "metrics": {
-        "views": 297226,
-        "likes": 14509,
-        "comments": 968
+        "views": 375787,
+        "likes": 17003,
+        "comments": 1067
       },
       "category": "10",
       "regionCode": "US",
-      "timestamp": "2026-12-27T13:19:29.727Z",
-      "fetchedAt": "2026-12-27T13:19:29.727Z",
-      "views": 297226
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "v2avfoHJaJ4",
-      "title": "Old Soul and Danni - Southern Soul Christmas (Live) Feat. Ma'Dear [Official Music Video]",
-      "url": "https://www.youtube.com/watch?v=v2avfoHJaJ4",
-      "metrics": {
-        "views": 272142,
-        "likes": 2553,
-        "comments": 19
-      },
-      "category": "10",
-      "regionCode": "US",
-      "timestamp": "2026-12-27T13:19:29.727Z",
-      "fetchedAt": "2026-12-27T13:19:29.727Z",
-      "views": 272142
+      "timestamp": "2026-12-27T22:17:43.897Z",
+      "fetchedAt": "2026-12-27T22:17:43.898Z",
+      "views": 375787
     },
     {
       "platform": "Youtube",
@@ -636,47 +524,95 @@
       "title": "SIETE",
       "url": "https://www.youtube.com/watch?v=e1Ff01yHHYE",
       "metrics": {
-        "views": 249857,
-        "likes": 1838,
+        "views": 355508,
+        "likes": 2781,
         "comments": 0
       },
       "category": "10",
       "regionCode": "US",
-      "timestamp": "2026-12-27T13:19:29.727Z",
-      "fetchedAt": "2026-12-27T13:19:29.727Z",
-      "views": 249857
+      "timestamp": "2026-12-27T22:17:43.897Z",
+      "fetchedAt": "2026-12-27T22:17:43.898Z",
+      "views": 355508
     },
     {
       "platform": "Youtube",
-      "topicId": "bGoTQ0HSUjs",
-      "title": "Hurricane Wisdom - NIL (Official Music Video)",
-      "url": "https://www.youtube.com/watch?v=bGoTQ0HSUjs",
+      "topicId": "Y5T_Wz-M8rA",
+      "title": "1 Second = PRIME RISES in Minecraft...",
+      "url": "https://www.youtube.com/watch?v=Y5T_Wz-M8rA",
       "metrics": {
-        "views": 189223,
-        "likes": 7560,
-        "comments": 282
+        "views": 312727,
+        "likes": 4078,
+        "comments": 538
       },
-      "category": "10",
+      "category": "20",
       "regionCode": "US",
-      "timestamp": "2026-12-27T13:19:29.727Z",
-      "fetchedAt": "2026-12-27T13:19:29.727Z",
-      "views": 189223
+      "timestamp": "2026-12-27T22:17:43.897Z",
+      "fetchedAt": "2026-12-27T22:17:43.898Z",
+      "views": 312727
     },
     {
       "platform": "Youtube",
-      "topicId": "XLWhaWoKtUg",
-      "title": "Voy a pintar un corazón",
-      "url": "https://www.youtube.com/watch?v=XLWhaWoKtUg",
+      "topicId": "CbZrEj6D_ik",
+      "title": "We Opened a Grocery Store in GTA 5...",
+      "url": "https://www.youtube.com/watch?v=CbZrEj6D_ik",
       "metrics": {
-        "views": 187375,
-        "likes": 1160,
-        "comments": 3
+        "views": 304949,
+        "likes": 4046,
+        "comments": 705
       },
-      "category": "10",
+      "category": "20",
       "regionCode": "US",
-      "timestamp": "2026-12-27T13:19:29.727Z",
-      "fetchedAt": "2026-12-27T13:19:29.727Z",
-      "views": 187375
+      "timestamp": "2026-12-27T22:17:43.897Z",
+      "fetchedAt": "2026-12-27T22:17:43.898Z",
+      "views": 304949
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "jbpzoSuzC48",
+      "title": "I Left The Techy Crew…",
+      "url": "https://www.youtube.com/watch?v=jbpzoSuzC48",
+      "metrics": {
+        "views": 304179,
+        "likes": 8293,
+        "comments": 2295
+      },
+      "category": "20",
+      "regionCode": "US",
+      "timestamp": "2026-12-27T22:17:43.897Z",
+      "fetchedAt": "2026-12-27T22:17:43.898Z",
+      "views": 304179
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "3e09XmYDLdw",
+      "title": "BLOODBATH vs Most Secure Minecraft House!",
+      "url": "https://www.youtube.com/watch?v=3e09XmYDLdw",
+      "metrics": {
+        "views": 280284,
+        "likes": 2699,
+        "comments": 661
+      },
+      "category": "24",
+      "regionCode": "US",
+      "timestamp": "2026-12-27T22:17:43.897Z",
+      "fetchedAt": "2026-12-27T22:17:43.898Z",
+      "views": 280284
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "MJlAkXFydnU",
+      "title": "𝗡𝗼 𝗠𝗲 𝗔𝗯𝗿𝗮𝗰𝗲𝗻 𝗲𝗹 𝟯𝟭 💔 | 𝗙𝗿𝗲𝗰𝘂𝗲𝗻𝗰𝗶𝗮 𝗱𝗲 𝗙𝗲 𝟳𝟳𝟳 (𝗩𝗶𝗱𝗲𝗼 𝗢𝗳𝗶𝗰𝗶𝗮𝗹) | 𝗖𝗼𝗿𝗿𝗶𝗱𝗼 𝗧𝘂𝗺𝗯𝗮𝗱𝗼 𝗖𝗿𝗶𝘀𝘁𝗶𝗮𝗻𝗼",
+      "url": "https://www.youtube.com/watch?v=MJlAkXFydnU",
+      "metrics": {
+        "views": 266257,
+        "likes": 4528,
+        "comments": 27
+      },
+      "category": "22",
+      "regionCode": "US",
+      "timestamp": "2026-12-27T22:17:43.897Z",
+      "fetchedAt": "2026-12-27T22:17:43.898Z",
+      "views": 266257
     },
     {
       "platform": "Youtube",
@@ -684,63 +620,63 @@
       "title": "CaseOh's VHS Store Added A New Area!",
       "url": "https://www.youtube.com/watch?v=KPWrBEdk5f0",
       "metrics": {
-        "views": 184791,
-        "likes": 3744,
-        "comments": 238
+        "views": 255409,
+        "likes": 4984,
+        "comments": 273
       },
       "category": "20",
       "regionCode": "US",
-      "timestamp": "2026-12-27T13:19:29.727Z",
-      "fetchedAt": "2026-12-27T13:19:29.727Z",
-      "views": 184791
+      "timestamp": "2026-12-27T22:17:43.897Z",
+      "fetchedAt": "2026-12-27T22:17:43.898Z",
+      "views": 255409
     },
     {
       "platform": "Youtube",
-      "topicId": "HVtXELUO3Bg",
-      "title": "Vicente Fernández - Por Tu Maldito Amor (Letra/Lyrics)",
-      "url": "https://www.youtube.com/watch?v=HVtXELUO3Bg",
+      "topicId": "bGoTQ0HSUjs",
+      "title": "Hurricane Wisdom - NIL (Official Music Video)",
+      "url": "https://www.youtube.com/watch?v=bGoTQ0HSUjs",
       "metrics": {
-        "views": 92129,
-        "likes": 447,
-        "comments": 4
+        "views": 221722,
+        "likes": 8387,
+        "comments": 305
       },
       "category": "10",
       "regionCode": "US",
-      "timestamp": "2026-12-27T13:19:29.727Z",
-      "fetchedAt": "2026-12-27T13:19:29.727Z",
-      "views": 92129
+      "timestamp": "2026-12-27T22:17:43.897Z",
+      "fetchedAt": "2026-12-27T22:17:43.898Z",
+      "views": 221722
     },
     {
       "platform": "Youtube",
-      "topicId": "gfKfbhT-3Xg",
-      "title": "Liku Piku",
-      "url": "https://www.youtube.com/watch?v=gfKfbhT-3Xg",
+      "topicId": "cRAmYEjiYyo",
+      "title": "Your whole feed is finally together in one movie! 👀🐦 Angry Birds Movie 3 is NOW PLAYING in cinemas!🍿",
+      "url": "https://www.youtube.com/watch?v=cRAmYEjiYyo",
       "metrics": {
-        "views": 54425,
-        "likes": 1486,
-        "comments": 0
+        "views": 184572,
+        "likes": 1276,
+        "comments": 71
       },
-      "category": "10",
+      "category": "20",
       "regionCode": "US",
-      "timestamp": "2026-12-27T13:19:29.727Z",
-      "fetchedAt": "2026-12-27T13:19:29.727Z",
-      "views": 54425
+      "timestamp": "2026-12-27T22:17:43.897Z",
+      "fetchedAt": "2026-12-27T22:17:43.898Z",
+      "views": 184572
     },
     {
       "platform": "Youtube",
-      "topicId": "PSlOswn-Owk",
-      "title": "Love & Hate",
-      "url": "https://www.youtube.com/watch?v=PSlOswn-Owk",
+      "topicId": "fLUiupQBcio",
+      "title": "IN THIS WORLD PEOPLE LIVE ON LEVEL ISLANDS",
+      "url": "https://www.youtube.com/watch?v=fLUiupQBcio",
       "metrics": {
-        "views": 50719,
-        "likes": 1040,
-        "comments": 25
+        "views": 129045,
+        "likes": 1021,
+        "comments": 95
       },
-      "category": "10",
+      "category": "20",
       "regionCode": "US",
-      "timestamp": "2026-12-27T13:19:29.727Z",
-      "fetchedAt": "2026-12-27T13:19:29.727Z",
-      "views": 50719
+      "timestamp": "2026-12-27T22:17:43.897Z",
+      "fetchedAt": "2026-12-27T22:17:43.898Z",
+      "views": 129045
     },
     {
       "platform": "Youtube",
@@ -748,15 +684,63 @@
       "title": "did you miss me (her)",
       "url": "https://www.youtube.com/watch?v=OYtW6tLNqCE",
       "metrics": {
-        "views": 45764,
-        "likes": 1295,
+        "views": 61836,
+        "likes": 1691,
         "comments": 0
       },
       "category": "10",
       "regionCode": "US",
-      "timestamp": "2026-12-27T13:19:29.727Z",
-      "fetchedAt": "2026-12-27T13:19:29.727Z",
-      "views": 45764
+      "timestamp": "2026-12-27T22:17:43.897Z",
+      "fetchedAt": "2026-12-27T22:17:43.898Z",
+      "views": 61836
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "gfKfbhT-3Xg",
+      "title": "Liku Piku",
+      "url": "https://www.youtube.com/watch?v=gfKfbhT-3Xg",
+      "metrics": {
+        "views": 55327,
+        "likes": 1499,
+        "comments": 0
+      },
+      "category": "10",
+      "regionCode": "US",
+      "timestamp": "2026-12-27T22:17:43.897Z",
+      "fetchedAt": "2026-12-27T22:17:43.898Z",
+      "views": 55327
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "PSlOswn-Owk",
+      "title": "Love & Hate",
+      "url": "https://www.youtube.com/watch?v=PSlOswn-Owk",
+      "metrics": {
+        "views": 51164,
+        "likes": 1048,
+        "comments": 25
+      },
+      "category": "10",
+      "regionCode": "US",
+      "timestamp": "2026-12-27T22:17:43.897Z",
+      "fetchedAt": "2026-12-27T22:17:43.898Z",
+      "views": 51164
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "PxyCAEjVaz4",
+      "title": "BabyChiefDoIt - Ghetto Love Story (Official Music Video)",
+      "url": "https://www.youtube.com/watch?v=PxyCAEjVaz4",
+      "metrics": {
+        "views": 38045,
+        "likes": 3193,
+        "comments": 331
+      },
+      "category": "10",
+      "regionCode": "US",
+      "timestamp": "2026-12-27T22:17:43.897Z",
+      "fetchedAt": "2026-12-27T22:17:43.898Z",
+      "views": 38045
     },
     {
       "platform": "Youtube",
@@ -764,21 +748,37 @@
       "title": "Shenseea - Garden (SHLD Remix)",
       "url": "https://www.youtube.com/watch?v=Gx8QPd_aA4s",
       "metrics": {
-        "views": 33225,
-        "likes": 1135,
+        "views": 34155,
+        "likes": 1150,
         "comments": 42
       },
       "category": "10",
       "regionCode": "US",
-      "timestamp": "2026-12-27T13:19:29.727Z",
-      "fetchedAt": "2026-12-27T13:19:29.727Z",
-      "views": 33225
+      "timestamp": "2026-12-27T22:17:43.897Z",
+      "fetchedAt": "2026-12-27T22:17:43.898Z",
+      "views": 34155
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "VdW2jDbC9Qw",
+      "title": "Jarahn - Ankel Lo Vunamami (Audio) feat. TohNunu & Pitts Holeong",
+      "url": "https://www.youtube.com/watch?v=VdW2jDbC9Qw",
+      "metrics": {
+        "views": 13628,
+        "likes": 647,
+        "comments": 31
+      },
+      "category": "10",
+      "regionCode": "US",
+      "timestamp": "2026-12-27T22:17:43.897Z",
+      "fetchedAt": "2026-12-27T22:17:43.898Z",
+      "views": 13628
     }
   ],
   "meta": {
     "region": "US",
-    "generatedAt": "2026-12-27T13:19:30.635Z",
-    "fetchedAt": "2026-12-27T13:19:29.727Z",
+    "generatedAt": "2026-12-27T22:17:44.686Z",
+    "fetchedAt": "2026-12-27T22:17:43.898Z",
     "videoCount": 48,
     "cached": false,
     "source": "render-backend"
