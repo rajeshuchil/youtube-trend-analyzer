@@ -4,199 +4,23 @@
   "refreshed": true,
   "page": 1,
   "limit": 50,
-  "count": 50,
+  "count": 49,
   "data": [
-    {
-      "platform": "Youtube",
-      "topicId": "GYgYqnsIUnU",
-      "title": "Monster Title Glimpse - Salman Khan | Nayanthara | Vamshi Paidipally | Vishal Mishra | Dil Raju",
-      "url": "https://www.youtube.com/watch?v=GYgYqnsIUnU",
-      "metrics": {
-        "views": 32852711,
-        "likes": 317585,
-        "comments": 30869
-      },
-      "category": "24",
-      "regionCode": "FR",
-      "timestamp": "2026-12-29T07:09:56.628Z",
-      "fetchedAt": "2026-12-29T07:09:56.628Z",
-      "views": 32852711
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "BACYGuQjvNQ",
-      "title": "ILLIT (아일릿) '체포하겠어 (You’re Under Arrest)' | PRESS START♥︎ ENCORE in JAPAN",
-      "url": "https://www.youtube.com/watch?v=BACYGuQjvNQ",
-      "metrics": {
-        "views": 4147245,
-        "likes": 103315,
-        "comments": 3224
-      },
-      "category": "10",
-      "regionCode": "FR",
-      "timestamp": "2026-12-29T07:09:56.628Z",
-      "fetchedAt": "2026-12-29T07:09:56.628Z",
-      "views": 4147245
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "Kh4GX56cdrA",
-      "title": "Lagui x Freeze Corleone - MATCHA (Clip Officiel)",
-      "url": "https://www.youtube.com/watch?v=Kh4GX56cdrA",
-      "metrics": {
-        "views": 1721021,
-        "likes": 29905,
-        "comments": 1821
-      },
-      "category": "10",
-      "regionCode": "FR",
-      "timestamp": "2026-12-29T07:09:56.628Z",
-      "fetchedAt": "2026-12-29T07:09:56.628Z",
-      "views": 1721021
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "ApH9BhXaJrk",
-      "title": "Rema & Wizkid - Feel Alright",
-      "url": "https://www.youtube.com/watch?v=ApH9BhXaJrk",
-      "metrics": {
-        "views": 1600948,
-        "likes": 59069,
-        "comments": 2768
-      },
-      "category": "10",
-      "regionCode": "FR",
-      "timestamp": "2026-12-29T07:09:56.628Z",
-      "fetchedAt": "2026-12-29T07:09:56.628Z",
-      "views": 1600948
-    },
     {
       "platform": "Youtube",
       "topicId": "Aml5jwZ_Qpc",
       "title": "ZYARA – Shadow Love, Love, Love (Original Mix)",
       "url": "https://www.youtube.com/watch?v=Aml5jwZ_Qpc",
       "metrics": {
-        "views": 1103382,
-        "likes": 2438,
-        "comments": 61
+        "views": 1252939,
+        "likes": 2652,
+        "comments": 69
       },
       "category": "10",
       "regionCode": "FR",
-      "timestamp": "2026-12-29T07:09:56.628Z",
-      "fetchedAt": "2026-12-29T07:09:56.628Z",
-      "views": 1103382
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "NNYhxCPh6Ss",
-      "title": "JISOO - 2026 GAYO DAEJEON 30th Performance Rehearsal (CLICK + FLOWER + ADDICTED)",
-      "url": "https://www.youtube.com/watch?v=NNYhxCPh6Ss",
-      "metrics": {
-        "views": 995706,
-        "likes": 89103,
-        "comments": 5085
-      },
-      "category": "10",
-      "regionCode": "FR",
-      "timestamp": "2026-12-29T07:09:56.628Z",
-      "fetchedAt": "2026-12-29T07:09:56.628Z",
-      "views": 995706
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "wkGsFn6OOEk",
-      "title": "LA QA: Les testeurs du Jeu Vidéo",
-      "url": "https://www.youtube.com/watch?v=wkGsFn6OOEk",
-      "metrics": {
-        "views": 770144,
-        "likes": 14362,
-        "comments": 693
-      },
-      "category": "20",
-      "regionCode": "FR",
-      "timestamp": "2026-12-29T07:09:56.628Z",
-      "fetchedAt": "2026-12-29T07:09:56.628Z",
-      "views": 770144
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "l6VyFlRh13A",
-      "title": "Love Options",
-      "url": "https://www.youtube.com/watch?v=l6VyFlRh13A",
-      "metrics": {
-        "views": 749056,
-        "likes": 12025,
-        "comments": 79
-      },
-      "category": "10",
-      "regionCode": "FR",
-      "timestamp": "2026-12-29T07:09:56.628Z",
-      "fetchedAt": "2026-12-29T07:09:56.628Z",
-      "views": 749056
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "JJsOP22n1Sg",
-      "title": "Musique de Noël 2026 🎄 Les plus belles chansons de Noël en anglais | Cheminée 4K",
-      "url": "https://www.youtube.com/watch?v=JJsOP22n1Sg",
-      "metrics": {
-        "views": 695622,
-        "likes": 878,
-        "comments": 46
-      },
-      "category": "10",
-      "regionCode": "FR",
-      "timestamp": "2026-12-29T07:09:56.628Z",
-      "fetchedAt": "2026-12-29T07:09:56.628Z",
-      "views": 695622
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "ZcnzP7AUke4",
-      "title": "Kafka Character Demo - \"Spy the Spider\" | Zenless Zone Zero",
-      "url": "https://www.youtube.com/watch?v=ZcnzP7AUke4",
-      "metrics": {
-        "views": 652004,
-        "likes": 27646,
-        "comments": 774
-      },
-      "category": "20",
-      "regionCode": "FR",
-      "timestamp": "2026-12-29T07:09:56.628Z",
-      "fetchedAt": "2026-12-29T07:09:56.628Z",
-      "views": 652004
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "2k4hd0mWhlI",
-      "title": "LACRIM - JNG (CLIP OFFICIEL)",
-      "url": "https://www.youtube.com/watch?v=2k4hd0mWhlI",
-      "metrics": {
-        "views": 637230,
-        "likes": 15872,
-        "comments": 985
-      },
-      "category": "10",
-      "regionCode": "FR",
-      "timestamp": "2026-12-29T07:09:56.628Z",
-      "fetchedAt": "2026-12-29T07:09:56.628Z",
-      "views": 637230
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "6L3vwAO9qNo",
-      "title": "P!nk, Nate Ruess - Just Give Me a Reason (feat. Nate Ruess) (Lyric Video)",
-      "url": "https://www.youtube.com/watch?v=6L3vwAO9qNo",
-      "metrics": {
-        "views": 571712,
-        "likes": 1013,
-        "comments": 11
-      },
-      "category": "10",
-      "regionCode": "FR",
-      "timestamp": "2026-12-29T07:09:56.628Z",
-      "fetchedAt": "2026-12-29T07:09:56.628Z",
-      "views": 571712
+      "timestamp": "2026-12-29T19:59:25.527Z",
+      "fetchedAt": "2026-12-29T19:59:25.527Z",
+      "views": 1252939
     },
     {
       "platform": "Youtube",
@@ -204,127 +28,63 @@
       "title": "Bruno Mars - Just The Way You Are (Lyrics)",
       "url": "https://www.youtube.com/watch?v=xUszlZ4y-r0",
       "metrics": {
-        "views": 532829,
-        "likes": 761,
-        "comments": 9
+        "views": 832128,
+        "likes": 1048,
+        "comments": 10
       },
       "category": "10",
       "regionCode": "FR",
-      "timestamp": "2026-12-29T07:09:56.628Z",
-      "fetchedAt": "2026-12-29T07:09:56.628Z",
-      "views": 532829
+      "timestamp": "2026-12-29T19:59:25.527Z",
+      "fetchedAt": "2026-12-29T19:59:25.527Z",
+      "views": 832128
     },
     {
       "platform": "Youtube",
-      "topicId": "h5nTcJM5aYk",
-      "title": "Ils le croient FAIBLE, alors que c'est le PLUS PUISSANT du MONDE…",
-      "url": "https://www.youtube.com/watch?v=h5nTcJM5aYk",
+      "topicId": "GXfw7Eq25EU",
+      "title": "Get Ready for a Frosty January in Hay Day!",
+      "url": "https://www.youtube.com/watch?v=GXfw7Eq25EU",
       "metrics": {
-        "views": 469421,
-        "likes": 3406,
-        "comments": 113
+        "views": 796347,
+        "likes": 17812,
+        "comments": 817
       },
       "category": "20",
       "regionCode": "FR",
-      "timestamp": "2026-12-29T07:09:56.628Z",
-      "fetchedAt": "2026-12-29T07:09:56.628Z",
-      "views": 469421
+      "timestamp": "2026-12-29T19:59:25.527Z",
+      "fetchedAt": "2026-12-29T19:59:25.527Z",
+      "views": 796347
     },
     {
       "platform": "Youtube",
-      "topicId": "MXGuGVA_PcM",
-      "title": "ELLE S'EST GOURRÉ DANS MA COMMANDE L'IDIOTE !!! (Silver Palace)",
-      "url": "https://www.youtube.com/watch?v=MXGuGVA_PcM",
+      "topicId": "YagxtgrUlIo",
+      "title": "Testing SCARY Mario Myths You Should NEVER Try...",
+      "url": "https://www.youtube.com/watch?v=YagxtgrUlIo",
       "metrics": {
-        "views": 453746,
-        "likes": 14111,
-        "comments": 257
+        "views": 583737,
+        "likes": 9287,
+        "comments": 1132
       },
       "category": "20",
       "regionCode": "FR",
-      "timestamp": "2026-12-29T07:09:56.628Z",
-      "fetchedAt": "2026-12-29T07:09:56.628Z",
-      "views": 453746
+      "timestamp": "2026-12-29T19:59:25.527Z",
+      "fetchedAt": "2026-12-29T19:59:25.527Z",
+      "views": 583737
     },
     {
       "platform": "Youtube",
-      "topicId": "LW_UZ2oT1EM",
-      "title": "Victony - SLICK Afro Remix (with Rema)",
-      "url": "https://www.youtube.com/watch?v=LW_UZ2oT1EM",
+      "topicId": "_EzqFb5VopM",
+      "title": "LUNA - Prestige (Original Mix)",
+      "url": "https://www.youtube.com/watch?v=_EzqFb5VopM",
       "metrics": {
-        "views": 391114,
-        "likes": 9622,
-        "comments": 467
-      },
-      "category": "24",
-      "regionCode": "FR",
-      "timestamp": "2026-12-29T07:09:56.628Z",
-      "fetchedAt": "2026-12-29T07:09:56.628Z",
-      "views": 391114
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "498WI-5BbMY",
-      "title": "UN MASTERKILL DE NOËL À 26 000€ 🥵 (avec Inox, Michou et Doigby)",
-      "url": "https://www.youtube.com/watch?v=498WI-5BbMY",
-      "metrics": {
-        "views": 342057,
-        "likes": 6206,
-        "comments": 51
-      },
-      "category": "20",
-      "regionCode": "FR",
-      "timestamp": "2026-12-29T07:09:56.628Z",
-      "fetchedAt": "2026-12-29T07:09:56.628Z",
-      "views": 342057
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "bhqIdCxUgKU",
-      "title": "Junior Hassen - He is Back (Official Music Video)",
-      "url": "https://www.youtube.com/watch?v=bhqIdCxUgKU",
-      "metrics": {
-        "views": 307877,
-        "likes": 16235,
-        "comments": 925
+        "views": 508038,
+        "likes": 1436,
+        "comments": 28
       },
       "category": "10",
       "regionCode": "FR",
-      "timestamp": "2026-12-29T07:09:56.628Z",
-      "fetchedAt": "2026-12-29T07:09:56.628Z",
-      "views": 307877
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "SJ_yqXW1stY",
-      "title": "BIIG CYPHER FT MORAD - EVERYBODY (VIDEO OFICIAL)",
-      "url": "https://www.youtube.com/watch?v=SJ_yqXW1stY",
-      "metrics": {
-        "views": 298199,
-        "likes": 3597,
-        "comments": 60
-      },
-      "category": "10",
-      "regionCode": "FR",
-      "timestamp": "2026-12-29T07:09:56.628Z",
-      "fetchedAt": "2026-12-29T07:09:56.628Z",
-      "views": 298199
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "VJxzWjIsxug",
-      "title": "Alex Warren - Ordinary (Lyrics)",
-      "url": "https://www.youtube.com/watch?v=VJxzWjIsxug",
-      "metrics": {
-        "views": 282849,
-        "likes": 1162,
-        "comments": 22
-      },
-      "category": "22",
-      "regionCode": "FR",
-      "timestamp": "2026-12-29T07:09:56.628Z",
-      "fetchedAt": "2026-12-29T07:09:56.628Z",
-      "views": 282849
+      "timestamp": "2026-12-29T19:59:25.527Z",
+      "fetchedAt": "2026-12-29T19:59:25.527Z",
+      "views": 508038
     },
     {
       "platform": "Youtube",
@@ -332,63 +92,15 @@
       "title": "Un jeu Ultra Addictif où tu dois construire des Routes",
       "url": "https://www.youtube.com/watch?v=woMdao7HIdI",
       "metrics": {
-        "views": 254695,
-        "likes": 10721,
-        "comments": 249
+        "views": 418436,
+        "likes": 15211,
+        "comments": 342
       },
       "category": "20",
       "regionCode": "FR",
-      "timestamp": "2026-12-29T07:09:56.628Z",
-      "fetchedAt": "2026-12-29T07:09:56.628Z",
-      "views": 254695
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "NYNXP0QkAos",
-      "title": "Azaya. Feat Team Paiya - Mikhi Khamet Karma, Remix (Clip Officiel)",
-      "url": "https://www.youtube.com/watch?v=NYNXP0QkAos",
-      "metrics": {
-        "views": 224782,
-        "likes": 10668,
-        "comments": 1178
-      },
-      "category": "10",
-      "regionCode": "FR",
-      "timestamp": "2026-12-29T07:09:56.628Z",
-      "fetchedAt": "2026-12-29T07:09:56.628Z",
-      "views": 224782
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "1khPd3v7MxE",
-      "title": "On a FINI POKÉMON RO/SA en EGGLOCKE SOUL-LINK (et c'était FOU)",
-      "url": "https://www.youtube.com/watch?v=1khPd3v7MxE",
-      "metrics": {
-        "views": 212011,
-        "likes": 7075,
-        "comments": 186
-      },
-      "category": "20",
-      "regionCode": "FR",
-      "timestamp": "2026-12-29T07:09:56.628Z",
-      "fetchedAt": "2026-12-29T07:09:56.628Z",
-      "views": 212011
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "cLvpYGxbQjo",
-      "title": "VDA - C'EST TON KOI J'AI GATE",
-      "url": "https://www.youtube.com/watch?v=cLvpYGxbQjo",
-      "metrics": {
-        "views": 207432,
-        "likes": 5441,
-        "comments": 362
-      },
-      "category": "25",
-      "regionCode": "FR",
-      "timestamp": "2026-12-29T07:09:56.628Z",
-      "fetchedAt": "2026-12-29T07:09:56.628Z",
-      "views": 207432
+      "timestamp": "2026-12-29T19:59:25.527Z",
+      "fetchedAt": "2026-12-29T19:59:25.527Z",
+      "views": 418436
     },
     {
       "platform": "Youtube",
@@ -396,63 +108,31 @@
       "title": "Mc Artisan - Roses (Prod. By Llouis)",
       "url": "https://www.youtube.com/watch?v=xbSNSmnDFWc",
       "metrics": {
-        "views": 201651,
-        "likes": 11711,
-        "comments": 1020
+        "views": 303817,
+        "likes": 14362,
+        "comments": 1097
       },
       "category": "10",
       "regionCode": "FR",
-      "timestamp": "2026-12-29T07:09:56.628Z",
-      "fetchedAt": "2026-12-29T07:09:56.628Z",
-      "views": 201651
+      "timestamp": "2026-12-29T19:59:25.527Z",
+      "fetchedAt": "2026-12-29T19:59:25.527Z",
+      "views": 303817
     },
     {
       "platform": "Youtube",
-      "topicId": "3rtQrH4RKMw",
-      "title": "J’AI BRAQUÉ LA SECTE SECRÈTE DES MILLIARDAIRES DE GTA 6",
-      "url": "https://www.youtube.com/watch?v=3rtQrH4RKMw",
+      "topicId": "vqdbKiApc4s",
+      "title": "VYRMA – Þór Vaknar | Viking Music That Awakens Thor ⚡ (LIVE)",
+      "url": "https://www.youtube.com/watch?v=vqdbKiApc4s",
       "metrics": {
-        "views": 181930,
-        "likes": 3025,
-        "comments": 89
+        "views": 274882,
+        "likes": 5048,
+        "comments": 396
       },
-      "category": "20",
+      "category": "10",
       "regionCode": "FR",
-      "timestamp": "2026-12-29T07:09:56.628Z",
-      "fetchedAt": "2026-12-29T07:09:56.628Z",
-      "views": 181930
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "km2BWn_10NI",
-      "title": "J'ai survécu 100 Jours sur Better Minecraft, voici ce qu'il s'est passé...",
-      "url": "https://www.youtube.com/watch?v=km2BWn_10NI",
-      "metrics": {
-        "views": 173070,
-        "likes": 8142,
-        "comments": 164
-      },
-      "category": "20",
-      "regionCode": "FR",
-      "timestamp": "2026-12-29T07:09:56.628Z",
-      "fetchedAt": "2026-12-29T07:09:56.628Z",
-      "views": 173070
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "Fj6WJ3NIrjk",
-      "title": "MERCI",
-      "url": "https://www.youtube.com/watch?v=Fj6WJ3NIrjk",
-      "metrics": {
-        "views": 164914,
-        "likes": 9614,
-        "comments": 796
-      },
-      "category": "20",
-      "regionCode": "FR",
-      "timestamp": "2026-12-29T07:09:56.628Z",
-      "fetchedAt": "2026-12-29T07:09:56.628Z",
-      "views": 164914
+      "timestamp": "2026-12-29T19:59:25.527Z",
+      "fetchedAt": "2026-12-29T19:59:25.527Z",
+      "views": 274882
     },
     {
       "platform": "Youtube",
@@ -460,111 +140,31 @@
       "title": "Jamie Miller - Babydoll (Lyrics)",
       "url": "https://www.youtube.com/watch?v=1Zn-4LO6PwY",
       "metrics": {
-        "views": 162433,
-        "likes": 223,
+        "views": 238315,
+        "likes": 286,
         "comments": 13
       },
       "category": "10",
       "regionCode": "FR",
-      "timestamp": "2026-12-29T07:09:56.628Z",
-      "fetchedAt": "2026-12-29T07:09:56.628Z",
-      "views": 162433
+      "timestamp": "2026-12-29T19:59:25.527Z",
+      "fetchedAt": "2026-12-29T19:59:25.527Z",
+      "views": 238315
     },
     {
       "platform": "Youtube",
-      "topicId": "PFMiM_Fs_Ew",
-      "title": "Si tu fais du BRUIT, tu MEURS… (GOOF)",
-      "url": "https://www.youtube.com/watch?v=PFMiM_Fs_Ew",
+      "topicId": "km2BWn_10NI",
+      "title": "J'ai survécu 100 Jours sur Better Minecraft, voici ce qu'il s'est passé...",
+      "url": "https://www.youtube.com/watch?v=km2BWn_10NI",
       "metrics": {
-        "views": 152344,
-        "likes": 4953,
-        "comments": 329
+        "views": 230140,
+        "likes": 10278,
+        "comments": 191
       },
       "category": "20",
       "regionCode": "FR",
-      "timestamp": "2026-12-29T07:09:56.628Z",
-      "fetchedAt": "2026-12-29T07:09:56.628Z",
-      "views": 152344
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "BW-RwnkiM08",
-      "title": "Let Me Love You - Mario (Lyrics)",
-      "url": "https://www.youtube.com/watch?v=BW-RwnkiM08",
-      "metrics": {
-        "views": 141158,
-        "likes": 296,
-        "comments": 4
-      },
-      "category": "10",
-      "regionCode": "FR",
-      "timestamp": "2026-12-29T07:09:56.628Z",
-      "fetchedAt": "2026-12-29T07:09:56.628Z",
-      "views": 141158
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "3FV3tDJtHlY",
-      "title": "We're All In! - Rediffusion Squeezie du 23/12",
-      "url": "https://www.youtube.com/watch?v=3FV3tDJtHlY",
-      "metrics": {
-        "views": 124868,
-        "likes": 2115,
-        "comments": 74
-      },
-      "category": "20",
-      "regionCode": "FR",
-      "timestamp": "2026-12-29T07:09:56.628Z",
-      "fetchedAt": "2026-12-29T07:09:56.628Z",
-      "views": 124868
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "pWlntyhLfKs",
-      "title": "SAMBA PEUZZI - BAE YAW",
-      "url": "https://www.youtube.com/watch?v=pWlntyhLfKs",
-      "metrics": {
-        "views": 101461,
-        "likes": 7206,
-        "comments": 254
-      },
-      "category": "10",
-      "regionCode": "FR",
-      "timestamp": "2026-12-29T07:09:56.628Z",
-      "fetchedAt": "2026-12-29T07:09:56.628Z",
-      "views": 101461
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "tsdG8Rs5H2g",
-      "title": "Noob to Pro avec Tous les fruits Élémentaires Rework ! (Blox Fruits)",
-      "url": "https://www.youtube.com/watch?v=tsdG8Rs5H2g",
-      "metrics": {
-        "views": 99546,
-        "likes": 3056,
-        "comments": 355
-      },
-      "category": "20",
-      "regionCode": "FR",
-      "timestamp": "2026-12-29T07:09:56.628Z",
-      "fetchedAt": "2026-12-29T07:09:56.628Z",
-      "views": 99546
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "ES4zv2JS-W0",
-      "title": "CES DESSINS ONT FAILLI NOUS FAIRE BAN SUR GARTIC PHONE (ft. StundZow, Litsu, Jayzz, Darick)",
-      "url": "https://www.youtube.com/watch?v=ES4zv2JS-W0",
-      "metrics": {
-        "views": 97033,
-        "likes": 3127,
-        "comments": 190
-      },
-      "category": "20",
-      "regionCode": "FR",
-      "timestamp": "2026-12-29T07:09:56.628Z",
-      "fetchedAt": "2026-12-29T07:09:56.628Z",
-      "views": 97033
+      "timestamp": "2026-12-29T19:59:25.527Z",
+      "fetchedAt": "2026-12-29T19:59:25.527Z",
+      "views": 230140
     },
     {
       "platform": "Youtube",
@@ -572,15 +172,127 @@
       "title": "Anya Ranger - Ljósið Lifir Live (Live Performance) | Official Video",
       "url": "https://www.youtube.com/watch?v=vRjwtMmZlIQ",
       "metrics": {
-        "views": 96775,
-        "likes": 2176,
-        "comments": 39
+        "views": 223177,
+        "likes": 4150,
+        "comments": 64
       },
       "category": "10",
       "regionCode": "FR",
-      "timestamp": "2026-12-29T07:09:56.628Z",
-      "fetchedAt": "2026-12-29T07:09:56.628Z",
-      "views": 96775
+      "timestamp": "2026-12-29T19:59:25.527Z",
+      "fetchedAt": "2026-12-29T19:59:25.527Z",
+      "views": 223177
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "-Oc_4Plkkf4",
+      "title": "Mister Ai Anane - نبدا بالنبي نسبق الله في كلامي | Gnawa Fusion ( Official Music Video)",
+      "url": "https://www.youtube.com/watch?v=-Oc_4Plkkf4",
+      "metrics": {
+        "views": 215507,
+        "likes": 1376,
+        "comments": 93
+      },
+      "category": "10",
+      "regionCode": "FR",
+      "timestamp": "2026-12-29T19:59:25.527Z",
+      "fetchedAt": "2026-12-29T19:59:25.527Z",
+      "views": 215507
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "pWlntyhLfKs",
+      "title": "SAMBA PEUZZI - BAE YAW",
+      "url": "https://www.youtube.com/watch?v=pWlntyhLfKs",
+      "metrics": {
+        "views": 209111,
+        "likes": 11888,
+        "comments": 352
+      },
+      "category": "10",
+      "regionCode": "FR",
+      "timestamp": "2026-12-29T19:59:25.527Z",
+      "fetchedAt": "2026-12-29T19:59:25.527Z",
+      "views": 209111
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "s5gFDw8ZmJk",
+      "title": "[130] MEMORIES - DAVID GUETTA FT. KID CUDI - (EXTENDED) - DJ LOCO CABANA-PERU FT. VIVARFA VIP MUSIC",
+      "url": "https://www.youtube.com/watch?v=s5gFDw8ZmJk",
+      "metrics": {
+        "views": 209039,
+        "likes": 1209,
+        "comments": 7
+      },
+      "category": "10",
+      "regionCode": "FR",
+      "timestamp": "2026-12-29T19:59:25.527Z",
+      "fetchedAt": "2026-12-29T19:59:25.527Z",
+      "views": 209039
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "6PXRJdJPy8c",
+      "title": "Pokémon Boundless Black 2: Unova United | Official Trailer (January 2027) DISCORD OUT NOW!",
+      "url": "https://www.youtube.com/watch?v=6PXRJdJPy8c",
+      "metrics": {
+        "views": 192376,
+        "likes": 6921,
+        "comments": 579
+      },
+      "category": "20",
+      "regionCode": "FR",
+      "timestamp": "2026-12-29T19:59:25.527Z",
+      "fetchedAt": "2026-12-29T19:59:25.527Z",
+      "views": 192376
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "3FV3tDJtHlY",
+      "title": "We're All In! - Rediffusion Squeezie du 23/12",
+      "url": "https://www.youtube.com/watch?v=3FV3tDJtHlY",
+      "metrics": {
+        "views": 169361,
+        "likes": 2853,
+        "comments": 89
+      },
+      "category": "20",
+      "regionCode": "FR",
+      "timestamp": "2026-12-29T19:59:25.527Z",
+      "fetchedAt": "2026-12-29T19:59:25.527Z",
+      "views": 169361
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "Zqt2CEk5_qE",
+      "title": "Clean Bandit, Anne-Marie, Sean Paul - Rockabye (Lyrics)",
+      "url": "https://www.youtube.com/watch?v=Zqt2CEk5_qE",
+      "metrics": {
+        "views": 169168,
+        "likes": 1182,
+        "comments": 11
+      },
+      "category": "22",
+      "regionCode": "FR",
+      "timestamp": "2026-12-29T19:59:25.527Z",
+      "fetchedAt": "2026-12-29T19:59:25.527Z",
+      "views": 169168
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "k8L8aqSucRM",
+      "title": "LE ROYAL RUMBLE EST DE RETOUR !!! (avec Inox, Michou, Doigby, Itachi, LeBouseuh, Mickalow & Akytio)",
+      "url": "https://www.youtube.com/watch?v=k8L8aqSucRM",
+      "metrics": {
+        "views": 158292,
+        "likes": 3819,
+        "comments": 28
+      },
+      "category": "20",
+      "regionCode": "FR",
+      "timestamp": "2026-12-29T19:59:25.527Z",
+      "fetchedAt": "2026-12-29T19:59:25.527Z",
+      "views": 158292
     },
     {
       "platform": "Youtube",
@@ -588,47 +300,79 @@
       "title": "Minecraft MAIS faut DESSINER les BLOCS pour les voir",
       "url": "https://www.youtube.com/watch?v=9b51uUwVvhM",
       "metrics": {
-        "views": 91340,
-        "likes": 2023,
-        "comments": 104
+        "views": 149769,
+        "likes": 2818,
+        "comments": 134
       },
       "category": "20",
       "regionCode": "FR",
-      "timestamp": "2026-12-29T07:09:56.628Z",
-      "fetchedAt": "2026-12-29T07:09:56.628Z",
-      "views": 91340
+      "timestamp": "2026-12-29T19:59:25.527Z",
+      "fetchedAt": "2026-12-29T19:59:25.527Z",
+      "views": 149769
     },
     {
       "platform": "Youtube",
-      "topicId": "dVYA8BLAWN8",
-      "title": "Anna à enfermé Talcado sous sa PISCINE sur Minecraft !",
-      "url": "https://www.youtube.com/watch?v=dVYA8BLAWN8",
+      "topicId": "GxvnFaFXjPg",
+      "title": "Freya Skald – Who Holds the Line for You? (Cinematic Concert) | Viking Folk",
+      "url": "https://www.youtube.com/watch?v=GxvnFaFXjPg",
       "metrics": {
-        "views": 88137,
-        "likes": 1426,
-        "comments": 197
+        "views": 129351,
+        "likes": 1661,
+        "comments": 32
       },
-      "category": "20",
+      "category": "10",
       "regionCode": "FR",
-      "timestamp": "2026-12-29T07:09:56.628Z",
-      "fetchedAt": "2026-12-29T07:09:56.628Z",
-      "views": 88137
+      "timestamp": "2026-12-29T19:59:25.527Z",
+      "fetchedAt": "2026-12-29T19:59:25.527Z",
+      "views": 129351
     },
     {
       "platform": "Youtube",
-      "topicId": "ZtpNjv6nfoA",
-      "title": "LANCER DES COUTEAUX POUR DEVENIR RICHE !! (Incroyable)",
-      "url": "https://www.youtube.com/watch?v=ZtpNjv6nfoA",
+      "topicId": "rVuBvNY2mOQ",
+      "title": "Didine Canon 16 - ANGEL",
+      "url": "https://www.youtube.com/watch?v=rVuBvNY2mOQ",
       "metrics": {
-        "views": 75973,
-        "likes": 1591,
-        "comments": 85
+        "views": 115330,
+        "likes": 18508,
+        "comments": 2133
       },
-      "category": "20",
+      "category": "10",
       "regionCode": "FR",
-      "timestamp": "2026-12-29T07:09:56.628Z",
-      "fetchedAt": "2026-12-29T07:09:56.628Z",
-      "views": 75973
+      "timestamp": "2026-12-29T19:59:25.527Z",
+      "fetchedAt": "2026-12-29T19:59:25.527Z",
+      "views": 115330
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "4kdaKZnRtLQ",
+      "title": "SZA - Low (Official Video) ft. Travis Scott ",
+      "url": "https://www.youtube.com/watch?v=4kdaKZnRtLQ",
+      "metrics": {
+        "views": 111361,
+        "likes": 25947,
+        "comments": 2381
+      },
+      "category": "10",
+      "regionCode": "FR",
+      "timestamp": "2026-12-29T19:59:25.527Z",
+      "fetchedAt": "2026-12-29T19:59:25.527Z",
+      "views": 111361
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "ekzell5FNJ4",
+      "title": "i can’t do this no more… (Long Way Home Mix) | Deep House – Late Night Club",
+      "url": "https://www.youtube.com/watch?v=ekzell5FNJ4",
+      "metrics": {
+        "views": 109088,
+        "likes": 1648,
+        "comments": 29
+      },
+      "category": "10",
+      "regionCode": "FR",
+      "timestamp": "2026-12-29T19:59:25.527Z",
+      "fetchedAt": "2026-12-29T19:59:25.527Z",
+      "views": 109088
     },
     {
       "platform": "Youtube",
@@ -636,143 +380,175 @@
       "title": "JE RÉAGIS À VOS DILEMMES IMPOSSIBLES 💀 (Radio)",
       "url": "https://www.youtube.com/watch?v=Jkty0ZKzXzg",
       "metrics": {
-        "views": 75057,
-        "likes": 1719,
-        "comments": 21
+        "views": 107475,
+        "likes": 2447,
+        "comments": 26
       },
       "category": "24",
       "regionCode": "FR",
-      "timestamp": "2026-12-29T07:09:56.628Z",
-      "fetchedAt": "2026-12-29T07:09:56.628Z",
-      "views": 75057
+      "timestamp": "2026-12-29T19:59:25.527Z",
+      "fetchedAt": "2026-12-29T19:59:25.527Z",
+      "views": 107475
     },
     {
       "platform": "Youtube",
-      "topicId": "uq4zqYvC5F0",
-      "title": "Les 5 jeux vidéo les plus \"RATÉS\" de 2026 ! Des BOUSES ?!",
-      "url": "https://www.youtube.com/watch?v=uq4zqYvC5F0",
+      "topicId": "mDeHJURbUXw",
+      "title": "Dans ce Jeu il faut Presser 1 MILLIARD de Citron.. (Too Many Lemons)",
+      "url": "https://www.youtube.com/watch?v=mDeHJURbUXw",
       "metrics": {
-        "views": 69894,
-        "likes": 1943,
-        "comments": 165
+        "views": 101471,
+        "likes": 4455,
+        "comments": 397
+      },
+      "category": "22",
+      "regionCode": "FR",
+      "timestamp": "2026-12-29T19:59:25.527Z",
+      "fetchedAt": "2026-12-29T19:59:25.527Z",
+      "views": 101471
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "6D5_76nlUSw",
+      "title": "TROUVER LES ANOMALIES DANS UNE ÉCOLE !!",
+      "url": "https://www.youtube.com/watch?v=6D5_76nlUSw",
+      "metrics": {
+        "views": 86543,
+        "likes": 1598,
+        "comments": 117
       },
       "category": "20",
       "regionCode": "FR",
-      "timestamp": "2026-12-29T07:09:56.628Z",
-      "fetchedAt": "2026-12-29T07:09:56.628Z",
-      "views": 69894
+      "timestamp": "2026-12-29T19:59:25.527Z",
+      "fetchedAt": "2026-12-29T19:59:25.527Z",
+      "views": 86543
     },
     {
       "platform": "Youtube",
-      "topicId": "__SG2rtTAt0",
-      "title": "VOD - Laink  // Playrooms",
-      "url": "https://www.youtube.com/watch?v=__SG2rtTAt0",
+      "topicId": "c6rho4Y92Y4",
+      "title": "J’ai Organisé un Cache Cache PAY TO LOSE sur Fortnite !",
+      "url": "https://www.youtube.com/watch?v=c6rho4Y92Y4",
       "metrics": {
-        "views": 69668,
-        "likes": 1095,
-        "comments": 57
+        "views": 82731,
+        "likes": 1373,
+        "comments": 76
       },
       "category": "20",
       "regionCode": "FR",
-      "timestamp": "2026-12-29T07:09:56.628Z",
-      "fetchedAt": "2026-12-29T07:09:56.628Z",
-      "views": 69668
+      "timestamp": "2026-12-29T19:59:25.527Z",
+      "fetchedAt": "2026-12-29T19:59:25.527Z",
+      "views": 82731
     },
     {
       "platform": "Youtube",
-      "topicId": "ACgZa1bgnbQ",
-      "title": "SURPRISE ENORME pour le TITRE MONDIAL !!!!",
-      "url": "https://www.youtube.com/watch?v=ACgZa1bgnbQ",
+      "topicId": "3CoHI9dai7w",
+      "title": "20 CHOSES A SAVOIR SUR GTA 6",
+      "url": "https://www.youtube.com/watch?v=3CoHI9dai7w",
       "metrics": {
-        "views": 63071,
-        "likes": 1342,
-        "comments": 135
+        "views": 73061,
+        "likes": 2356,
+        "comments": 72
       },
       "category": "20",
       "regionCode": "FR",
-      "timestamp": "2026-12-29T07:09:56.628Z",
-      "fetchedAt": "2026-12-29T07:09:56.628Z",
-      "views": 63071
+      "timestamp": "2026-12-29T19:59:25.527Z",
+      "fetchedAt": "2026-12-29T19:59:25.527Z",
+      "views": 73061
     },
     {
       "platform": "Youtube",
-      "topicId": "lkBfMF5vHj0",
-      "title": "On est DÉJÀ UNREAL sur le NOUVEAU RELOAD.. (la saison la plus dure)",
-      "url": "https://www.youtube.com/watch?v=lkBfMF5vHj0",
+      "topicId": "WsjVlSbQn-8",
+      "title": "N'allez JAMAIS Dans La MAISON De PEPPA PIG sur Roblox… 🐷",
+      "url": "https://www.youtube.com/watch?v=WsjVlSbQn-8",
       "metrics": {
-        "views": 62404,
-        "likes": 1803,
-        "comments": 100
+        "views": 68282,
+        "likes": 1228,
+        "comments": 271
       },
       "category": "20",
       "regionCode": "FR",
-      "timestamp": "2026-12-29T07:09:56.628Z",
-      "fetchedAt": "2026-12-29T07:09:56.628Z",
-      "views": 62404
+      "timestamp": "2026-12-29T19:59:25.527Z",
+      "fetchedAt": "2026-12-29T19:59:25.527Z",
+      "views": 68282
     },
     {
       "platform": "Youtube",
-      "topicId": "XLzr3mX4poU",
-      "title": "Avis sur le trailer du film Zelda : ça fait peur et ça donne envie",
-      "url": "https://www.youtube.com/watch?v=XLzr3mX4poU",
+      "topicId": "qjdJOrxFi18",
+      "title": "Je me suis infiltré dans le CACHE-CACHE de Toinelag !",
+      "url": "https://www.youtube.com/watch?v=qjdJOrxFi18",
       "metrics": {
-        "views": 59571,
-        "likes": 1149,
-        "comments": 0
+        "views": 63679,
+        "likes": 2515,
+        "comments": 224
       },
       "category": "20",
       "regionCode": "FR",
-      "timestamp": "2026-12-29T07:09:56.628Z",
-      "fetchedAt": "2026-12-29T07:09:56.628Z",
-      "views": 59571
+      "timestamp": "2026-12-29T19:59:25.527Z",
+      "fetchedAt": "2026-12-29T19:59:25.527Z",
+      "views": 63679
     },
     {
       "platform": "Youtube",
-      "topicId": "aoHdi2S2KOU",
-      "title": "GTA 6 : 14 Choses que PERSONNE n'a Découvertes (Armes en Or, Tunnel Secret, Voitures Uniques)",
-      "url": "https://www.youtube.com/watch?v=aoHdi2S2KOU",
+      "topicId": "y87pGJTWTBs",
+      "title": "Minecraft Horreur, Mais les Drops sont des Armes !",
+      "url": "https://www.youtube.com/watch?v=y87pGJTWTBs",
       "metrics": {
-        "views": 50739,
-        "likes": 933,
-        "comments": 47
+        "views": 60172,
+        "likes": 2334,
+        "comments": 112
       },
       "category": "20",
       "regionCode": "FR",
-      "timestamp": "2026-12-29T07:09:56.628Z",
-      "fetchedAt": "2026-12-29T07:09:56.628Z",
-      "views": 50739
+      "timestamp": "2026-12-29T19:59:25.527Z",
+      "fetchedAt": "2026-12-29T19:59:25.527Z",
+      "views": 60172
     },
     {
       "platform": "Youtube",
-      "topicId": "KA12UTHBOdw",
-      "title": "Demba Tandia Feat Mamadou Diabaté - Ba Chekné Sylla (Audio Officiel)",
-      "url": "https://www.youtube.com/watch?v=KA12UTHBOdw",
+      "topicId": "dF_MIenlyfI",
+      "title": "J'ai Volé un OEUF à plus de 1T sur VOL UN OEUF !",
+      "url": "https://www.youtube.com/watch?v=dF_MIenlyfI",
       "metrics": {
-        "views": 39444,
-        "likes": 1590,
-        "comments": 63
-      },
-      "category": "10",
-      "regionCode": "FR",
-      "timestamp": "2026-12-29T07:09:56.628Z",
-      "fetchedAt": "2026-12-29T07:09:56.628Z",
-      "views": 39444
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "y8Unl9Hvi4k",
-      "title": "ON A CRÉE UN MODE FLOOR IS LAVA sur VALORANT ! 🔥",
-      "url": "https://www.youtube.com/watch?v=y8Unl9Hvi4k",
-      "metrics": {
-        "views": 35479,
-        "likes": 1088,
-        "comments": 131
+        "views": 58588,
+        "likes": 1756,
+        "comments": 116
       },
       "category": "20",
       "regionCode": "FR",
-      "timestamp": "2026-12-29T07:09:56.628Z",
-      "fetchedAt": "2026-12-29T07:09:56.628Z",
-      "views": 35479
+      "timestamp": "2026-12-29T19:59:25.527Z",
+      "fetchedAt": "2026-12-29T19:59:25.527Z",
+      "views": 58588
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "A1p1zGFTLYQ",
+      "title": "ÇA SE FAIT PASSER POUR FURIOUS JUMPER...",
+      "url": "https://www.youtube.com/watch?v=A1p1zGFTLYQ",
+      "metrics": {
+        "views": 54705,
+        "likes": 1024,
+        "comments": 103
+      },
+      "category": "20",
+      "regionCode": "FR",
+      "timestamp": "2026-12-29T19:59:25.527Z",
+      "fetchedAt": "2026-12-29T19:59:25.527Z",
+      "views": 54705
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "-ofQsqaUpyc",
+      "title": "Et si tu pouvais VOIR le PLUS GROS SECRET de CHAQUE PERSONNE sur Minecraft ?",
+      "url": "https://www.youtube.com/watch?v=-ofQsqaUpyc",
+      "metrics": {
+        "views": 51046,
+        "likes": 1111,
+        "comments": 94
+      },
+      "category": "20",
+      "regionCode": "FR",
+      "timestamp": "2026-12-29T19:59:25.527Z",
+      "fetchedAt": "2026-12-29T19:59:25.527Z",
+      "views": 51046
     },
     {
       "platform": "Youtube",
@@ -780,38 +556,246 @@
       "title": "AVIS DE TEMPÊTE Bande Annonce (2026) Christian Clavier",
       "url": "https://www.youtube.com/watch?v=uuPETdyjMYg",
       "metrics": {
-        "views": 23430,
-        "likes": 153,
-        "comments": 10
+        "views": 44507,
+        "likes": 219,
+        "comments": 12
       },
       "category": "1",
       "regionCode": "FR",
-      "timestamp": "2026-12-29T07:09:56.628Z",
-      "fetchedAt": "2026-12-29T07:09:56.628Z",
-      "views": 23430
+      "timestamp": "2026-12-29T19:59:25.527Z",
+      "fetchedAt": "2026-12-29T19:59:25.527Z",
+      "views": 44507
     },
     {
       "platform": "Youtube",
-      "topicId": "ekJsXuDJPNU",
-      "title": "Reta - Dark to light",
-      "url": "https://www.youtube.com/watch?v=ekJsXuDJPNU",
+      "topicId": "kn07JEkh7fo",
+      "title": "Demandez-le",
+      "url": "https://www.youtube.com/watch?v=kn07JEkh7fo",
       "metrics": {
-        "views": 8495,
-        "likes": 432,
-        "comments": 54
+        "views": 41353,
+        "likes": 3130,
+        "comments": 146
       },
       "category": "10",
       "regionCode": "FR",
-      "timestamp": "2026-12-29T07:09:56.628Z",
-      "fetchedAt": "2026-12-29T07:09:56.628Z",
-      "views": 8495
+      "timestamp": "2026-12-29T19:59:25.527Z",
+      "fetchedAt": "2026-12-29T19:59:25.527Z",
+      "views": 41353
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "JlE5jd1UIVM",
+      "title": "UNE GOUTTE DE TROP, ET C'EST LA FIN...",
+      "url": "https://www.youtube.com/watch?v=JlE5jd1UIVM",
+      "metrics": {
+        "views": 32646,
+        "likes": 462,
+        "comments": 18
+      },
+      "category": "20",
+      "regionCode": "FR",
+      "timestamp": "2026-12-29T19:59:25.527Z",
+      "fetchedAt": "2026-12-29T19:59:25.527Z",
+      "views": 32646
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "w8008jvQlFc",
+      "title": "Faire Bouger Paris",
+      "url": "https://www.youtube.com/watch?v=w8008jvQlFc",
+      "metrics": {
+        "views": 32401,
+        "likes": 1634,
+        "comments": 0
+      },
+      "category": "10",
+      "regionCode": "FR",
+      "timestamp": "2026-12-29T19:59:25.527Z",
+      "fetchedAt": "2026-12-29T19:59:25.527Z",
+      "views": 32401
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "73dzJbbef8c",
+      "title": "J'ai remplacé TOUS les SONS de Minecraft par ma VOIX.. (wtf)",
+      "url": "https://www.youtube.com/watch?v=73dzJbbef8c",
+      "metrics": {
+        "views": 32262,
+        "likes": 3015,
+        "comments": 170
+      },
+      "category": "20",
+      "regionCode": "FR",
+      "timestamp": "2026-12-29T19:59:25.527Z",
+      "fetchedAt": "2026-12-29T19:59:25.527Z",
+      "views": 32262
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "5RVZ741cae8",
+      "title": "2026 résumée en 2 minutes 30 - Valentin Vander",
+      "url": "https://www.youtube.com/watch?v=5RVZ741cae8",
+      "metrics": {
+        "views": 22881,
+        "likes": 1253,
+        "comments": 77
+      },
+      "category": "22",
+      "regionCode": "FR",
+      "timestamp": "2026-12-29T19:59:25.527Z",
+      "fetchedAt": "2026-12-29T19:59:25.527Z",
+      "views": 22881
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "0VTkyXpEpaI",
+      "title": "CHRXME",
+      "url": "https://www.youtube.com/watch?v=0VTkyXpEpaI",
+      "metrics": {
+        "views": 20030,
+        "likes": 469,
+        "comments": 5
+      },
+      "category": "10",
+      "regionCode": "FR",
+      "timestamp": "2026-12-29T19:59:25.527Z",
+      "fetchedAt": "2026-12-29T19:59:25.527Z",
+      "views": 20030
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "UL-kZydU54Y",
+      "title": "JE FAIS TESTER GTA 6 À MA SOEUR !",
+      "url": "https://www.youtube.com/watch?v=UL-kZydU54Y",
+      "metrics": {
+        "views": 18840,
+        "likes": 956,
+        "comments": 111
+      },
+      "category": "20",
+      "regionCode": "FR",
+      "timestamp": "2026-12-29T19:59:25.527Z",
+      "fetchedAt": "2026-12-29T19:59:25.527Z",
+      "views": 18840
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "jXwn3JGRbec",
+      "title": "J'ai adopté un Bébé RENNE de Noël sur Minecraft !",
+      "url": "https://www.youtube.com/watch?v=jXwn3JGRbec",
+      "metrics": {
+        "views": 17905,
+        "likes": 472,
+        "comments": 29
+      },
+      "category": "20",
+      "regionCode": "FR",
+      "timestamp": "2026-12-29T19:59:25.527Z",
+      "fetchedAt": "2026-12-29T19:59:25.527Z",
+      "views": 17905
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "55XNcYv7llU",
+      "title": "SOUKA VAS DANS L’ÉCOLE De LA PAT PATROUILLE !",
+      "url": "https://www.youtube.com/watch?v=55XNcYv7llU",
+      "metrics": {
+        "views": 11647,
+        "likes": 329,
+        "comments": 20
+      },
+      "category": "20",
+      "regionCode": "FR",
+      "timestamp": "2026-12-29T19:59:25.527Z",
+      "fetchedAt": "2026-12-29T19:59:25.527Z",
+      "views": 11647
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "LG9tNU8XDuo",
+      "title": "Termine 2026",
+      "url": "https://www.youtube.com/watch?v=LG9tNU8XDuo",
+      "metrics": {
+        "views": 10098,
+        "likes": 519,
+        "comments": 37
+      },
+      "category": "10",
+      "regionCode": "FR",
+      "timestamp": "2026-12-29T19:59:25.527Z",
+      "fetchedAt": "2026-12-29T19:59:25.527Z",
+      "views": 10098
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "yAvHC8qBPm0",
+      "title": "Sport de riche",
+      "url": "https://www.youtube.com/watch?v=yAvHC8qBPm0",
+      "metrics": {
+        "views": 9186,
+        "likes": 189,
+        "comments": 0
+      },
+      "category": "10",
+      "regionCode": "FR",
+      "timestamp": "2026-12-29T19:59:25.527Z",
+      "fetchedAt": "2026-12-29T19:59:25.527Z",
+      "views": 9186
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "v_qHrjqzpi4",
+      "title": "Et que la vie soit belle",
+      "url": "https://www.youtube.com/watch?v=v_qHrjqzpi4",
+      "metrics": {
+        "views": 6493,
+        "likes": 87,
+        "comments": 9
+      },
+      "category": "10",
+      "regionCode": "FR",
+      "timestamp": "2026-12-29T19:59:25.527Z",
+      "fetchedAt": "2026-12-29T19:59:25.527Z",
+      "views": 6493
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "wSzNDuLY1-o",
+      "title": "TIMAR - BRICKS",
+      "url": "https://www.youtube.com/watch?v=wSzNDuLY1-o",
+      "metrics": {
+        "views": 2257,
+        "likes": 283,
+        "comments": 23
+      },
+      "category": "22",
+      "regionCode": "FR",
+      "timestamp": "2026-12-29T19:59:25.527Z",
+      "fetchedAt": "2026-12-29T19:59:25.527Z",
+      "views": 2257
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "GABfAgSUwB8",
+      "title": "EMMA - Sablier (Version Acoustique)",
+      "url": "https://www.youtube.com/watch?v=GABfAgSUwB8",
+      "metrics": {
+        "views": 1886,
+        "likes": 364,
+        "comments": 68
+      },
+      "category": "22",
+      "regionCode": "FR",
+      "timestamp": "2026-12-29T19:59:25.527Z",
+      "fetchedAt": "2026-12-29T19:59:25.527Z",
+      "views": 1886
     }
   ],
   "meta": {
     "region": "FR",
-    "generatedAt": "2026-12-29T07:09:57.226Z",
-    "fetchedAt": "2026-12-29T07:09:56.628Z",
-    "videoCount": 50,
+    "generatedAt": "2026-12-29T19:59:26.028Z",
+    "fetchedAt": "2026-12-29T19:59:25.527Z",
+    "videoCount": 49,
     "cached": false,
     "source": "render-backend"
   }

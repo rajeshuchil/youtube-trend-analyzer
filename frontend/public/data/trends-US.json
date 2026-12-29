@@ -4,231 +4,23 @@
   "refreshed": true,
   "page": 1,
   "limit": 50,
-  "count": 45,
+  "count": 47,
   "data": [
-    {
-      "platform": "Youtube",
-      "topicId": "GYgYqnsIUnU",
-      "title": "Monster Title Glimpse - Salman Khan | Nayanthara | Vamshi Paidipally | Vishal Mishra | Dil Raju",
-      "url": "https://www.youtube.com/watch?v=GYgYqnsIUnU",
-      "metrics": {
-        "views": 32852711,
-        "likes": 317581,
-        "comments": 30869
-      },
-      "category": "24",
-      "regionCode": "US",
-      "timestamp": "2026-12-29T07:09:41.526Z",
-      "fetchedAt": "2026-12-29T07:09:41.526Z",
-      "views": 32852711
-    },
     {
       "platform": "Youtube",
       "topicId": "BACYGuQjvNQ",
       "title": "ILLIT (아일릿) '체포하겠어 (You’re Under Arrest)' | PRESS START♥︎ ENCORE in JAPAN",
       "url": "https://www.youtube.com/watch?v=BACYGuQjvNQ",
       "metrics": {
-        "views": 4147245,
-        "likes": 103309,
-        "comments": 3226
+        "views": 5114066,
+        "likes": 114263,
+        "comments": 3434
       },
       "category": "10",
       "regionCode": "US",
-      "timestamp": "2026-12-29T07:09:41.526Z",
-      "fetchedAt": "2026-12-29T07:09:41.526Z",
-      "views": 4147245
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "m8hc1ruWvuE",
-      "title": "Trying to Commute Using GTA6's Bus System",
-      "url": "https://www.youtube.com/watch?v=m8hc1ruWvuE",
-      "metrics": {
-        "views": 1988500,
-        "likes": 54435,
-        "comments": 3504
-      },
-      "category": "20",
-      "regionCode": "US",
-      "timestamp": "2026-12-29T07:09:41.526Z",
-      "fetchedAt": "2026-12-29T07:09:41.526Z",
-      "views": 1988500
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "vi3Kq_F83WQ",
-      "title": "MAGNUS CARLSEN LOSES THE WORLD CHESS CHAMPIONSHIP",
-      "url": "https://www.youtube.com/watch?v=vi3Kq_F83WQ",
-      "metrics": {
-        "views": 1719517,
-        "likes": 22359,
-        "comments": 2573
-      },
-      "category": "24",
-      "regionCode": "US",
-      "timestamp": "2026-12-29T07:09:41.526Z",
-      "fetchedAt": "2026-12-29T07:09:41.526Z",
-      "views": 1719517
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "3Wa68E2ZtnY",
-      "title": "Rod Wave - Heaven or Hell (Official Video)",
-      "url": "https://www.youtube.com/watch?v=3Wa68E2ZtnY",
-      "metrics": {
-        "views": 1659163,
-        "likes": 63647,
-        "comments": 2598
-      },
-      "category": "10",
-      "regionCode": "US",
-      "timestamp": "2026-12-29T07:09:41.526Z",
-      "fetchedAt": "2026-12-29T07:09:41.526Z",
-      "views": 1659163
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "p5VDPmNDJmw",
-      "title": "ARIA VEGA, Beéle - COMPA COLETO (con_el_cole)",
-      "url": "https://www.youtube.com/watch?v=p5VDPmNDJmw",
-      "metrics": {
-        "views": 1348876,
-        "likes": 19240,
-        "comments": 422
-      },
-      "category": "10",
-      "regionCode": "US",
-      "timestamp": "2026-12-29T07:09:41.526Z",
-      "fetchedAt": "2026-12-29T07:09:41.526Z",
-      "views": 1348876
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "zfU8zVKO7Ko",
-      "title": "WILL I REACH 700 ELO IN CHESS?",
-      "url": "https://www.youtube.com/watch?v=zfU8zVKO7Ko",
-      "metrics": {
-        "views": 1332192,
-        "likes": 11577,
-        "comments": 170
-      },
-      "category": "24",
-      "regionCode": "US",
-      "timestamp": "2026-12-29T07:09:41.526Z",
-      "fetchedAt": "2026-12-29T07:09:41.526Z",
-      "views": 1332192
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "uSMa6fEdwfE",
-      "title": "JOY TO THE WORLD (Isaac Watts) Female Cover Classic Country Cha-Cha Dance | AWINmusic",
-      "url": "https://www.youtube.com/watch?v=uSMa6fEdwfE",
-      "metrics": {
-        "views": 1210313,
-        "likes": 2402,
-        "comments": 66
-      },
-      "category": "22",
-      "regionCode": "US",
-      "timestamp": "2026-12-29T07:09:41.526Z",
-      "fetchedAt": "2026-12-29T07:09:41.526Z",
-      "views": 1210313
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "sf1AS70qWNk",
-      "title": "🔴LIVE | NEW Tarkov Season | Questing For NEW Boss | Cloakzy X Hutch | #BUNGULATE",
-      "url": "https://www.youtube.com/watch?v=sf1AS70qWNk",
-      "metrics": {
-        "views": 960512,
-        "likes": 10707,
-        "comments": 19
-      },
-      "category": "20",
-      "regionCode": "US",
-      "timestamp": "2026-12-29T07:09:41.526Z",
-      "fetchedAt": "2026-12-29T07:09:41.526Z",
-      "views": 960512
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "QfKZ89sQbOE",
-      "title": "WE KILLED STRAWBERRY ELEPHANT?! (Enter Brainrot)",
-      "url": "https://www.youtube.com/watch?v=QfKZ89sQbOE",
-      "metrics": {
-        "views": 838106,
-        "likes": 22507,
-        "comments": 1146
-      },
-      "category": "20",
-      "regionCode": "US",
-      "timestamp": "2026-12-29T07:09:41.526Z",
-      "fetchedAt": "2026-12-29T07:09:41.526Z",
-      "views": 838106
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "-3W8I9st_qA",
-      "title": "Ubisoft's Best Game You Can't Play",
-      "url": "https://www.youtube.com/watch?v=-3W8I9st_qA",
-      "metrics": {
-        "views": 801541,
-        "likes": 22196,
-        "comments": 1966
-      },
-      "category": "23",
-      "regionCode": "US",
-      "timestamp": "2026-12-29T07:09:41.526Z",
-      "fetchedAt": "2026-12-29T07:09:41.526Z",
-      "views": 801541
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "e1Ff01yHHYE",
-      "title": "SIETE",
-      "url": "https://www.youtube.com/watch?v=e1Ff01yHHYE",
-      "metrics": {
-        "views": 778670,
-        "likes": 5503,
-        "comments": 0
-      },
-      "category": "10",
-      "regionCode": "US",
-      "timestamp": "2026-12-29T07:09:41.526Z",
-      "fetchedAt": "2026-12-29T07:09:41.526Z",
-      "views": 778670
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "l6VyFlRh13A",
-      "title": "Love Options",
-      "url": "https://www.youtube.com/watch?v=l6VyFlRh13A",
-      "metrics": {
-        "views": 749056,
-        "likes": 12024,
-        "comments": 79
-      },
-      "category": "10",
-      "regionCode": "US",
-      "timestamp": "2026-12-29T07:09:41.526Z",
-      "fetchedAt": "2026-12-29T07:09:41.526Z",
-      "views": 749056
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "nc4n6YMq5a4",
-      "title": "Gmod Scary Map (not really) - Funniest Map So Far!",
-      "url": "https://www.youtube.com/watch?v=nc4n6YMq5a4",
-      "metrics": {
-        "views": 744227,
-        "likes": 25072,
-        "comments": 898
-      },
-      "category": "20",
-      "regionCode": "US",
-      "timestamp": "2026-12-29T07:09:41.526Z",
-      "fetchedAt": "2026-12-29T07:09:41.526Z",
-      "views": 744227
+      "timestamp": "2026-12-29T19:59:10.811Z",
+      "fetchedAt": "2026-12-29T19:59:10.811Z",
+      "views": 5114066
     },
     {
       "platform": "Youtube",
@@ -236,95 +28,95 @@
       "title": "Anuel AA - NEBLINA (Video Oficial) 🌬️❄️ | R.H.L.M 2",
       "url": "https://www.youtube.com/watch?v=r39o2_VWbNY",
       "metrics": {
-        "views": 734594,
-        "likes": 77092,
-        "comments": 5495
+        "views": 1751880,
+        "likes": 121025,
+        "comments": 6267
       },
       "category": "10",
       "regionCode": "US",
-      "timestamp": "2026-12-29T07:09:41.525Z",
-      "fetchedAt": "2026-12-29T07:09:41.526Z",
-      "views": 734594
+      "timestamp": "2026-12-29T19:59:10.810Z",
+      "fetchedAt": "2026-12-29T19:59:10.811Z",
+      "views": 1751880
     },
     {
       "platform": "Youtube",
-      "topicId": "Z1jtavBTw7U",
-      "title": "Sean Rii - Meme Tonight (Official Music Video)",
-      "url": "https://www.youtube.com/watch?v=Z1jtavBTw7U",
+      "topicId": "p5VDPmNDJmw",
+      "title": "ARIA VEGA, Beéle - COMPA COLETO (con_el_cole)",
+      "url": "https://www.youtube.com/watch?v=p5VDPmNDJmw",
       "metrics": {
-        "views": 714396,
-        "likes": 9284,
-        "comments": 312
+        "views": 1534056,
+        "likes": 20624,
+        "comments": 453
       },
       "category": "10",
       "regionCode": "US",
-      "timestamp": "2026-12-29T07:09:41.526Z",
-      "fetchedAt": "2026-12-29T07:09:41.526Z",
-      "views": 714396
+      "timestamp": "2026-12-29T19:59:10.811Z",
+      "fetchedAt": "2026-12-29T19:59:10.811Z",
+      "views": 1534056
     },
     {
       "platform": "Youtube",
-      "topicId": "5YoGD2A7D9M",
-      "title": "I Opened an AIRPORT in Gilla",
-      "url": "https://www.youtube.com/watch?v=5YoGD2A7D9M",
+      "topicId": "zfU8zVKO7Ko",
+      "title": "WILL I REACH 700 ELO IN CHESS?",
+      "url": "https://www.youtube.com/watch?v=zfU8zVKO7Ko",
       "metrics": {
-        "views": 707932,
-        "likes": 8445,
-        "comments": 806
+        "views": 1419922,
+        "likes": 12289,
+        "comments": 304
       },
-      "category": "20",
+      "category": "24",
       "regionCode": "US",
-      "timestamp": "2026-12-29T07:09:41.526Z",
-      "fetchedAt": "2026-12-29T07:09:41.526Z",
-      "views": 707932
+      "timestamp": "2026-12-29T19:59:10.811Z",
+      "fetchedAt": "2026-12-29T19:59:10.811Z",
+      "views": 1419922
     },
     {
       "platform": "Youtube",
-      "topicId": "ZcnzP7AUke4",
-      "title": "Kafka Character Demo - \"Spy the Spider\" | Zenless Zone Zero",
-      "url": "https://www.youtube.com/watch?v=ZcnzP7AUke4",
+      "topicId": "l6VyFlRh13A",
+      "title": "Love Options",
+      "url": "https://www.youtube.com/watch?v=l6VyFlRh13A",
       "metrics": {
-        "views": 652004,
-        "likes": 27646,
-        "comments": 774
+        "views": 1248848,
+        "likes": 17309,
+        "comments": 115
       },
-      "category": "20",
+      "category": "10",
       "regionCode": "US",
-      "timestamp": "2026-12-29T07:09:41.526Z",
-      "fetchedAt": "2026-12-29T07:09:41.526Z",
-      "views": 652004
+      "timestamp": "2026-12-29T19:59:10.811Z",
+      "fetchedAt": "2026-12-29T19:59:10.811Z",
+      "views": 1248848
     },
     {
       "platform": "Youtube",
-      "topicId": "MJlAkXFydnU",
-      "title": "𝗡𝗼 𝗠𝗲 𝗔𝗯𝗿𝗮𝗰𝗲𝗻 𝗲𝗹 𝟯𝟭 💔 | 𝗙𝗿𝗲𝗰𝘂𝗲𝗻𝗰𝗶𝗮 𝗱𝗲 𝗙𝗲 𝟳𝟳𝟳 (𝗩𝗶𝗱𝗲𝗼 𝗢𝗳𝗶𝗰𝗶𝗮𝗹) | 𝗖𝗼𝗿𝗿𝗶𝗱𝗼 𝗧𝘂𝗺𝗯𝗮𝗱𝗼 𝗖𝗿𝗶𝘀𝘁𝗶𝗮𝗻𝗼",
-      "url": "https://www.youtube.com/watch?v=MJlAkXFydnU",
+      "topicId": "uSMa6fEdwfE",
+      "title": "JOY TO THE WORLD (Isaac Watts) Female Cover Classic Country Cha-Cha Dance | AWINmusic",
+      "url": "https://www.youtube.com/watch?v=uSMa6fEdwfE",
       "metrics": {
-        "views": 537878,
-        "likes": 7324,
-        "comments": 48
+        "views": 1228067,
+        "likes": 2418,
+        "comments": 66
       },
       "category": "22",
       "regionCode": "US",
-      "timestamp": "2026-12-29T07:09:41.526Z",
-      "fetchedAt": "2026-12-29T07:09:41.526Z",
-      "views": 537878
+      "timestamp": "2026-12-29T19:59:10.811Z",
+      "fetchedAt": "2026-12-29T19:59:10.811Z",
+      "views": 1228067
     },
     {
       "platform": "Youtube",
-      "topicId": "9orowYDUdXY",
-      "title": "ROBLOX GOOF...",
-      "url": "https://www.youtube.com/watch?v=9orowYDUdXY",
+      "topicId": "sf1AS70qWNk",
+      "title": "🔴LIVE | NEW Tarkov Season | Questing For NEW Boss | Cloakzy X Hutch | #BUNGULATE",
+      "url": "https://www.youtube.com/watch?v=sf1AS70qWNk",
       "metrics": {
-        "views": 525299,
-        "likes": 6064,
-        "comments": 1248
+        "views": 1216171,
+        "likes": 11417,
+        "comments": 76
       },
       "category": "20",
       "regionCode": "US",
-      "timestamp": "2026-12-29T07:09:41.526Z",
-      "fetchedAt": "2026-12-29T07:09:41.526Z",
-      "views": 525299
+      "timestamp": "2026-12-29T19:59:10.810Z",
+      "fetchedAt": "2026-12-29T19:59:10.811Z",
+      "views": 1216171
     },
     {
       "platform": "Youtube",
@@ -332,63 +124,63 @@
       "title": "Scawy Game - Christmas ",
       "url": "https://www.youtube.com/watch?v=vBON_WusvUw",
       "metrics": {
-        "views": 493605,
-        "likes": 13872,
-        "comments": 1072
+        "views": 1044573,
+        "likes": 23261,
+        "comments": 1507
       },
       "category": "20",
       "regionCode": "US",
-      "timestamp": "2026-12-29T07:09:41.525Z",
-      "fetchedAt": "2026-12-29T07:09:41.526Z",
-      "views": 493605
+      "timestamp": "2026-12-29T19:59:10.810Z",
+      "fetchedAt": "2026-12-29T19:59:10.811Z",
+      "views": 1044573
     },
     {
       "platform": "Youtube",
-      "topicId": "PxyCAEjVaz4",
-      "title": "BabyChiefDoIt - Ghetto Love Story (Official Music Video)",
-      "url": "https://www.youtube.com/watch?v=PxyCAEjVaz4",
+      "topicId": "l6N6eoXAn9s",
+      "title": "Reacting To IN THIS WORLD Stories..",
+      "url": "https://www.youtube.com/watch?v=l6N6eoXAn9s",
       "metrics": {
-        "views": 304146,
-        "likes": 12270,
-        "comments": 797
+        "views": 812148,
+        "likes": 29249,
+        "comments": 3420
+      },
+      "category": "20",
+      "regionCode": "US",
+      "timestamp": "2026-12-29T19:59:10.811Z",
+      "fetchedAt": "2026-12-29T19:59:10.811Z",
+      "views": 812148
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "GXfw7Eq25EU",
+      "title": "Get Ready for a Frosty January in Hay Day!",
+      "url": "https://www.youtube.com/watch?v=GXfw7Eq25EU",
+      "metrics": {
+        "views": 796347,
+        "likes": 17811,
+        "comments": 817
+      },
+      "category": "20",
+      "regionCode": "US",
+      "timestamp": "2026-12-29T19:59:10.810Z",
+      "fetchedAt": "2026-12-29T19:59:10.811Z",
+      "views": 796347
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "Z1jtavBTw7U",
+      "title": "Sean Rii - Meme Tonight (Official Music Video)",
+      "url": "https://www.youtube.com/watch?v=Z1jtavBTw7U",
+      "metrics": {
+        "views": 728786,
+        "likes": 9361,
+        "comments": 318
       },
       "category": "10",
       "regionCode": "US",
-      "timestamp": "2026-12-29T07:09:41.526Z",
-      "fetchedAt": "2026-12-29T07:09:41.526Z",
-      "views": 304146
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "v_qbRXxZrkU",
-      "title": "The Ultimate 2027 Operator Tier List (Rainbow Six Siege)",
-      "url": "https://www.youtube.com/watch?v=v_qbRXxZrkU",
-      "metrics": {
-        "views": 304065,
-        "likes": 5206,
-        "comments": 358
-      },
-      "category": "20",
-      "regionCode": "US",
-      "timestamp": "2026-12-29T07:09:41.526Z",
-      "fetchedAt": "2026-12-29T07:09:41.526Z",
-      "views": 304065
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "N-2qNs0VcIE",
-      "title": "My Sister Plays Hide & Seek in Gilla!",
-      "url": "https://www.youtube.com/watch?v=N-2qNs0VcIE",
-      "metrics": {
-        "views": 298195,
-        "likes": 3127,
-        "comments": 760
-      },
-      "category": "20",
-      "regionCode": "US",
-      "timestamp": "2026-12-29T07:09:41.526Z",
-      "fetchedAt": "2026-12-29T07:09:41.526Z",
-      "views": 298195
+      "timestamp": "2026-12-29T19:59:10.810Z",
+      "fetchedAt": "2026-12-29T19:59:10.811Z",
+      "views": 728786
     },
     {
       "platform": "Youtube",
@@ -396,31 +188,79 @@
       "title": "I AM THE LAST BOY ON EARTH❤️",
       "url": "https://www.youtube.com/watch?v=8hjki99tkb0",
       "metrics": {
-        "views": 291007,
-        "likes": 1989,
-        "comments": 277
+        "views": 693911,
+        "likes": 3816,
+        "comments": 410
       },
       "category": "20",
       "regionCode": "US",
-      "timestamp": "2026-12-29T07:09:41.526Z",
-      "fetchedAt": "2026-12-29T07:09:41.526Z",
-      "views": 291007
+      "timestamp": "2026-12-29T19:59:10.811Z",
+      "fetchedAt": "2026-12-29T19:59:10.811Z",
+      "views": 693911
     },
     {
       "platform": "Youtube",
-      "topicId": "rJaFZreZ0gE",
-      "title": "We Attempted a Multi-Game Randomizer",
-      "url": "https://www.youtube.com/watch?v=rJaFZreZ0gE",
+      "topicId": "YagxtgrUlIo",
+      "title": "Testing SCARY Mario Myths You Should NEVER Try...",
+      "url": "https://www.youtube.com/watch?v=YagxtgrUlIo",
       "metrics": {
-        "views": 271536,
-        "likes": 8108,
-        "comments": 499
+        "views": 583737,
+        "likes": 9279,
+        "comments": 1132
       },
       "category": "20",
       "regionCode": "US",
-      "timestamp": "2026-12-29T07:09:41.526Z",
-      "fetchedAt": "2026-12-29T07:09:41.526Z",
-      "views": 271536
+      "timestamp": "2026-12-29T19:59:10.811Z",
+      "fetchedAt": "2026-12-29T19:59:10.811Z",
+      "views": 583737
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "v_qbRXxZrkU",
+      "title": "The Ultimate 2027 Operator Tier List (Rainbow Six Siege)",
+      "url": "https://www.youtube.com/watch?v=v_qbRXxZrkU",
+      "metrics": {
+        "views": 541856,
+        "likes": 8359,
+        "comments": 523
+      },
+      "category": "20",
+      "regionCode": "US",
+      "timestamp": "2026-12-29T19:59:10.811Z",
+      "fetchedAt": "2026-12-29T19:59:10.811Z",
+      "views": 541856
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "fXqaqTuPmTY",
+      "title": "I cheated..",
+      "url": "https://www.youtube.com/watch?v=fXqaqTuPmTY",
+      "metrics": {
+        "views": 506304,
+        "likes": 42286,
+        "comments": 2623
+      },
+      "category": "20",
+      "regionCode": "US",
+      "timestamp": "2026-12-29T19:59:10.811Z",
+      "fetchedAt": "2026-12-29T19:59:10.811Z",
+      "views": 506304
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "RaxaMp9rBS0",
+      "title": "BANGAARU RAVANAMMA Lyrical | KAAKA | Megastar Chiranjeevi | Bobby Kolli | Thaman S | Faria Abdullah",
+      "url": "https://www.youtube.com/watch?v=RaxaMp9rBS0",
+      "metrics": {
+        "views": 488027,
+        "likes": 35579,
+        "comments": 2023
+      },
+      "category": "10",
+      "regionCode": "US",
+      "timestamp": "2026-12-29T19:59:10.810Z",
+      "fetchedAt": "2026-12-29T19:59:10.811Z",
+      "views": 488027
     },
     {
       "platform": "Youtube",
@@ -428,15 +268,31 @@
       "title": "Avengers Secret Wars Opening Scene & Teaser Trailer Breakdown",
       "url": "https://www.youtube.com/watch?v=o3p5dkuFtxI",
       "metrics": {
-        "views": 252296,
-        "likes": 3724,
-        "comments": 542
+        "views": 475846,
+        "likes": 5821,
+        "comments": 771
       },
       "category": "24",
       "regionCode": "US",
-      "timestamp": "2026-12-29T07:09:41.525Z",
-      "fetchedAt": "2026-12-29T07:09:41.526Z",
-      "views": 252296
+      "timestamp": "2026-12-29T19:59:10.810Z",
+      "fetchedAt": "2026-12-29T19:59:10.811Z",
+      "views": 475846
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "rJaFZreZ0gE",
+      "title": "We Attempted a Multi-Game Randomizer",
+      "url": "https://www.youtube.com/watch?v=rJaFZreZ0gE",
+      "metrics": {
+        "views": 453569,
+        "likes": 12337,
+        "comments": 688
+      },
+      "category": "20",
+      "regionCode": "US",
+      "timestamp": "2026-12-29T19:59:10.811Z",
+      "fetchedAt": "2026-12-29T19:59:10.811Z",
+      "views": 453569
     },
     {
       "platform": "Youtube",
@@ -444,31 +300,31 @@
       "title": "Cuba",
       "url": "https://www.youtube.com/watch?v=nN3lRDpzeYo",
       "metrics": {
-        "views": 247913,
-        "likes": 21316,
-        "comments": 1550
+        "views": 425539,
+        "likes": 31845,
+        "comments": 2183
       },
       "category": "10",
       "regionCode": "US",
-      "timestamp": "2026-12-29T07:09:41.526Z",
-      "fetchedAt": "2026-12-29T07:09:41.526Z",
-      "views": 247913
+      "timestamp": "2026-12-29T19:59:10.810Z",
+      "fetchedAt": "2026-12-29T19:59:10.811Z",
+      "views": 425539
     },
     {
       "platform": "Youtube",
-      "topicId": "2SKiRbgl4G0",
-      "title": "DELTARUNE - Flower Man",
-      "url": "https://www.youtube.com/watch?v=2SKiRbgl4G0",
+      "topicId": "m7wElHPiELY",
+      "title": "Cozy Cabin Ambience & Balcony Jazz at Night - Hoa Mi Jazz (Official Music Video)",
+      "url": "https://www.youtube.com/watch?v=m7wElHPiELY",
       "metrics": {
-        "views": 217926,
-        "likes": 17645,
-        "comments": 1157
+        "views": 371700,
+        "likes": 131,
+        "comments": 4
       },
       "category": "10",
       "regionCode": "US",
-      "timestamp": "2026-12-29T07:09:41.526Z",
-      "fetchedAt": "2026-12-29T07:09:41.526Z",
-      "views": 217926
+      "timestamp": "2026-12-29T19:59:10.811Z",
+      "fetchedAt": "2026-12-29T19:59:10.811Z",
+      "views": 371700
     },
     {
       "platform": "Youtube",
@@ -476,95 +332,79 @@
       "title": "it's only arson if i don't get paid",
       "url": "https://www.youtube.com/watch?v=Xzp_q9FD5S8",
       "metrics": {
-        "views": 188279,
-        "likes": 3985,
-        "comments": 149
+        "views": 359291,
+        "likes": 5817,
+        "comments": 204
       },
       "category": "20",
       "regionCode": "US",
-      "timestamp": "2026-12-29T07:09:41.526Z",
-      "fetchedAt": "2026-12-29T07:09:41.526Z",
-      "views": 188279
+      "timestamp": "2026-12-29T19:59:10.811Z",
+      "fetchedAt": "2026-12-29T19:59:10.811Z",
+      "views": 359291
     },
     {
       "platform": "Youtube",
-      "topicId": "YCBHCWV6Kmk",
-      "title": "The Games That Proved Everyone Wrong",
-      "url": "https://www.youtube.com/watch?v=YCBHCWV6Kmk",
+      "topicId": "PxyCAEjVaz4",
+      "title": "BabyChiefDoIt - Ghetto Love Story (Official Music Video)",
+      "url": "https://www.youtube.com/watch?v=PxyCAEjVaz4",
       "metrics": {
-        "views": 154562,
-        "likes": 7437,
-        "comments": 312
+        "views": 342814,
+        "likes": 13682,
+        "comments": 880
+      },
+      "category": "10",
+      "regionCode": "US",
+      "timestamp": "2026-12-29T19:59:10.811Z",
+      "fetchedAt": "2026-12-29T19:59:10.811Z",
+      "views": 342814
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "J4y57v2vBAE",
+      "title": "Emma Becomes a MOM in GTA 5…",
+      "url": "https://www.youtube.com/watch?v=J4y57v2vBAE",
+      "metrics": {
+        "views": 341897,
+        "likes": 5729,
+        "comments": 1019
+      },
+      "category": "20",
+      "regionCode": "US",
+      "timestamp": "2026-12-29T19:59:10.810Z",
+      "fetchedAt": "2026-12-29T19:59:10.811Z",
+      "views": 341897
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "4Lkpgza2qpM",
+      "title": "Game So Horrible I Had to Yap About It",
+      "url": "https://www.youtube.com/watch?v=4Lkpgza2qpM",
+      "metrics": {
+        "views": 327156,
+        "likes": 12196,
+        "comments": 1351
       },
       "category": "24",
       "regionCode": "US",
-      "timestamp": "2026-12-29T07:09:41.526Z",
-      "fetchedAt": "2026-12-29T07:09:41.526Z",
-      "views": 154562
+      "timestamp": "2026-12-29T19:59:10.811Z",
+      "fetchedAt": "2026-12-29T19:59:10.811Z",
+      "views": 327156
     },
     {
       "platform": "Youtube",
-      "topicId": "OYtW6tLNqCE",
-      "title": "did you miss me (her)",
-      "url": "https://www.youtube.com/watch?v=OYtW6tLNqCE",
+      "topicId": "ubmB38CWA1Y",
+      "title": "$1 vs $1,000,000 Plane in Minecraft!",
+      "url": "https://www.youtube.com/watch?v=ubmB38CWA1Y",
       "metrics": {
-        "views": 147979,
-        "likes": 3540,
-        "comments": 0
+        "views": 300742,
+        "likes": 4733,
+        "comments": 577
       },
-      "category": "10",
+      "category": "20",
       "regionCode": "US",
-      "timestamp": "2026-12-29T07:09:41.526Z",
-      "fetchedAt": "2026-12-29T07:09:41.526Z",
-      "views": 147979
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "4y9Be8K2jPo",
-      "title": "PARENTS vs KIDS SPEEDRUN in Minecraft!",
-      "url": "https://www.youtube.com/watch?v=4y9Be8K2jPo",
-      "metrics": {
-        "views": 145833,
-        "likes": 1913,
-        "comments": 166
-      },
-      "category": "10",
-      "regionCode": "US",
-      "timestamp": "2026-12-29T07:09:41.526Z",
-      "fetchedAt": "2026-12-29T07:09:41.526Z",
-      "views": 145833
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "JMiCYW3KvPc",
-      "title": "AFRICAN FLOW",
-      "url": "https://www.youtube.com/watch?v=JMiCYW3KvPc",
-      "metrics": {
-        "views": 133872,
-        "likes": 3929,
-        "comments": 137
-      },
-      "category": "10",
-      "regionCode": "US",
-      "timestamp": "2026-12-29T07:09:41.526Z",
-      "fetchedAt": "2026-12-29T07:09:41.526Z",
-      "views": 133872
-    },
-    {
-      "platform": "Youtube",
-      "topicId": "tBVBqjbHQp8",
-      "title": "I'm Leaving It All Behind",
-      "url": "https://www.youtube.com/watch?v=tBVBqjbHQp8",
-      "metrics": {
-        "views": 87824,
-        "likes": 4111,
-        "comments": 0
-      },
-      "category": "10",
-      "regionCode": "US",
-      "timestamp": "2026-12-29T07:09:41.526Z",
-      "fetchedAt": "2026-12-29T07:09:41.526Z",
-      "views": 87824
+      "timestamp": "2026-12-29T19:59:10.810Z",
+      "fetchedAt": "2026-12-29T19:59:10.811Z",
+      "views": 300742
     },
     {
       "platform": "Youtube",
@@ -572,63 +412,127 @@
       "title": "THE CREEPIEST BACKROOMS GAME YET",
       "url": "https://www.youtube.com/watch?v=73B5jFtk-oM",
       "metrics": {
-        "views": 78922,
-        "likes": 5975,
-        "comments": 168
+        "views": 248702,
+        "likes": 12286,
+        "comments": 235
       },
       "category": "20",
       "regionCode": "US",
-      "timestamp": "2026-12-29T07:09:41.526Z",
-      "fetchedAt": "2026-12-29T07:09:41.526Z",
-      "views": 78922
+      "timestamp": "2026-12-29T19:59:10.811Z",
+      "fetchedAt": "2026-12-29T19:59:10.811Z",
+      "views": 248702
     },
     {
       "platform": "Youtube",
-      "topicId": "gfKfbhT-3Xg",
-      "title": "Liku Piku",
-      "url": "https://www.youtube.com/watch?v=gfKfbhT-3Xg",
+      "topicId": "xdLDlci6iCg",
+      "title": "ROBLOX RIDE OUT To RIZZ GIRLS!",
+      "url": "https://www.youtube.com/watch?v=xdLDlci6iCg",
       "metrics": {
-        "views": 63030,
-        "likes": 1677,
-        "comments": 0
+        "views": 234983,
+        "likes": 4145,
+        "comments": 750
       },
-      "category": "10",
+      "category": "20",
       "regionCode": "US",
-      "timestamp": "2026-12-29T07:09:41.526Z",
-      "fetchedAt": "2026-12-29T07:09:41.526Z",
-      "views": 63030
+      "timestamp": "2026-12-29T19:59:10.811Z",
+      "fetchedAt": "2026-12-29T19:59:10.811Z",
+      "views": 234983
     },
     {
       "platform": "Youtube",
-      "topicId": "SviqcWo_uL4",
-      "title": "Avengers Doomsday Drops 68% And Falls Behind Spider-Man Brand New Day - The John Campea Show",
-      "url": "https://www.youtube.com/watch?v=SviqcWo_uL4",
+      "topicId": "fF9VOohgPa4",
+      "title": "We Lived In An RV For 24 HOURS...",
+      "url": "https://www.youtube.com/watch?v=fF9VOohgPa4",
       "metrics": {
-        "views": 59005,
-        "likes": 1204,
-        "comments": 79
+        "views": 195917,
+        "likes": 2452,
+        "comments": 343
+      },
+      "category": "20",
+      "regionCode": "US",
+      "timestamp": "2026-12-29T19:59:10.811Z",
+      "fetchedAt": "2026-12-29T19:59:10.811Z",
+      "views": 195917
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "6PXRJdJPy8c",
+      "title": "Pokémon Boundless Black 2: Unova United | Official Trailer (January 2027) DISCORD OUT NOW!",
+      "url": "https://www.youtube.com/watch?v=6PXRJdJPy8c",
+      "metrics": {
+        "views": 192376,
+        "likes": 6919,
+        "comments": 579
+      },
+      "category": "20",
+      "regionCode": "US",
+      "timestamp": "2026-12-29T19:59:10.810Z",
+      "fetchedAt": "2026-12-29T19:59:10.811Z",
+      "views": 192376
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "4FBQxdT3ObI",
+      "title": "BLUE EYE SAMURAI Season 2 Official Trailer 2 (2027)",
+      "url": "https://www.youtube.com/watch?v=4FBQxdT3ObI",
+      "metrics": {
+        "views": 183183,
+        "likes": 2497,
+        "comments": 141
       },
       "category": "24",
       "regionCode": "US",
-      "timestamp": "2026-12-29T07:09:41.526Z",
-      "fetchedAt": "2026-12-29T07:09:41.526Z",
-      "views": 59005
+      "timestamp": "2026-12-29T19:59:10.810Z",
+      "fetchedAt": "2026-12-29T19:59:10.811Z",
+      "views": 183183
     },
     {
       "platform": "Youtube",
-      "topicId": "PSlOswn-Owk",
-      "title": "Love & Hate",
-      "url": "https://www.youtube.com/watch?v=PSlOswn-Owk",
+      "topicId": "JMiCYW3KvPc",
+      "title": "AFRICAN FLOW",
+      "url": "https://www.youtube.com/watch?v=JMiCYW3KvPc",
       "metrics": {
-        "views": 54593,
-        "likes": 1115,
-        "comments": 31
+        "views": 166923,
+        "likes": 5015,
+        "comments": 163
       },
       "category": "10",
       "regionCode": "US",
-      "timestamp": "2026-12-29T07:09:41.526Z",
-      "fetchedAt": "2026-12-29T07:09:41.526Z",
-      "views": 54593
+      "timestamp": "2026-12-29T19:59:10.811Z",
+      "fetchedAt": "2026-12-29T19:59:10.811Z",
+      "views": 166923
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "7y0v787mx1M",
+      "title": "I Turned an Alien Planet into an AI Data Center",
+      "url": "https://www.youtube.com/watch?v=7y0v787mx1M",
+      "metrics": {
+        "views": 151322,
+        "likes": 12040,
+        "comments": 1061
+      },
+      "category": "20",
+      "regionCode": "US",
+      "timestamp": "2026-12-29T19:59:10.811Z",
+      "fetchedAt": "2026-12-29T19:59:10.811Z",
+      "views": 151322
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "PSDpM7K06vY",
+      "title": "\"Mountain Glow Peaceful Twilight\" Beautiful Relaxing Music, Peaceful Instrumental Music by Tim Janis",
+      "url": "https://www.youtube.com/watch?v=PSDpM7K06vY",
+      "metrics": {
+        "views": 148792,
+        "likes": 375,
+        "comments": 41
+      },
+      "category": "10",
+      "regionCode": "US",
+      "timestamp": "2026-12-29T19:59:10.811Z",
+      "fetchedAt": "2026-12-29T19:59:10.811Z",
+      "views": 148792
     },
     {
       "platform": "Youtube",
@@ -636,15 +540,127 @@
       "title": "30 Things You Missed From The New Harry Potter Trailer",
       "url": "https://www.youtube.com/watch?v=nPMTwdE39j4",
       "metrics": {
-        "views": 46949,
-        "likes": 770,
-        "comments": 75
+        "views": 119098,
+        "likes": 1728,
+        "comments": 158
       },
       "category": "24",
       "regionCode": "US",
-      "timestamp": "2026-12-29T07:09:41.526Z",
-      "fetchedAt": "2026-12-29T07:09:41.526Z",
-      "views": 46949
+      "timestamp": "2026-12-29T19:59:10.810Z",
+      "fetchedAt": "2026-12-29T19:59:10.811Z",
+      "views": 119098
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "4kdaKZnRtLQ",
+      "title": "SZA - Low (Official Video) ft. Travis Scott ",
+      "url": "https://www.youtube.com/watch?v=4kdaKZnRtLQ",
+      "metrics": {
+        "views": 111361,
+        "likes": 25932,
+        "comments": 2378
+      },
+      "category": "10",
+      "regionCode": "US",
+      "timestamp": "2026-12-29T19:59:10.810Z",
+      "fetchedAt": "2026-12-29T19:59:10.811Z",
+      "views": 111361
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "52FPwLuIAXo",
+      "title": "I Opened a Prison in Gilla",
+      "url": "https://www.youtube.com/watch?v=52FPwLuIAXo",
+      "metrics": {
+        "views": 104397,
+        "likes": 4354,
+        "comments": 978
+      },
+      "category": "20",
+      "regionCode": "US",
+      "timestamp": "2026-12-29T19:59:10.810Z",
+      "fetchedAt": "2026-12-29T19:59:10.811Z",
+      "views": 104397
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "tBVBqjbHQp8",
+      "title": "I'm Leaving It All Behind",
+      "url": "https://www.youtube.com/watch?v=tBVBqjbHQp8",
+      "metrics": {
+        "views": 99446,
+        "likes": 4637,
+        "comments": 0
+      },
+      "category": "10",
+      "regionCode": "US",
+      "timestamp": "2026-12-29T19:59:10.811Z",
+      "fetchedAt": "2026-12-29T19:59:10.811Z",
+      "views": 99446
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "SviqcWo_uL4",
+      "title": "Avengers Doomsday Drops 68% And Falls Behind Spider-Man Brand New Day - The John Campea Show",
+      "url": "https://www.youtube.com/watch?v=SviqcWo_uL4",
+      "metrics": {
+        "views": 67727,
+        "likes": 1345,
+        "comments": 96
+      },
+      "category": "24",
+      "regionCode": "US",
+      "timestamp": "2026-12-29T19:59:10.810Z",
+      "fetchedAt": "2026-12-29T19:59:10.811Z",
+      "views": 67727
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "gfKfbhT-3Xg",
+      "title": "Liku Piku",
+      "url": "https://www.youtube.com/watch?v=gfKfbhT-3Xg",
+      "metrics": {
+        "views": 65998,
+        "likes": 1723,
+        "comments": 0
+      },
+      "category": "10",
+      "regionCode": "US",
+      "timestamp": "2026-12-29T19:59:10.810Z",
+      "fetchedAt": "2026-12-29T19:59:10.811Z",
+      "views": 65998
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "bQvSmIhbv64",
+      "title": "Fuerza Regida & Grupo Frontera - Bebe Dame (Letra/Lyrics)",
+      "url": "https://www.youtube.com/watch?v=bQvSmIhbv64",
+      "metrics": {
+        "views": 64782,
+        "likes": 204,
+        "comments": 0
+      },
+      "category": "10",
+      "regionCode": "US",
+      "timestamp": "2026-12-29T19:59:10.811Z",
+      "fetchedAt": "2026-12-29T19:59:10.811Z",
+      "views": 64782
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "PSlOswn-Owk",
+      "title": "Love & Hate",
+      "url": "https://www.youtube.com/watch?v=PSlOswn-Owk",
+      "metrics": {
+        "views": 56195,
+        "likes": 1144,
+        "comments": 34
+      },
+      "category": "10",
+      "regionCode": "US",
+      "timestamp": "2026-12-29T19:59:10.811Z",
+      "fetchedAt": "2026-12-29T19:59:10.811Z",
+      "views": 56195
     },
     {
       "platform": "Youtube",
@@ -652,31 +668,47 @@
       "title": "Shenseea - Garden (SHLD Remix)",
       "url": "https://www.youtube.com/watch?v=Gx8QPd_aA4s",
       "metrics": {
-        "views": 41088,
-        "likes": 1273,
-        "comments": 51
+        "views": 44724,
+        "likes": 1314,
+        "comments": 55
       },
       "category": "10",
       "regionCode": "US",
-      "timestamp": "2026-12-29T07:09:41.526Z",
-      "fetchedAt": "2026-12-29T07:09:41.526Z",
-      "views": 41088
+      "timestamp": "2026-12-29T19:59:10.811Z",
+      "fetchedAt": "2026-12-29T19:59:10.811Z",
+      "views": 44724
     },
     {
       "platform": "Youtube",
-      "topicId": "P6tNIgkdbeU",
-      "title": "SKELETON WARDROBE: Hand Me My Shovel, I'm Going In! (Live in Cincinnati, 2026)",
-      "url": "https://www.youtube.com/watch?v=P6tNIgkdbeU",
+      "topicId": "Iie8sQnp4tQ",
+      "title": "Ocarina of Time sales SURGE after Zelda film trailer. Sh*t libs SEETHE: not casting trans Zelda WINS",
+      "url": "https://www.youtube.com/watch?v=Iie8sQnp4tQ",
       "metrics": {
-        "views": 27649,
-        "likes": 0,
-        "comments": 358
+        "views": 27409,
+        "likes": 2117,
+        "comments": 490
+      },
+      "category": "20",
+      "regionCode": "US",
+      "timestamp": "2026-12-29T19:59:10.810Z",
+      "fetchedAt": "2026-12-29T19:59:10.811Z",
+      "views": 27409
+    },
+    {
+      "platform": "Youtube",
+      "topicId": "G9a3-t0z5-E",
+      "title": "I Don’t Quit",
+      "url": "https://www.youtube.com/watch?v=G9a3-t0z5-E",
+      "metrics": {
+        "views": 25441,
+        "likes": 1318,
+        "comments": 8
       },
       "category": "10",
       "regionCode": "US",
-      "timestamp": "2026-12-29T07:09:41.526Z",
-      "fetchedAt": "2026-12-29T07:09:41.526Z",
-      "views": 27649
+      "timestamp": "2026-12-29T19:59:10.811Z",
+      "fetchedAt": "2026-12-29T19:59:10.811Z",
+      "views": 25441
     },
     {
       "platform": "Youtube",
@@ -684,15 +716,15 @@
       "title": "MiloMilo (Kekene)",
       "url": "https://www.youtube.com/watch?v=xYnyN7TogfU",
       "metrics": {
-        "views": 22224,
-        "likes": 319,
+        "views": 23278,
+        "likes": 335,
         "comments": 0
       },
       "category": "10",
       "regionCode": "US",
-      "timestamp": "2026-12-29T07:09:41.526Z",
-      "fetchedAt": "2026-12-29T07:09:41.526Z",
-      "views": 22224
+      "timestamp": "2026-12-29T19:59:10.811Z",
+      "fetchedAt": "2026-12-29T19:59:10.811Z",
+      "views": 23278
     },
     {
       "platform": "Youtube",
@@ -700,15 +732,15 @@
       "title": "Pore Vavine",
       "url": "https://www.youtube.com/watch?v=abvs6PyRiHk",
       "metrics": {
-        "views": 18716,
-        "likes": 132,
+        "views": 20777,
+        "likes": 151,
         "comments": 0
       },
       "category": "10",
       "regionCode": "US",
-      "timestamp": "2026-12-29T07:09:41.526Z",
-      "fetchedAt": "2026-12-29T07:09:41.526Z",
-      "views": 18716
+      "timestamp": "2026-12-29T19:59:10.811Z",
+      "fetchedAt": "2026-12-29T19:59:10.811Z",
+      "views": 20777
     },
     {
       "platform": "Youtube",
@@ -716,22 +748,22 @@
       "title": "Jarahn - Ankel Lo Vunamami (Audio) feat. TohNunu & Pitts Holeong",
       "url": "https://www.youtube.com/watch?v=VdW2jDbC9Qw",
       "metrics": {
-        "views": 16908,
-        "likes": 714,
-        "comments": 34
+        "views": 18154,
+        "likes": 737,
+        "comments": 35
       },
       "category": "10",
       "regionCode": "US",
-      "timestamp": "2026-12-29T07:09:41.526Z",
-      "fetchedAt": "2026-12-29T07:09:41.526Z",
-      "views": 16908
+      "timestamp": "2026-12-29T19:59:10.811Z",
+      "fetchedAt": "2026-12-29T19:59:10.811Z",
+      "views": 18154
     }
   ],
   "meta": {
     "region": "US",
-    "generatedAt": "2026-12-29T07:09:42.236Z",
-    "fetchedAt": "2026-12-29T07:09:41.526Z",
-    "videoCount": 45,
+    "generatedAt": "2026-12-29T19:59:11.547Z",
+    "fetchedAt": "2026-12-29T19:59:10.811Z",
+    "videoCount": 47,
     "cached": false,
     "source": "render-backend"
   }
